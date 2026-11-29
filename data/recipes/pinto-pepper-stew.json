@@ -1,0 +1,115 @@
+{
+  "slug": "pinto-pepper-stew",
+  "title": "Pinto bean and pepper stew",
+  "summary": "Pinto beans and red peppers simmered in tomato with cumin and smoked paprika. A vegan stew you can eat with a spoon, finished with coriander.",
+  "cuisine": "Mexican",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 25,
+  "equipment": [
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pinto-beans",
+      "grams": 240,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 120,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 140
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Chop the onion, slice the pepper and grate the garlic. Drain the beans and rinse the rice."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and soften the onion and pepper.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the garlic, cumin and paprika and cook them for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 14,
+      "instruction": "Add the beans, tomatoes and salt. Cover and simmer until the sauce is thick.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir the coriander through the beans and serve with the rice."
+    }
+  ],
+  "image": {
+    "file": "pinto-pepper-stew.webp",
+    "alt": "Pinto bean and pepper stew served for dinner",
+    "credit": "Judgefloro via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:0647Pinto_beans_chicken_stew_01.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 409,
+    "protein": 15.2,
+    "carbs": 75.3,
+    "fat": 5.2,
+    "fibre": 10.5
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "squid-tomato-spaghetti",
+  "title": "Squid and tomato spaghetti",
+  "summary": "Squid cooked briefly in garlic, chilli and tomato, tossed with wholewheat spaghetti. The squid is added only when the sauce is ready.",
+  "cuisine": "Italian",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Large saucepan"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "squid",
+      "grams": 260,
+      "prepNote": "sliced into rings"
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 140
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 180
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 0.5
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 800
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Boil the kettle. Slice the squid and garlic."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Boil the spaghetti in the water with half the salt until tender. Drain, saving a splash of water.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil with the garlic and chilli, add the tomatoes and the rest of the salt, and simmer until slightly thick.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the squid and cook only until it turns opaque. Toss with the spaghetti and parsley.",
+      "heat": "medium hob",
+      "tip": "Take the squid off as soon as the rings turn white."
+    }
+  ],
+  "image": {
+    "file": "squid-tomato-spaghetti.webp",
+    "alt": "Squid and tomato spaghetti served for dinner",
+    "credit": "PattayaPatrol via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DFC_5023_Stir-fried_spaghetti_with_squid_fresh_basil_and_cherry_tomatoes_-_a_Thai-inspired_seafood_pasta_served_hot.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 411,
+    "protein": 31.6,
+    "carbs": 53.3,
+    "fat": 7.8,
+    "fibre": 7.3
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

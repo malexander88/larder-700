@@ -1,0 +1,105 @@
+{
+  "slug": "beef-pepper-skillet",
+  "title": "Beef and pepper skillet",
+  "summary": "Steak and mixed peppers fried with cumin and lime, piled into corn tortillas. A fajita-style skillet without a jar of paste.",
+  "cuisine": "Mexican",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 13,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 260,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 120,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "green-pepper",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 160
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 70,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the steak, both peppers and the onion into strips about a finger wide."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and fry the onion and peppers until they soften and colour.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the steak, cumin and salt and cook until the steak is just done.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Warm the tortillas, squeeze over the lime juice and fill them with the steak and coriander.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "beef-pepper-skillet.webp",
+    "alt": "Beef and pepper skillet served for dinner",
+    "credit": "Elisa Arteaga from Caracas via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_elisart_324248450--Beef_and_chicken_fajitas.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 441,
+    "protein": 35.6,
+    "carbs": 45.2,
+    "fat": 13,
+    "fibre": 7.6
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

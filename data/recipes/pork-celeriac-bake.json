@@ -1,0 +1,108 @@
+{
+  "slug": "pork-celeriac-bake",
+  "title": "Pork and celeriac bake",
+  "summary": "Slices of celeriac baked over pork mince, sage and onion until the top is golden. A quiet British bake that uses the celeriac as the crust.",
+  "cuisine": "British",
+  "protein": "pork",
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 42,
+  "equipment": [
+    {
+      "name": "Ovenproof dish"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 320
+    },
+    {
+      "nutritionId": "celeriac",
+      "grams": 320,
+      "prepNote": "peeled and thinly sliced"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 220,
+      "prepNote": "thinly sliced"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 100,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "sage",
+      "grams": 3,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    },
+    {
+      "nutritionId": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Heat the oven to 180°C fan. Peel and thinly slice the celeriac. Chop the onion and sage. Stir the stock into the water."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil and brown the mince with the onion and sage.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Spread the mince in the dish, pour over the stock, and overlap the celeriac on top. Season with salt and pepper."
+    },
+    {
+      "minutes": 30,
+      "instruction": "Cover and bake until the celeriac is tender, then uncover for the last 10 minutes so the top colours.",
+      "temperatureC": 180,
+      "tip": "Slice the celeriac thinly. Thick pieces stay chalky in the middle."
+    }
+  ],
+  "image": {
+    "file": "pork-celeriac-bake.webp",
+    "alt": "Pork and celeriac bake served for dinner",
+    "credit": "pelican from Tokyo via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_pig_casserole_(31391573601).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 405,
+    "protein": 39.1,
+    "carbs": 33,
+    "fat": 12.9,
+    "fibre": 5.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

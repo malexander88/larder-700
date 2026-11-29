@@ -1,0 +1,116 @@
+{
+  "slug": "beef-beetroot-stew",
+  "title": "Beef and beetroot stew",
+  "summary": "Stewing beef braised with beetroot, onion and cumin until the beetroot stains the sauce. A spoon of yoghurt goes on at the table.",
+  "cuisine": "Middle Eastern",
+  "protein": "beef",
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 51,
+  "equipment": [
+    {
+      "name": "Lidded casserole"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-stewing-lean",
+      "grams": 300,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "beetroot",
+      "grams": 180,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "bulgur",
+      "grams": 70
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "cinnamon",
+      "grams": 0.5
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 60
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 4,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 350
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Cut the beef and beetroot into chunks and slice the onion. Stir the yoghurt with the mint."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil and brown the beef. Add the onion for 3 minutes.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the cumin, cinnamon, beetroot, water and salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 25,
+      "instruction": "Cover and simmer until the beef is nearly tender.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Stir in the bulgur, cover, and cook until it is swollen and the beef is tender.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve with the mint yoghurt on the side."
+    }
+  ],
+  "image": {
+    "file": "beef-beetroot-stew.webp",
+    "alt": "Beef and beetroot stew served for dinner",
+    "credit": "AlbertCahalan via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cookbook-beef-stew.jpg",
+    "license": "Public domain"
+  },
+  "statedPerServing": {
+    "calories": 430,
+    "protein": 42.5,
+    "carbs": 37,
+    "fat": 12.4,
+    "fibre": 5.6
+  },
+  "dietary": [
+    "high-protein"
+  ]
+}

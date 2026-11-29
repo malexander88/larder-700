@@ -1,0 +1,127 @@
+{
+  "slug": "pork-cauliflower-curry",
+  "title": "Cauliflower and pork masala",
+  "summary": "Pork fillet and cauliflower simmered with tomato, ginger and garam masala, with a small portion of rice. The cauliflower takes the place of a second meat.",
+  "cuisine": "Indian",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 33,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cauliflower",
+      "grams": 280,
+      "prepNote": "small florets"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 200
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 90,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 3
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the pork and onion, cut the cauliflower and grate the garlic and ginger. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil, soften the onion, then brown the pork.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the garlic, ginger, garam masala and turmeric until fragrant.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Add the cauliflower, tomatoes and the rest of the salt. Cover and simmer until the cauliflower is tender. Finish with coriander.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "pork-cauliflower-curry.webp",
+    "alt": "A cauliflower curry",
+    "credit": "Gaurav Dhwaj Khadka via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aalu_Gobi_Curry.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 436,
+    "protein": 39.4,
+    "carbs": 46.8,
+    "fat": 10.1,
+    "fibre": 5.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "turkey-spinach-masala",
+  "title": "Turkey and spinach masala",
+  "summary": "Turkey mince simmered with tomato and spinach, seasoned with garam masala and ginger. A weeknight masala with rice.",
+  "cuisine": "Indian",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 30,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 260
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 100
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 220
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 2.5
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Chop the onion and grate the garlic and ginger. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 7,
+      "instruction": "Warm the oil, soften the onion and brown the mince.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the garlic, ginger and garam masala.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the tomatoes, spinach and the rest of the salt and simmer until the spinach wilts. Finish with coriander.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "turkey-spinach-masala.webp",
+    "alt": "Chicken in a spinach sauce",
+    "credit": "Sharnab neogi via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palak_Chicken.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 413,
+    "protein": 38,
+    "carbs": 49.5,
+    "fat": 7,
+    "fibre": 3.5
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

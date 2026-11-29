@@ -1,0 +1,123 @@
+{
+  "slug": "tempeh-pea-curry",
+  "title": "Tempeh and pea curry",
+  "summary": "Crumbed tempeh and peas in a tomato and coconut sauce with garam masala. A vegetarian curry that fries like mince at the start.",
+  "cuisine": "Indian",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tempeh",
+      "grams": 180,
+      "prepNote": "crumbled"
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 100
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 70,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 160
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 60
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 2
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Crumble the tempeh, chop the onion and grate the garlic and ginger."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the tempeh until the crumbs colour. Add the onion.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the garlic, ginger, garam masala and turmeric.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Add the tomatoes, peas, coconut milk and salt and simmer until the peas are hot.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Scatter the coriander over the top and serve while it is hot."
+    }
+  ],
+  "image": {
+    "file": "tempeh-pea-curry.webp",
+    "alt": "Tempeh and pea curry served for dinner",
+    "credit": "Bryn Pinzgauer via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempeh_curry_-_25239135542.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 445,
+    "protein": 24.5,
+    "carbs": 50.3,
+    "fat": 16.2,
+    "fibre": 9.1
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

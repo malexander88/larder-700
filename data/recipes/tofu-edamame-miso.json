@@ -1,0 +1,113 @@
+{
+  "slug": "tofu-edamame-miso",
+  "title": "Tofu and edamame miso bowl",
+  "summary": "Tofu and edamame warmed in a spoon of miso, served on rice with spring onion. A quiet bowl that comes together once the rice is done.",
+  "cuisine": "Japanese",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Small bowl"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 260,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "edamame",
+      "grams": 120
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 85,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "miso-rice",
+      "grams": 18
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 4
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 5
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Cube the tofu, grate the ginger and slice the spring onion. Stir the miso and ginger into 3 tablespoons of water. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the remaining water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Warm the sesame oil and fry the tofu until it colours.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the edamame and the miso mix and toss until hot.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve on the rice with spring onion and sesame seeds."
+    }
+  ],
+  "image": {
+    "file": "tofu-edamame-miso.webp",
+    "alt": "Miso soup with tofu",
+    "credit": "[puamelia] via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_soup_with_nameko_and_tofu_by_-puamelia-.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 433,
+    "protein": 27.7,
+    "carbs": 43.6,
+    "fat": 16.4,
+    "fibre": 4.9
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

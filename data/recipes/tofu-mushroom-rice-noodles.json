@@ -1,0 +1,110 @@
+{
+  "slug": "tofu-mushroom-rice-noodles",
+  "title": "Ginger tofu noodles with mushrooms",
+  "summary": "Firm tofu and chestnut mushrooms with rice noodles, ginger and tamari. A dry noodle fry with the tofu crisped first.",
+  "cuisine": "Chinese",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 13,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 280,
+      "prepNote": "cubed and patted dry"
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 160,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 100
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soak the noodles, then drain. Cube and dry the tofu. Slice the mushrooms, ginger, garlic and spring onion."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the sesame oil and fry the tofu until golden. Lift it out.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fry the mushrooms, ginger and garlic until the mushrooms colour.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Return the tofu with the noodles, tamari and spring onion and toss to serve.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "tofu-mushroom-rice-noodles.webp",
+    "alt": "Ginger tofu noodles with mushrooms",
+    "credit": "Judgefloro via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1103Monggo_guisado_with_shrimps,_tofu_and_egg_noodles_thick_string_02.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 413,
+    "protein": 23.3,
+    "carbs": 48.8,
+    "fat": 13.9,
+    "fibre": 2.5
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

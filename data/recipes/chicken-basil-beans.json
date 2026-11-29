@@ -1,0 +1,114 @@
+{
+  "slug": "chicken-basil-beans",
+  "title": "Chicken and basil green beans",
+  "summary": "Chicken stir-fried with green beans, garlic, chilli and a handful of basil, with rice. The basil goes in off the heat.",
+  "cuisine": "Thai",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "green-beans",
+      "grams": 160,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 14,
+      "prepNote": "leaves picked"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 10
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the chicken, halve the beans, chop the garlic and slice the chilli. Pick the basil. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat the oil and stir-fry the chicken until just cooked.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the beans, garlic and chilli and stir-fry until the beans are bright.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Take the pan off the heat, toss in the tamari and basil, and serve with the rice."
+    }
+  ],
+  "image": {
+    "file": "chicken-basil-beans.webp",
+    "alt": "Thai basil chicken with rice and egg",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kao_Rad_Pad_Kra-pao_with_chicken_and_fried_egg_-_Unithai_2025-07-30.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 406,
+    "protein": 40.7,
+    "carbs": 45.4,
+    "fat": 6.7,
+    "fibre": 3.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

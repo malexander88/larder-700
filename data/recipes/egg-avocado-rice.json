@@ -1,0 +1,106 @@
+{
+  "slug": "egg-avocado-rice",
+  "title": "Egg and avocado rice",
+  "summary": "Fried eggs on cumin rice with avocado, tomato and lime. A fast plate that still feels like dinner because of the rice.",
+  "cuisine": "Mexican",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 5,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "avocado",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 100,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 5,
+      "instruction": "Rinse the rice, halve the tomatoes and slice the avocado."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with the cumin and a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Fry the eggs in the oil until the whites are set and the yolks are still soft.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve the eggs on the rice with avocado, tomato, lime juice and coriander."
+    }
+  ],
+  "image": {
+    "file": "egg-avocado-rice.webp",
+    "alt": "Fried rice with eggs",
+    "credit": "Jeromi Mikhael via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_Rice_with_Eggs_and_Meat.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 423,
+    "protein": 17.7,
+    "carbs": 42.6,
+    "fat": 20.1,
+    "fibre": 3.9
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "beef-celeriac-mash",
+  "title": "Beef with celeriac mash",
+  "summary": "Pan-fried steak with a mash of celeriac and a spoon of mustard. The mash is looser than potato mash and tastes cleaner.",
+  "cuisine": "British",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 26,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Potato masher"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 340
+    },
+    {
+      "nutritionId": "celeriac",
+      "grams": 280,
+      "prepNote": "peeled and cubed"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 180,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "dijon-gf",
+      "grams": 12
+    },
+    {
+      "nutritionId": "milk-semi",
+      "grams": 40
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.4
+    },
+    {
+      "nutritionId": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Peel and cube the celeriac. Rub the steaks with half the oil, pepper and half the salt."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Simmer the celeriac and potatoes in the water with the rest of the salt until tender, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Fry the steaks to your liking and rest them.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Mash the celeriac and potatoes with the milk, mustard and parsley. Slice the steak and serve it on the mash."
+    }
+  ],
+  "image": {
+    "file": "beef-celeriac-mash.webp",
+    "alt": "Beef with celeriac mash served for dinner",
+    "credit": "Robert Loescher via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salisbury_steak_with_mushrooms_and_mashed_potatoes.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 403,
+    "protein": 44.2,
+    "carbs": 25,
+    "fat": 14,
+    "fibre": 4.4
+  },
+  "dietary": [
+    "gluten-free",
+    "high-protein",
+    "low-carb"
+  ]
+}

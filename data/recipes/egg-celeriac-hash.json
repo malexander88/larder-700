@@ -1,0 +1,97 @@
+{
+  "slug": "egg-celeriac-hash",
+  "title": "Egg and celeriac hash",
+  "summary": "Grated celeriac fried into a hash with onion and sage, topped with fried eggs. A one-pan supper that does not need potato.",
+  "cuisine": "British",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 18,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Box grater"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "celeriac",
+      "grams": 280,
+      "prepNote": "peeled and grated"
+    },
+    {
+      "nutritionId": "pitta-wholemeal",
+      "grams": 120
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sage",
+      "grams": 3,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Peel and grate the celeriac, slice the onion and chop the sage. Squeeze a little water from the celeriac."
+    },
+    {
+      "minutes": 10,
+      "instruction": "Warm the oil and fry the onion and celeriac with the sage, salt and pepper, turning now and then, until the edges are golden.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Make four spaces, crack in the eggs and cook until the whites set.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Season the eggs and serve the hash from the pan."
+    }
+  ],
+  "image": {
+    "file": "egg-celeriac-hash.webp",
+    "alt": "Egg and celeriac hash served for dinner",
+    "credit": "John Herschell via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coddled_Egg_on_hash.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 411,
+    "protein": 20.5,
+    "carbs": 44.8,
+    "fat": 16.6,
+    "fibre": 7.1
+  },
+  "dietary": [
+    "vegetarian",
+    "dairy-free"
+  ]
+}

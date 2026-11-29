@@ -1,0 +1,111 @@
+{
+  "slug": "tofu-olive-tray",
+  "title": "Tofu and courgette couscous",
+  "summary": "Firm tofu roasted with courgette and tomatoes, served on couscous with capers and basil. A warm salad that eats like a main course.",
+  "cuisine": "Mediterranean",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 33,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 280,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "courgette",
+      "grams": 220,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 140
+    },
+    {
+      "nutritionId": "couscous-dry",
+      "grams": 100
+    },
+    {
+      "nutritionId": "capers",
+      "grams": 12,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 140
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Cube the tofu, slice the courgette and garlic, and rinse the capers."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Cover the couscous with the boiling water and a pinch of salt, then cover the bowl."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Toss the tofu, courgette, tomatoes and garlic with the oil and the rest of the salt."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Roast until the courgette is tender and the tofu has coloured at the edges.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fluff the couscous and fold in the capers, basil and lemon juice. Top with the roast tofu and courgette."
+    }
+  ],
+  "image": {
+    "file": "tofu-olive-tray.webp",
+    "alt": "Tofu and courgette couscous served for dinner",
+    "credit": "Karen and Brad Emerson via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spicy_orange_glazed_tofu_w_Israeli_couscous_and_ginger_glazed_carrots_(4260850655).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 426,
+    "protein": 26.4,
+    "carbs": 45.9,
+    "fat": 15.3,
+    "fibre": 5.4
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "dairy-free"
+  ]
+}

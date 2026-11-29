@@ -1,0 +1,123 @@
+{
+  "slug": "tofu-tomato-masala",
+  "title": "Tofu and spinach coconut curry",
+  "summary": "Tofu and spinach in coconut milk with cumin and chilli, with rice. A mild curry that does not rely on a long list of ground spices.",
+  "cuisine": "Indian",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 27,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 280,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 100
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 140
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cube the tofu, chop the onion and slice the chilli. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil, soften the onion and fry the tofu with the cumin until it colours.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the garlic and chilli and stir for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour in the coconut milk and salt, fold in the spinach and lime juice, and simmer until the leaves wilt.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "tofu-tomato-masala.webp",
+    "alt": "Tofu curry with rice",
+    "credit": "Anna Korcheva via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_curry_with_rice.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 423,
+    "protein": 23.2,
+    "carbs": 41,
+    "fat": 18.4,
+    "fibre": 3.1
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "chicken-lentil-curry",
+  "title": "Chicken and lentil curry",
+  "summary": "Chicken breast and red lentils simmered with tomato, ginger and turmeric until the lentils thicken the sauce.",
+  "cuisine": "Indian",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 29,
+  "equipment": [
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "red-lentils-dry",
+      "grams": 130,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 160
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the chicken, chop the onion and grate the garlic and ginger. Rinse the lentils."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil, soften the onion and brown the chicken.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the garlic, ginger, turmeric and cumin.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 18,
+      "instruction": "Add the lentils, tomatoes, water and salt. Cover and simmer until the lentils are soft and the chicken is cooked.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Scatter the coriander over the top and serve while it is hot."
+    }
+  ],
+  "image": {
+    "file": "chicken-lentil-curry.webp",
+    "alt": "Chicken and lentil curry served for dinner",
+    "credit": "pelican from Tokyo via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_and_dall_curry_(3162472625).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 440,
+    "protein": 50.4,
+    "carbs": 43.8,
+    "fat": 6.9,
+    "fibre": 8.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

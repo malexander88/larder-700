@@ -1,0 +1,111 @@
+{
+  "slug": "beef-tomato-polenta",
+  "title": "Beef ragu on soft polenta",
+  "summary": "A short beef and tomato ragu spooned over soft polenta. The polenta is stirred with water and salt, not butter.",
+  "cuisine": "Italian",
+  "protein": "beef",
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-mince-5",
+      "grams": 260
+    },
+    {
+      "nutritionId": "polenta",
+      "grams": 90
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 260
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 1
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Chop the onion finely and slice the garlic so it fries evenly."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil, soften the onion and brown the mince. Add the garlic and oregano.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Pour in the tomatoes and half the salt and simmer until the sauce thickens.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Whisk the polenta into the boiling water with the rest of the salt and stir until thick.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Spoon the ragu over the polenta and scatter with parsley."
+    }
+  ],
+  "image": {
+    "file": "beef-tomato-polenta.webp",
+    "alt": "Beef ragu on soft polenta served for dinner",
+    "credit": "Romerito Pontes from São Carlos via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:(2014-11-22)_Cacha%C3%A7aria_Central_-_Santo_Andr%C3%A9_-_Polenta_com_ragu_de_rabada_Romerito_Pontes_(15682819590).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 406,
+    "protein": 33.1,
+    "carbs": 43.1,
+    "fat": 11.3,
+    "fibre": 3.4
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

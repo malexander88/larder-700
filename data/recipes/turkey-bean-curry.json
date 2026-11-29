@@ -1,0 +1,112 @@
+{
+  "slug": "turkey-bean-curry",
+  "title": "Turkey and green bean curry",
+  "summary": "Turkey mince and green beans in coconut milk with red curry paste, lime and basil. The beans stay a little snappy.",
+  "cuisine": "Thai",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 31,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 320
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 105,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "green-beans",
+      "grams": 140,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 100
+    },
+    {
+      "nutritionId": "red-curry-paste",
+      "grams": 14
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 190
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Halve the beans and pick the basil. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Warm the oil and fry the curry paste for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Add the mince and cook, breaking it up, until it loses its pink colour.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour in the coconut milk and salt, add the beans and simmer until they are tender.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and basil and serve."
+    }
+  ],
+  "image": {
+    "file": "turkey-bean-curry.webp",
+    "alt": "Basil fried mince with rice",
+    "credit": "Bitterschoko via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ka-phrao_mu_(basil_fried_minced_pork)_with_rice_%26_egg,_Bangkok,_2017-11-07_(4).jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 456,
+    "protein": 43.5,
+    "carbs": 46.9,
+    "fat": 10.4,
+    "fibre": 2.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

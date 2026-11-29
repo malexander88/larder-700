@@ -1,0 +1,100 @@
+{
+  "slug": "tofu-sweetcorn-tacos",
+  "title": "Tofu and sweetcorn tacos",
+  "summary": "Crumbed tofu fried with sweetcorn and cumin, wrapped in corn tortillas with lime and coriander. A quick taco with no simmer.",
+  "cuisine": "Mexican",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 13,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 300,
+      "prepNote": "crumbled and patted dry"
+    },
+    {
+      "nutritionId": "sweetcorn-canned",
+      "grams": 120,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 130
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Crumble and dry the tofu and drain the sweetcorn."
+    },
+    {
+      "minutes": 7,
+      "instruction": "Warm the oil and fry the tofu with the cumin, paprika and salt until the crumbs colour.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the sweetcorn and lime juice and toss for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Warm the tortillas and fill them with the tofu, sweetcorn and coriander.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "tofu-sweetcorn-tacos.webp",
+    "alt": "Tofu and sweetcorn tacos served for dinner",
+    "credit": "Stephanie from Austin TX via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegan_buffalo_popcorn_tofu_taco_(10313349165).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 415,
+    "protein": 23.8,
+    "carbs": 41.5,
+    "fat": 17.1,
+    "fibre": 6.5
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

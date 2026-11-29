@@ -1,0 +1,127 @@
+{
+  "slug": "egg-potato-masala",
+  "title": "Eggs with aubergine and chickpeas",
+  "summary": "Eggs simmered with aubergine, chickpeas and tomato, with cumin and paprika. A spoon curry with rice, not a potato masala.",
+  "cuisine": "Indian",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 36,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Small lidded saucepan",
+      "notes": "for the rice"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 180
+    },
+    {
+      "nutritionId": "aubergine",
+      "grams": 260,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 200,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 70,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 200
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "paprika",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 160
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cube the aubergine, chop the onion and grate the garlic. Rinse the rice and drain the chickpeas."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Simmer the eggs for 8 minutes, cool them under the tap and peel them.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil, soften the onion and fry the aubergine until it colours. Stir in the garlic, cumin and paprika.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the chickpeas, tomatoes and the rest of the salt and simmer until the sauce thickens. Halve the eggs in and scatter with coriander.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "egg-potato-masala.webp",
+    "alt": "A cooked aubergine curry",
+    "credit": "Miansari66 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baingan_Patiala.JPG",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 484,
+    "protein": 24.4,
+    "carbs": 57.7,
+    "fat": 17.3,
+    "fibre": 9.9
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "pork-coconut-beans",
+  "title": "Pork and coconut green beans",
+  "summary": "Pork mince in a thin coconut sauce with green beans, ginger and lime. A light curry you eat from a bowl, without a pile of rice.",
+  "cuisine": "Thai",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 30,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 260
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 140
+    },
+    {
+      "nutritionId": "green-beans",
+      "grams": 160,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 12,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Halve the beans and slice the ginger, garlic and chilli. Pick the basil leaves. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the mince, breaking it up, until it browns.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the ginger, garlic, chilli and beans and stir-fry for 2 minutes.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour in the coconut milk and salt and simmer until the beans are tender.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and basil and serve with the rice in warm bowls."
+    }
+  ],
+  "image": {
+    "file": "pork-coconut-beans.webp",
+    "alt": "Thai red pork curry",
+    "credit": "Takeaway via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaeng_phet_mu.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 419,
+    "protein": 32.7,
+    "carbs": 39.5,
+    "fat": 14.5,
+    "fibre": 3.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

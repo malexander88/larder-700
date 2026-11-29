@@ -1,0 +1,113 @@
+{
+  "slug": "crab-pak-choi",
+  "title": "Ginger crab with greens",
+  "summary": "White crab meat tossed with pak choi, ginger and tamari. The crab only needs heating, so it stays sweet.",
+  "cuisine": "Chinese",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "crab",
+      "grams": 180
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 160,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 170,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 10
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Halve the pak choi and slice the ginger, garlic and spring onion. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the sesame oil and stir-fry the pak choi, ginger and garlic until the leaves wilt.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the crab and tamari and toss just until the crab is hot.",
+      "heat": "medium hob",
+      "tip": "Crab turns dry if it fries. Warm it, do not brown it."
+    },
+    {
+      "minutes": 2,
+      "instruction": "Spoon everything over the rice and finish with the spring onion."
+    }
+  ],
+  "image": {
+    "file": "crab-pak-choi.webp",
+    "alt": "Ginger crab with greens served for dinner",
+    "credit": "Black Palm via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampot_pepper_crab.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 418,
+    "protein": 24.7,
+    "carbs": 69.6,
+    "fat": 4.5,
+    "fibre": 2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

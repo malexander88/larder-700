@@ -1,0 +1,111 @@
+{
+  "slug": "tofu-beet-salad",
+  "title": "Tofu and beetroot salad",
+  "summary": "Warm cumin tofu with beetroot, rocket and a lemon yoghurt dressing. A main salad with enough tofu to count as dinner.",
+  "cuisine": "Middle Eastern",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 11,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 240,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "beetroot",
+      "grams": 140,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 180,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "walnuts",
+      "grams": 28,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rocket",
+      "grams": 30
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 40
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Cube the tofu and the beetroot. Stir the yoghurt with the mint, half the lemon juice and a pinch of salt."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the tofu with the cumin and the rest of the salt until golden.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the beetroot and warm it through so it is hot but not stewed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Toss the tofu and beetroot with the rocket and the remaining lemon juice, then spoon on the yoghurt."
+    }
+  ],
+  "image": {
+    "file": "tofu-beet-salad.webp",
+    "alt": "Tofu and beetroot salad served for dinner",
+    "credit": "Wagaung at English Wikipedia via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_salad_hawker_in_Myanmar.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 426,
+    "protein": 27.4,
+    "carbs": 25.2,
+    "fat": 24,
+    "fibre": 7.5
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free"
+  ]
+}

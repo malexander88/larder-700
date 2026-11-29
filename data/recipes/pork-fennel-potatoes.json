@@ -1,0 +1,104 @@
+{
+  "slug": "pork-fennel-potatoes",
+  "title": "Pork fillet with fennel potatoes",
+  "summary": "Pork fillet roasted beside fennel and new potatoes, with lemon and parsley at the end. The fennel sweetens as it colours.",
+  "cuisine": "Mediterranean",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 37,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 360
+    },
+    {
+      "nutritionId": "fennel",
+      "grams": 240,
+      "prepNote": "cut into wedges"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 400,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Cut the fennel into wedges, halve the potatoes and slice the garlic."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Toss the potatoes and fennel with the oil, garlic and half the salt. Roast until they start to colour.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Rub the pork with the rest of the salt and the pepper."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Add the pork to the tin and roast until it is just cooked through.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 3,
+      "instruction": "Rest the pork, slice it, and toss the tin with lemon juice and parsley."
+    }
+  ],
+  "image": {
+    "file": "pork-fennel-potatoes.webp",
+    "alt": "Roast pork with potatoes",
+    "credit": "Sara Goldsmith via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_pork_loin,_potatoes_(2585116058).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 433,
+    "protein": 45.4,
+    "carbs": 36.2,
+    "fat": 11.7,
+    "fibre": 6.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

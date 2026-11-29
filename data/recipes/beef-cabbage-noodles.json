@@ -1,0 +1,109 @@
+{
+  "slug": "beef-cabbage-noodles",
+  "title": "Beef and cabbage noodles",
+  "summary": "Steak and white cabbage stir-fried with ginger and rice noodles. The cabbage should stay a little crisp.",
+  "cuisine": "Chinese",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 11,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 260,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 180,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 100
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soak the noodles, then drain. Slice the steak, ginger and garlic and shred the cabbage."
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat half the sesame oil and sear the steak. Lift it out.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the rest of the oil, the cabbage, ginger and garlic, and stir-fry until the cabbage softens at the edges.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Return the steak with the noodles, tamari and spring onion and toss to serve.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "beef-cabbage-noodles.webp",
+    "alt": "Beef and cabbage noodles served for dinner",
+    "credit": "Guilhem Vellut from Paris via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stir-fried_noodles_with_beef_@_Rice_%26_Noodle_@_Montparnasse_@_Paris_(33010651180).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 424,
+    "protein": 35.1,
+    "carbs": 47.6,
+    "fat": 10.4,
+    "fibre": 3.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

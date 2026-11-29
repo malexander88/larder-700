@@ -1,0 +1,102 @@
+{
+  "slug": "mackerel-soba",
+  "title": "Mackerel and ginger soba",
+  "summary": "Grilled mackerel flaked over buckwheat noodles with ginger, pak choi and tamari. The fish is cooked plain so the noodles can take the seasoning.",
+  "cuisine": "Japanese",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 18,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "mackerel",
+      "grams": 200
+    },
+    {
+      "nutritionId": "buckwheat-noodles",
+      "grams": 100
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 120,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 5
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the pak choi, ginger and spring onion. Boil the kettle."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Boil the noodles in the water with a pinch of salt, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Fry the mackerel in a dry pan, skin-side down if it has skin, until it flakes. Break it into pieces.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "In the noodle pan, warm the sesame oil with the ginger and pak choi, then toss in the noodles, tamari, mackerel and spring onion.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "mackerel-soba.webp",
+    "alt": "Mackerel and ginger soba served for dinner",
+    "credit": "Khanh Ha via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sticky_rice_noodle_with_Mackerel_and_chives.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 405,
+    "protein": 26.7,
+    "carbs": 34.7,
+    "fat": 17.6,
+    "fibre": 2.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

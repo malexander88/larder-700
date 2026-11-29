@@ -1,0 +1,108 @@
+{
+  "slug": "pork-mangetout-noodles",
+  "title": "Pork and mangetout noodles",
+  "summary": "Pork fillet and mangetout tossed with rice noodles, garlic and tamari. A short stir-fry that stays dry rather than saucy.",
+  "cuisine": "Chinese",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 10,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 260,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 110
+    },
+    {
+      "nutritionId": "mangetout",
+      "grams": 140
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 25,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soak the noodles in boiled water until they bend, then drain. Slice the pork, garlic, ginger and spring onion."
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the sesame oil and stir-fry the pork until it just loses its pink colour.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the mangetout, garlic and ginger and toss until the pods are bright.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold in the noodles, tamari and spring onion and serve straight away.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "pork-mangetout-noodles.webp",
+    "alt": "Pork and mangetout noodles served for dinner",
+    "credit": "Guilhem Vellut from Paris via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stir-fried_noodles_with_lacquered_pork,_My_Noodles,_Montparnasse,_Paris_003.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 422,
+    "protein": 35.4,
+    "carbs": 50.7,
+    "fat": 8.6,
+    "fibre": 2.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

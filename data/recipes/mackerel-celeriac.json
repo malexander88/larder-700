@@ -1,0 +1,98 @@
+{
+  "slug": "mackerel-celeriac",
+  "title": "Mackerel with celeriac",
+  "summary": "Mackerel fillets roasted on celeriac and lemon, with dill if you have it and parsley if you do not. The fish goes on once the celeriac has softened.",
+  "cuisine": "British",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 36,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "mackerel",
+      "grams": 220
+    },
+    {
+      "nutritionId": "celeriac",
+      "grams": 240,
+      "prepNote": "peeled and cut into batons"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 340,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Peel the celeriac and cut it into batons."
+    },
+    {
+      "minutes": 18,
+      "instruction": "Toss the celeriac with the oil and half the salt and roast until it is starting to soften.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 4,
+      "instruction": "Lay the mackerel on top and season with the rest of the salt and the pepper."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Roast until the mackerel flakes easily and the potatoes are tender.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Squeeze over the lemon juice, scatter with parsley and serve."
+    }
+  ],
+  "image": {
+    "file": "mackerel-celeriac.webp",
+    "alt": "Grilled mackerel",
+    "credit": "E4024 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uskumru_(grilled).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 422,
+    "protein": 26.3,
+    "carbs": 34.4,
+    "fat": 19.9,
+    "fibre": 5.1
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

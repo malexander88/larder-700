@@ -1,0 +1,111 @@
+{
+  "slug": "egg-fennel-salad",
+  "title": "Egg and fennel salad",
+  "summary": "Jammy eggs with shaved fennel, orange and rocket. A main salad dressed with olive oil and lemon, with enough fennel to fill the plate.",
+  "cuisine": "Mediterranean",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 29,
+  "equipment": [
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "fennel",
+      "grams": 180,
+      "prepNote": "thinly sliced"
+    },
+    {
+      "nutritionId": "quinoa-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "orange",
+      "grams": 100,
+      "prepNote": "peeled and sliced"
+    },
+    {
+      "nutritionId": "rocket",
+      "grams": 40
+    },
+    {
+      "nutritionId": "olives",
+      "grams": 25,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 12
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Thinly slice the fennel, peel and slice the orange, and halve the olives. Rinse the quinoa. Cover the eggs with water."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Simmer the quinoa in 180 g of the water with a pinch of salt until tender. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Simmer the eggs for 8 minutes, then cool them under the tap and peel them.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the fennel, orange, rocket and olives with the lemon juice, oil and salt."
+    },
+    {
+      "minutes": 2,
+      "instruction": "Halve the eggs onto the salad and serve."
+    }
+  ],
+  "image": {
+    "file": "egg-fennel-salad.webp",
+    "alt": "Fennel and orange salad",
+    "credit": "Jonathan via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennel_and_orange_salad.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 404,
+    "protein": 20.3,
+    "carbs": 35.4,
+    "fat": 20.1,
+    "fibre": 7.2
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "tofu-red-curry",
+  "title": "Tofu and bean red curry",
+  "summary": "Firm tofu and green beans in a vegan red curry and coconut sauce, with basil and lime. The tofu is fried first so it does not fall apart.",
+  "cuisine": "Thai",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 29,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 260,
+      "prepNote": "cubed and patted dry"
+    },
+    {
+      "nutritionId": "green-beans",
+      "grams": 120,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 85,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 110
+    },
+    {
+      "nutritionId": "red-curry-paste",
+      "grams": 16
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cube and dry the tofu, halve the beans, slice the pepper and pick the basil. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and fry the tofu until golden. Lift it out.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fry the curry paste for a minute, then add the pepper and beans.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour in the coconut milk and salt, return the tofu and simmer until the beans are tender.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and basil and serve."
+    }
+  ],
+  "image": {
+    "file": "tofu-red-curry.webp",
+    "alt": "Tofu and bean red curry served for dinner",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_curry_with_tofu,_egg_fried_rice_-_Little_Thai_2024-07-21.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 420,
+    "protein": 21.8,
+    "carbs": 44.3,
+    "fat": 17.3,
+    "fibre": 4.2
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

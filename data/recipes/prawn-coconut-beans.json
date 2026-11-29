@@ -1,0 +1,108 @@
+{
+  "slug": "prawn-coconut-beans",
+  "title": "Prawn and pepper coconut curry",
+  "summary": "Prawns and red pepper in a short coconut sauce with ginger, basil and lime, with rice. The prawns go in at the end so they stay tender.",
+  "cuisine": "Thai",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 240
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 140,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 130,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 100
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Halve the beans and slice the ginger and garlic."
+    },
+    {
+      "minutes": 4,
+      "instruction": "Warm the oil and fry the ginger and garlic for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the beans and coconut milk and salt and simmer until the beans are bright.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the prawns and cook until they turn pink.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and coriander and serve."
+    }
+  ],
+  "image": {
+    "file": "prawn-coconut-beans.webp",
+    "alt": "Prawn and pepper coconut curry served for dinner",
+    "credit": "Ubanerjee08 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prawn(chingri)_malai_curry.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 408,
+    "protein": 26.7,
+    "carbs": 58.4,
+    "fat": 7.5,
+    "fibre": 2.4
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

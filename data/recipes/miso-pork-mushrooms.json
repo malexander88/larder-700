@@ -1,0 +1,113 @@
+{
+  "slug": "miso-pork-mushrooms",
+  "title": "Miso pork with mushrooms",
+  "summary": "Pork fillet and chestnut mushrooms glazed with miso and ginger, with rice on the side. The miso is brushed on near the end so it does not burn.",
+  "cuisine": "Japanese",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 24,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Small bowl"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 200,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "miso-rice",
+      "grams": 18
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 4
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the pork and mushrooms. Grate the ginger and stir it into the miso with a spoon of water. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the remaining water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat the sesame oil and brown the pork. Lift it out.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Fry the mushrooms until they colour, return the pork and spoon over the miso.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve on the rice with spring onion and sesame seeds."
+    }
+  ],
+  "image": {
+    "file": "miso-pork-mushrooms.webp",
+    "alt": "Miso pork with mushrooms served for dinner",
+    "credit": "yomi955 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_miso_somen_by_yomi955.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 427,
+    "protein": 38.4,
+    "carbs": 45.5,
+    "fat": 10,
+    "fibre": 2.4
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

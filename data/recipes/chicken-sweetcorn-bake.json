@@ -1,0 +1,111 @@
+{
+  "slug": "chicken-sweetcorn-bake",
+  "title": "Baked chicken, tomato and sweetcorn",
+  "summary": "Chicken and sweetcorn baked in tomato with cumin and smoked paprika. A tray that needs nothing else on the plate.",
+  "cuisine": "Mexican",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 30,
+  "equipment": [
+    {
+      "name": "Ovenproof dish"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "sweetcorn-canned",
+      "grams": 140,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 180
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 190°C fan. Slice the chicken, chop the onion and drain the sweetcorn."
+    },
+    {
+      "minutes": 7,
+      "instruction": "Warm the oil and fry the onion and chicken until the chicken is no longer pink.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the cumin, paprika, tomatoes, sweetcorn and salt until the sauce looks even."
+    },
+    {
+      "minutes": 18,
+      "instruction": "Tip it into the dish and bake until the sauce has thickened and the chicken is cooked through.",
+      "temperatureC": 190
+    },
+    {
+      "minutes": 2,
+      "instruction": "Scatter the coriander over the top and serve while it is hot."
+    }
+  ],
+  "image": {
+    "file": "chicken-sweetcorn-bake.webp",
+    "alt": "Baked chicken, tomato and sweetcorn served for dinner",
+    "credit": "Daderot via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quiche,_homemade,_with_turkey,_chicken,_ham,_cherry_tomatoes,_green_beans,_corn,_garlic,_and_cheddar_and_Jarlsberg_cheeses_-_Massachusetts.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 411,
+    "protein": 38.7,
+    "carbs": 47.9,
+    "fat": 7.1,
+    "fibre": 3.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

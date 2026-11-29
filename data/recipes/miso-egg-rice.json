@@ -1,0 +1,103 @@
+{
+  "slug": "miso-egg-rice",
+  "title": "Miso eggs with rice",
+  "summary": "Eggs scrambled with a little miso and spinach, served on rice with spring onion. The miso goes in off a hard heat so it stays mellow.",
+  "cuisine": "Japanese",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 5,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Bowl"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 125,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 60
+    },
+    {
+      "nutritionId": "miso-rice",
+      "grams": 16
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 25,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 4
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 5,
+      "instruction": "Beat the eggs with the miso. Slice the spring onion and rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Warm the sesame oil, pour in the eggs and stir in the spinach until the eggs are just set.",
+      "heat": "low hob",
+      "tip": "Miso turns harsh if the pan is roaring. Keep the flame low."
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve on the rice with spring onion and sesame seeds."
+    }
+  ],
+  "image": {
+    "file": "miso-egg-rice.webp",
+    "alt": "Japanese fried rice and noodles",
+    "credit": "Akahito Yamabe via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramen_and_Chahan.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 422,
+    "protein": 19.6,
+    "carbs": 52.3,
+    "fat": 14.9,
+    "fibre": 2
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

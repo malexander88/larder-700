@@ -1,0 +1,111 @@
+{
+  "slug": "turkey-mushroom-polenta",
+  "title": "Turkey and mushroom polenta",
+  "summary": "Turkey mince and mushrooms in a tomato sauce, served on soft polenta. The polenta is stirred with water until it holds a spoon.",
+  "cuisine": "Italian",
+  "protein": "turkey",
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 32,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 240
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 160,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "polenta",
+      "grams": 120
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 160
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Chop the onion, slice the garlic and mushrooms."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil, soften the onion and brown the mince. Add the mushrooms and garlic.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Pour in the tomatoes, oregano and half the salt and simmer until thick.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Whisk the polenta into the boiling water with the rest of the salt and stir until thick.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Spoon the turkey and mushrooms over the polenta."
+    }
+  ],
+  "image": {
+    "file": "turkey-mushroom-polenta.webp",
+    "alt": "Polenta with mushrooms",
+    "credit": "FakirNL via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polenta_con_funghi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 430,
+    "protein": 36.3,
+    "carbs": 54.5,
+    "fat": 7.4,
+    "fibre": 4.1
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

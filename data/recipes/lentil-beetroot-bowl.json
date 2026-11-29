@@ -1,0 +1,106 @@
+{
+  "slug": "lentil-beetroot-bowl",
+  "title": "Lentil and beetroot bowl",
+  "summary": "Warm green lentils with beetroot, yoghurt, mint and lemon. A main bowl, not a side salad, with walnuts for crunch.",
+  "cuisine": "Middle Eastern",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 9,
+  "equipment": [
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "green-lentils-canned",
+      "grams": 240,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "beetroot",
+      "grams": 140,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "quinoa-dry",
+      "grams": 95,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 40
+    },
+    {
+      "nutritionId": "walnuts",
+      "grams": 16,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Drain the lentils and cube the beetroot. Stir the yoghurt with the mint, half the lemon juice and a pinch of salt."
+    },
+    {
+      "minutes": 5,
+      "instruction": "Warm the oil and cumin, add the lentils and beetroot, and heat through with the rest of the salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Toss with the rest of the lemon juice and the walnuts."
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve with the mint yoghurt spooned over."
+    }
+  ],
+  "image": {
+    "file": "lentil-beetroot-bowl.webp",
+    "alt": "Lentil and beetroot bowl served for dinner",
+    "credit": "Max Kiesler from San Francisco via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegan_French_lentil_soup_with_salad,_bread_and_tea.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 430,
+    "protein": 21.4,
+    "carbs": 57.2,
+    "fat": 13,
+    "fibre": 11.5
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free"
+  ]
+}

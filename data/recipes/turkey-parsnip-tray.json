@@ -1,0 +1,100 @@
+{
+  "slug": "turkey-parsnip-tray",
+  "title": "Turkey and parsnip tray",
+  "summary": "Turkey breast roasted with parsnips and red onion, with sage and a little oil. One tin, and the parsnips take the longest.",
+  "cuisine": "British",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 38,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-breast",
+      "grams": 320
+    },
+    {
+      "nutritionId": "parsnip",
+      "grams": 240,
+      "prepNote": "peeled and cut into batons"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 320,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 70,
+      "prepNote": "wedges"
+    },
+    {
+      "nutritionId": "sage",
+      "grams": 3,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Peel the parsnips and cut them into batons. Cut the onion into wedges and chop the sage."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Toss the parsnips and onion with the oil, sage and half the salt. Roast until the parsnips start to soften.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Rub the turkey with the rest of the salt and the pepper."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Add the turkey and roast until it is cooked through.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Rest for a couple of minutes and serve from the tin."
+    }
+  ],
+  "image": {
+    "file": "turkey-parsnip-tray.webp",
+    "alt": "Roast turkey with vegetables",
+    "credit": "Peachyeung316 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_Turkey_with_vegetables.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 411,
+    "protein": 43.5,
+    "carbs": 42.9,
+    "fat": 7.1,
+    "fibre": 7.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

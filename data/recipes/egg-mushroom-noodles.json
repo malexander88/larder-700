@@ -1,0 +1,109 @@
+{
+  "slug": "egg-mushroom-noodles",
+  "title": "Egg and pak choi soba",
+  "summary": "Soft eggs and chestnut mushrooms with buckwheat noodles, pak choi and ginger. A weeknight noodle plate with no meat in the pan.",
+  "cuisine": "Chinese",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 160,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "buckwheat-noodles",
+      "grams": 120
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 140,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 0.4
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Boil the kettle. Slice the mushrooms, pak choi and ginger. Beat the eggs with a pinch of salt."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Boil the noodles in the water with a pinch of salt until tender, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Heat half the sesame oil and scramble the eggs until just set. Tip them out.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the rest of the oil and fry the mushrooms, pak choi, ginger and chilli until the leaves wilt.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the noodles and eggs through the vegetables and serve straight away.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "egg-mushroom-noodles.webp",
+    "alt": "A plate of yakisoba noodles",
+    "credit": "Francesc Fort via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakisoba_-_Tora_Taverna_Japonesa.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 407,
+    "protein": 22.6,
+    "carbs": 43.8,
+    "fat": 15.6,
+    "fibre": 4.1
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

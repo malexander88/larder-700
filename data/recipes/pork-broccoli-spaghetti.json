@@ -1,0 +1,101 @@
+{
+  "slug": "pork-broccoli-spaghetti",
+  "title": "Pork and broccoli spaghetti",
+  "summary": "Pork mince and broccoli tossed with wholewheat spaghetti, garlic and chilli. The broccoli is boiled with the pasta so there is only one extra pan.",
+  "cuisine": "Italian",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Large saucepan"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 240
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 110
+    },
+    {
+      "nutritionId": "broccoli",
+      "grams": 180,
+      "prepNote": "small florets"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 0.5
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 900
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Boil the kettle. Cut the broccoli and slice the garlic."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Boil the spaghetti in the water with half the salt. Add the broccoli for the last 3 minutes. Drain, saving a splash of water.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Meanwhile fry the mince in the oil with the garlic and chilli until browned.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the pasta, broccoli, mince and parsley with a little of the cooking water."
+    }
+  ],
+  "image": {
+    "file": "pork-broccoli-spaghetti.webp",
+    "alt": "Pasta with sausage",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gnocchi_Salsiccia_-_Giuseppes_2026-08-17.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 414,
+    "protein": 35.5,
+    "carbs": 41.4,
+    "fat": 11.8,
+    "fibre": 7.5
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "prawn-soba-ginger",
+  "title": "Prawn and ginger soba",
+  "summary": "Buckwheat noodles with prawns, ginger and pak choi. A fast noodle supper with tamari and sesame at the end.",
+  "cuisine": "Japanese",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 15,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 260
+    },
+    {
+      "nutritionId": "buckwheat-noodles",
+      "grams": 170
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the pak choi, ginger, garlic and spring onion. Boil the kettle."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Boil the noodles in the water with a pinch of salt until tender, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the sesame oil and stir-fry the ginger, garlic and pak choi.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the prawns and cook until pink. Toss with the noodles, tamari and spring onion.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "prawn-soba-ginger.webp",
+    "alt": "Prawn and ginger soba served for dinner",
+    "credit": "City Foodsters via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hourai_Soba_-_Soba_with_a_set_of_8_small_toppings_shiitake_mushrooms,_shredded_thin_omelet,_sesame_seeds,_shrimp_tempura,_wasabi,_nori,_Japanese_leeks_and_grated_daikon_(13680927873).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 421,
+    "protein": 33.9,
+    "carbs": 58.8,
+    "fat": 5.6,
+    "fibre": 4.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

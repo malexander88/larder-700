@@ -1,0 +1,119 @@
+{
+  "slug": "beef-coconut-greens",
+  "title": "Beef and coconut greens",
+  "summary": "Steak strips in a light coconut sauce with pak choi, chilli and lime. A greens curry rather than a thick one.",
+  "cuisine": "Thai",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 26,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 260,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 120
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 140,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the steak, garlic and chilli. Halve the pak choi and pick the basil. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the oil and sear the steak until just browned. Lift it out.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fry the garlic, chilli and pak choi for 2 minutes.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Pour in the coconut milk and salt, return the steak and simmer briefly.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and basil and serve the beef with the rice."
+    }
+  ],
+  "image": {
+    "file": "beef-coconut-greens.webp",
+    "alt": "Beef and coconut greens served for dinner",
+    "credit": "Takeaway via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_beef_curry_Chiang_Mai.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 420,
+    "protein": 35.2,
+    "carbs": 38.7,
+    "fat": 13.8,
+    "fibre": 1.5
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

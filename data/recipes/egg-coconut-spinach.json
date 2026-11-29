@@ -1,0 +1,118 @@
+{
+  "slug": "egg-coconut-spinach",
+  "title": "Egg and coconut spinach",
+  "summary": "Eggs poached in a thin coconut and spinach sauce with ginger and chilli. Eat it from a bowl with a spoon.",
+  "cuisine": "Thai",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 28,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 80
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 120
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the ginger, garlic and chilli. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Warm the oil and fry the ginger, garlic and chilli for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Pour in the coconut milk and salt and add the spinach until it wilts.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Make spaces, crack in the eggs, cover, and cook until the whites set.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Squeeze the lime juice over the eggs and spinach and serve with the rice."
+    }
+  ],
+  "image": {
+    "file": "egg-coconut-spinach.webp",
+    "alt": "Egg and coconut spinach served for dinner",
+    "credit": "Sbchavan via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anda_curry(_egg_curry).JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 403,
+    "protein": 18.2,
+    "carbs": 43.5,
+    "fat": 17.3,
+    "fibre": 1.7
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

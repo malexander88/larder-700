@@ -1,0 +1,108 @@
+{
+  "slug": "pork-sweetcorn-skillet",
+  "title": "Sweetcorn pork tortillas",
+  "summary": "Pork mince fried with sweetcorn, red pepper and cumin, spooned into warm corn tortillas. Smoked paprika does the colour, not a hot paste.",
+  "cuisine": "Mexican",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 280
+    },
+    {
+      "nutritionId": "sweetcorn-canned",
+      "grams": 160,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 140,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 120
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Chop the onion, slice the pepper and drain the sweetcorn."
+    },
+    {
+      "minutes": 7,
+      "instruction": "Warm the oil and soften the onion and pepper. Add the mince and cook until browned.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the cumin, paprika, sweetcorn and salt and heat through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Warm the tortillas, then fill them with the pork and finish with lime juice and coriander.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "pork-sweetcorn-skillet.webp",
+    "alt": "Sweetcorn pork tortillas served for dinner",
+    "credit": "T.Tseng via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_shoulder_tacos.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 452,
+    "protein": 35.9,
+    "carbs": 46.5,
+    "fat": 13.5,
+    "fibre": 8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

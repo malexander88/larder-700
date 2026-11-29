@@ -1,0 +1,109 @@
+{
+  "slug": "chicken-cabbage-stir",
+  "title": "Chicken and cabbage stir-fry",
+  "summary": "Chicken breast and white cabbage stir-fried with ginger and a little tamari, with rice. The cabbage should still have some bite.",
+  "cuisine": "Chinese",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 200,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the chicken, ginger and garlic and shred the cabbage. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat the oil and stir-fry the chicken until just cooked. Lift it aside.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir-fry the cabbage, ginger and garlic for 2 minutes. Return the chicken with the tamari.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve the chicken and cabbage beside or on top of the rice."
+    }
+  ],
+  "image": {
+    "file": "chicken-cabbage-stir.webp",
+    "alt": "Chicken stir-fried with cabbage",
+    "credit": "JFVelasquez Floro via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:9786Pineapple_chicken_with_cabbage_01.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 405,
+    "protein": 40.4,
+    "carbs": 45.6,
+    "fat": 6.6,
+    "fibre": 3.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

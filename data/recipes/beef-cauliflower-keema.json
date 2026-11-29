@@ -1,0 +1,127 @@
+{
+  "slug": "beef-cauliflower-keema",
+  "title": "Beef and cauliflower keema",
+  "summary": "Lean mince and cauliflower cooked with tomato, cumin and garam masala. The cauliflower breaks down a little and stretches the mince.",
+  "cuisine": "Indian",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 38,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-mince-5",
+      "grams": 240
+    },
+    {
+      "nutritionId": "cauliflower",
+      "grams": 200,
+      "prepNote": "small florets"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 180
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 90,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 2
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Chop the onion, grate the garlic and ginger, and cut the cauliflower into small florets. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 7,
+      "instruction": "Warm the oil, soften the onion and brown the mince.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the garlic, ginger, cumin and garam masala.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 14,
+      "instruction": "Add the cauliflower, tomatoes and salt. Cover and simmer until the cauliflower is soft.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Scatter with coriander and serve the keema with the rice."
+    }
+  ],
+  "image": {
+    "file": "beef-cauliflower-keema.webp",
+    "alt": "Beef and cauliflower keema served for dinner",
+    "credit": "pelican from Tokyo via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keema_curry_(349037203).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 405,
+    "protein": 32.8,
+    "carbs": 44.6,
+    "fat": 10.6,
+    "fibre": 4.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

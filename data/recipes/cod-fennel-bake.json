@@ -1,0 +1,103 @@
+{
+  "slug": "cod-fennel-bake",
+  "title": "Cod and fennel bake",
+  "summary": "Cod baked on fennel and cherry tomatoes with garlic and olive oil. The fennel is roasted first so it is sweet by the time the fish goes in.",
+  "cuisine": "Mediterranean",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cod-raw",
+      "grams": 300
+    },
+    {
+      "nutritionId": "fennel",
+      "grams": 160,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 640,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 80
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 14
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Slice the fennel and garlic."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Toss the fennel, tomatoes and garlic with the oil and half the salt. Roast until the fennel softens.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 4,
+      "instruction": "Lay the cod on top and season with the rest of the salt."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Roast until the cod flakes easily and the fennel is soft.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Squeeze over the lemon juice, scatter with parsley and serve."
+    }
+  ],
+  "image": {
+    "file": "cod-fennel-bake.webp",
+    "alt": "A baked fish dinner",
+    "credit": "Donna Alvita via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_Salmon_for_dinner.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 432,
+    "protein": 35,
+    "carbs": 53.7,
+    "fat": 8.6,
+    "fibre": 7.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}
