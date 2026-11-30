@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import { ForkGauge } from "@/components/fork-gauge"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { cn } from "cn"
 
@@ -14,13 +15,12 @@ const links = [
 
 export function SiteHeader() {
   const pathname = usePathname()
-  const home = pathname === "/"
 
   return (
     <header className="sticky top-0 z-50 h-14 bg-background">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4">
-        <Link href="/" className={cn("text-sm tracking-tight text-foreground/80", home && "sr-only")}>
-          Low Cal Dinners
+        <Link href="/" aria-label="Low Cal Dinners" className="text-foreground">
+          <ForkGauge className="size-8" />
         </Link>
         <nav className="ml-auto hidden items-center gap-1 md:flex" aria-label="Primary">
           {links.map((link) => {

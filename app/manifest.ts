@@ -9,7 +9,12 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Tasty dinners under 700 calories",
     start_url: "/",
     display: "standalone",
-    background_color: "#f6f1e7",
-    theme_color: "#1c3d32",
+    background_color: "#050505",
+    theme_color: "#050505",
+    icons: [
+      { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
+      { src: "/icons/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+    ],
   }
 }

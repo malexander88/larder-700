@@ -25,6 +25,7 @@ import { addToShoppingList } from "@/lib/shopping-list"
 import { homeSections } from "@/lib/home-feed"
 import { constraintChips, pantryCoverage, parseSmartQuery, removePantryMode, removePhrase, SEARCH_SUGGESTIONS, searchRecipes, unrecognizedKeywords, type PantryScore } from "@/lib/smart-search"
 import { FavouriteButton } from "@/components/favourite-button"
+import { ForkGauge } from "@/components/fork-gauge"
 import { useScrollRestoration } from "@/components/use-scroll-restoration"
 import { cn } from "cn"
 
@@ -180,8 +181,10 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
         )}
         {!filters.query ? (
           <div className="relative text-center">
-            <h1 className="text-[2.5rem] leading-none font-semibold tracking-[-0.055em]">Low Cal Dinners</h1>
-            <p className="mt-2 text-sm text-white/45">{catalog.length} dinners under 700 kcal</p>
+            <h1 className="flex justify-center">
+              <ForkGauge className="size-11" />
+            </h1>
+            <p className="mt-2 text-sm text-foreground/45">{catalog.length} dinners under 700 kcal</p>
           </div>
         ) : (
           <h1 className="sr-only">Search results</h1>

@@ -1,4 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#1f6a43"/>
-  <text x="16" y="21" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#f6f1e7">700</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <clipPath id="c3-clip">
+      <rect width="1024" height="1024" rx="230" ry="230"/>
+    </clipPath>
+    <radialGradient id="c3-bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0%" stop-color="#161616"/>
+      <stop offset="58%" stop-color="#0C0C0C"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="c3-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="38%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="c3-glow" x="-80%" y="-80%" width="260%" height="260%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="16" result="b1"/>
+      <feColorMatrix in="b1" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.44 0" result="g1"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b2"/>
+      <feColorMatrix in="b2" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.28 0" result="g2"/>
+      <feMerge>
+        <feMergeNode in="g1"/>
+        <feMergeNode in="g2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#c3-clip)">
+    <rect width="1024" height="1024" fill="url(#c3-bg)"/>
+    <rect width="1024" height="1024" fill="url(#c3-sheen)"/>
+    <rect x="1.5" y="1.5" width="1021" height="1021" rx="229" ry="229" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+    <g filter="url(#c3-glow)">
+      <path d="M 340.85 727.07 A 278 278 0 1 1 757.46 638.51" fill="none" stroke="#F4F4F2" stroke-width="38" stroke-linecap="round"/>
+      <g fill="#F4F4F2">
+        <rect x="418" y="318" width="44" height="188" rx="22"/>
+        <rect x="490" y="318" width="44" height="188" rx="22"/>
+        <rect x="562" y="318" width="44" height="188" rx="22"/>
+        <rect x="418" y="474" width="188" height="44" rx="12"/>
+        <rect x="487" y="500" width="50" height="232" rx="25"/>
+      </g>
+    </g>
+  </g>
 </svg>
