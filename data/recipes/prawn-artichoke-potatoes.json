@@ -1,0 +1,102 @@
+{
+  "slug": "prawn-artichoke-potatoes",
+  "title": "Prawns with artichokes",
+  "summary": "Prawns tossed with artichoke hearts, lemon and parsley, with boiled new potatoes. A short fry after the potatoes are done.",
+  "cuisine": "Mediterranean",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Colander"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 240
+    },
+    {
+      "nutritionId": "artichoke-hearts",
+      "grams": 180,
+      "prepNote": "drained and halved"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 680,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Halve the potatoes and artichokes and slice the garlic."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Simmer the potatoes in the water with half the salt until tender, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Warm the oil and garlic and fry the prawns until they turn pink.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the artichokes, lemon juice, parsley and the rest of the salt. Toss with the potatoes and serve."
+    }
+  ],
+  "image": {
+    "file": "prawn-artichoke-potatoes.webp",
+    "alt": "Garlic prawns",
+    "credit": "Kgbo via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garlic_prawns_at_Southport_Surf_Life_Saving_Club.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 402,
+    "protein": 29.3,
+    "carbs": 59.1,
+    "fat": 5.3,
+    "fibre": 9.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

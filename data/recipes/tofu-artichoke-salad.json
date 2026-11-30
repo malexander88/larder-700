@@ -1,0 +1,104 @@
+{
+  "slug": "tofu-artichoke-salad",
+  "title": "Tofu and artichoke salad",
+  "summary": "Warm tofu with artichoke hearts, rocket and lemon, plus a few new potatoes so the plate is filling. Olives add the salt.",
+  "cuisine": "Mediterranean",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 240,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "artichoke-hearts",
+      "grams": 160,
+      "prepNote": "drained and halved"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 480,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "rocket",
+      "grams": 40
+    },
+    {
+      "nutritionId": "olives",
+      "grams": 20,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Cube the tofu and halve the potatoes, artichokes and olives."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Simmer the potatoes in the water with half the salt until tender, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Fry the tofu in half the oil with the rest of the salt until golden.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the potatoes, artichokes, rocket and olives with the lemon juice and the remaining oil. Top with the tofu."
+    }
+  ],
+  "image": {
+    "file": "tofu-artichoke-salad.webp",
+    "alt": "Tofu salad on a plate",
+    "credit": "Vegan Feast Catering via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Me_Casa_Tofu_Salad_(3725200257).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 405,
+    "protein": 22,
+    "carbs": 45.1,
+    "fat": 15.1,
+    "fibre": 8.8
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

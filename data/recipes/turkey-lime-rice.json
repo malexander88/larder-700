@@ -1,0 +1,105 @@
+{
+  "slug": "turkey-lime-rice",
+  "title": "Turkey and cucumber rice",
+  "summary": "Turkey mince with cumin, served on rice with cucumber, mint and yoghurt. A cool bowl rather than a chilli fry.",
+  "cuisine": "Thai",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 280
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 125,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 100,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 70
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Dice the cucumber and chop the mint. Stir the yoghurt with half the mint, the lemon juice and a pinch of salt. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the mince with the cumin and the rest of the salt until cooked.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve the mince on the rice with the cucumber and the mint yoghurt."
+    }
+  ],
+  "image": {
+    "file": "turkey-lime-rice.webp",
+    "alt": "Turkey with salad",
+    "credit": "HaJunkiyada via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Turkey_Sandwich_with_Israeli_Salad_and_Pickles.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 434,
+    "protein": 41.8,
+    "carbs": 52.1,
+    "fat": 6.4,
+    "fibre": 1.1
+  },
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ]
+}

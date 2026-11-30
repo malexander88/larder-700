@@ -1,0 +1,112 @@
+{
+  "slug": "beef-lime-coconut",
+  "title": "Beef and lime coconut bowl",
+  "summary": "Steak strips in a thin coconut sauce with lime, chilli and spinach, with rice. A light bowl rather than a thick curry.",
+  "cuisine": "Thai",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 260,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 85,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 140
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 80
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 14
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 190
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the steak, garlic and chilli. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the oil and sear the steak until just browned. Lift it out.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Fry the garlic and chilli, pour in the coconut milk and salt, and add the spinach.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Return the steak, stir in the lime juice and serve with the rice."
+    }
+  ],
+  "image": {
+    "file": "beef-lime-coconut.webp",
+    "alt": "Thai beef curry",
+    "credit": "Iudexvivorum via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_green_curry_-_Chiang_Mai_-_2017-07-08_(002).jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 417,
+    "protein": 35,
+    "carbs": 36.9,
+    "fat": 14.4,
+    "fibre": 1.6
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

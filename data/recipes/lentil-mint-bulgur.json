@@ -1,0 +1,99 @@
+{
+  "slug": "lentil-mint-bulgur",
+  "title": "Lentil and mint bulgur",
+  "summary": "Green lentils and bulgur warmed with cumin, mint and lemon, with a spoon of yoghurt. A grain bowl that stands as dinner.",
+  "cuisine": "Middle Eastern",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "green-lentils-canned",
+      "grams": 280,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "bulgur",
+      "grams": 120
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 50
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 14
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Drain the lentils. Stir the yoghurt with half the mint and a pinch of salt."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Simmer the bulgur in the water with a pinch of salt until the water is gone. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Warm the oil and cumin, add the lentils and heat them through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold the lentils into the bulgur with the lemon juice, the rest of the mint and the salt. Serve with the yoghurt."
+    }
+  ],
+  "image": {
+    "file": "lentil-mint-bulgur.webp",
+    "alt": "Herbed bulgur salad",
+    "credit": "Noumenon via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kisir.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 406,
+    "protein": 22,
+    "carbs": 66.2,
+    "fat": 5.9,
+    "fibre": 12
+  },
+  "dietary": [
+    "vegetarian"
+  ]
+}

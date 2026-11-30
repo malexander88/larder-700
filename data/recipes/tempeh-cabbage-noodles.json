@@ -1,0 +1,105 @@
+{
+  "slug": "tempeh-cabbage-noodles",
+  "title": "Tempeh and carrot fried rice",
+  "summary": "Crumbed tempeh fried with carrot and peas, then tossed through rice. A dry fry with sesame, not a noodle dish.",
+  "cuisine": "Chinese",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tempeh",
+      "grams": 200,
+      "prepNote": "crumbled"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 100,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 80
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 5
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Crumble the tempeh, grate the carrot and slice the spring onion. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Spread it on a plate.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the sesame oil and fry the tempeh until the crumbs colour.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the carrot, peas and rice and toss until hot. Finish with sesame seeds and spring onion.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "tempeh-cabbage-noodles.webp",
+    "alt": "Fried tempeh",
+    "credit": "DARMAS BUDI SANTOSO via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempe_goreng.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 485,
+    "protein": 26,
+    "carbs": 58.6,
+    "fat": 16.3,
+    "fibre": 9.4
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

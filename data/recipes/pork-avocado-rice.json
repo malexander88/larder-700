@@ -1,0 +1,111 @@
+{
+  "slug": "pork-avocado-rice",
+  "title": "Pork and avocado rice",
+  "summary": "Cumin pork mince on rice with avocado, tomato and lime. The avocado stays raw so the bowl tastes fresh.",
+  "cuisine": "Mexican",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 260
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 95,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "avocado",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 100,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 40,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 210
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Chop the onion, halve the tomatoes and slice the avocado. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 7,
+      "instruction": "Warm the oil and fry the onion and mince with the cumin until the mince browns.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve the mince on the rice with avocado, tomato, lime juice and coriander."
+    }
+  ],
+  "image": {
+    "file": "pork-avocado-rice.webp",
+    "alt": "Pork with rice",
+    "credit": "Checkingfax via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnitas_plate_lunch_or_dinner.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 450,
+    "protein": 32.6,
+    "carbs": 42.1,
+    "fat": 16.7,
+    "fibre": 4.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

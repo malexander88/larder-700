@@ -1,0 +1,96 @@
+{
+  "slug": "pork-pea-spaghetti",
+  "title": "Pork and pea spaghetti",
+  "summary": "Pork mince and peas tossed with wholewheat spaghetti, garlic and parsley. The peas go into the pasta water for the last two minutes.",
+  "cuisine": "Italian",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 5,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large saucepan"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 240
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 110
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 140
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 900
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 5,
+      "instruction": "Boil the kettle and slice the garlic ready for the mince."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Boil the spaghetti in the water with half the salt. Add the peas for the last 2 minutes, then drain, saving a splash of water.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Meanwhile fry the mince in the oil with the garlic until browned.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Toss the spaghetti, peas, mince and parsley with a splash of the cooking water."
+    }
+  ],
+  "image": {
+    "file": "pork-pea-spaghetti.webp",
+    "alt": "Pork and pea spaghetti served for dinner",
+    "credit": "Silar via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:04666_Polish_spaghetti_pasta_with_sauce_made_of_pork_meat,_tomatoes,_garlic_and_olive.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 439,
+    "protein": 36.8,
+    "carbs": 46.4,
+    "fat": 11.7,
+    "fibre": 8.6
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

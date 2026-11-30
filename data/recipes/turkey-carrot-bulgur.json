@@ -1,0 +1,107 @@
+{
+  "slug": "turkey-carrot-bulgur",
+  "title": "Turkey and carrot bulgur",
+  "summary": "Turkey mince with carrot, cumin and bulgur, finished with mint and lemon. The bulgur swells in the pan juices.",
+  "cuisine": "Middle Eastern",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 260
+    },
+    {
+      "nutritionId": "bulgur",
+      "grams": 125
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 120,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Chop the onion and grate the carrot so it cooks quickly in the pan."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the onion and mince until the mince loses its pink colour.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the grated carrot and cumin and cook for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Add the bulgur, water and salt. Cover and cook until the bulgur is swollen.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the mint and lemon juice and serve the bulgur while it is hot."
+    }
+  ],
+  "image": {
+    "file": "turkey-carrot-bulgur.webp",
+    "alt": "Couscous with vegetables",
+    "credit": "Lmmima via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroccan_cuscus,_from_Casablanca,_September_2018.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 442,
+    "protein": 39.3,
+    "carbs": 53.4,
+    "fat": 7.9,
+    "fibre": 7.5
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

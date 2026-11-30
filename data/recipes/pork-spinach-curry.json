@@ -1,0 +1,118 @@
+{
+  "slug": "pork-spinach-curry",
+  "title": "Pork and spinach curry",
+  "summary": "Pork fillet simmered with spinach, tomato and ginger, with a small bowl of rice. The spinach goes in at the end so it stays green.",
+  "cuisine": "Indian",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 29,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 120
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 85,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 200
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 2.5
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 190
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the pork, chop the onion and grate the garlic and ginger. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil, soften the onion and brown the pork.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the garlic, ginger and garam masala until fragrant.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the tomatoes and salt, simmer, then fold in the spinach until it wilts. Serve with the rice.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "pork-spinach-curry.webp",
+    "alt": "Meat and spinach curry",
+    "credit": "Miansari66 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palak_Gosht.JPG",
+    "license": "Public domain"
+  },
+  "statedPerServing": {
+    "calories": 414,
+    "protein": 37.8,
+    "carbs": 43.5,
+    "fat": 9.8,
+    "fibre": 3.5
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

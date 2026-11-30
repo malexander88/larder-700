@@ -1,0 +1,113 @@
+{
+  "slug": "tofu-pepper-rice",
+  "title": "Tofu and pepper rice",
+  "summary": "Cumin-crusted tofu with red and green peppers, folded through rice with lime. A mild pepper bowl without a chilli paste.",
+  "cuisine": "Mexican",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 280,
+      "prepNote": "cubed and patted dry"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 125,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "green-pepper",
+      "grams": 70,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Cube and dry the tofu and slice both peppers. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and fry the tofu with the cumin, paprika and salt until golden.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the peppers and toss until they soften. Fold through the rice, lime juice and coriander.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "tofu-pepper-rice.webp",
+    "alt": "Salt and pepper tofu",
+    "credit": "Alpha from Melbourne via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salt_and_Pepper_Tofu_-_Little_Beijing_AUD15.80_(4714471644).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 451,
+    "protein": 23.3,
+    "carbs": 56.6,
+    "fat": 14.6,
+    "fibre": 3.2
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

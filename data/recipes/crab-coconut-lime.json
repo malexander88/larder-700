@@ -1,0 +1,108 @@
+{
+  "slug": "crab-coconut-lime",
+  "title": "Crab and lime coconut soup",
+  "summary": "White crab meat warmed in coconut milk with lime, chilli and spinach, with rice on the side. The crab is only heated through.",
+  "cuisine": "Thai",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Small lidded saucepan",
+      "notes": "for the rice"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "crab",
+      "grams": 200
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 170,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 120
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 70
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 14
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the ginger and chilli. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in 180 g of the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Simmer the ginger and chilli in the coconut milk with the rest of the water and the salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the crab and spinach and heat until the leaves wilt. Do not boil hard.",
+      "heat": "low hob",
+      "tip": "Crab turns dry if it boils. Warm it gently."
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and serve with the rice."
+    }
+  ],
+  "image": {
+    "file": "crab-coconut-lime.webp",
+    "alt": "Bowl of crab soup",
+    "credit": "Jo Anna Barber from Hillsborough via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:She-Crab_Soup.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 431,
+    "protein": 26,
+    "carbs": 69.4,
+    "fat": 5.5,
+    "fibre": 1.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

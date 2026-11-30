@@ -1,0 +1,101 @@
+{
+  "slug": "tuna-pea-spaghetti",
+  "title": "Tuna and pea spaghetti",
+  "summary": "Tuna in spring water and peas tossed with wholewheat spaghetti, lemon and parsley. A store-cupboard pasta that still feels like a meal.",
+  "cuisine": "Italian",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 5,
+  "cookMinutes": 17,
+  "equipment": [
+    {
+      "name": "Large saucepan"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tuna-water",
+      "grams": 180,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 150
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 100
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 900
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 5,
+      "instruction": "Boil the kettle, slice the garlic and drain the tuna."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Boil the spaghetti in the water with half the salt. Add the peas for the last 2 minutes, then drain, saving a splash.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Warm the oil and garlic for a minute until the garlic smells sweet.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Toss the spaghetti, peas, tuna, lemon juice and parsley with a splash of cooking water."
+    }
+  ],
+  "image": {
+    "file": "tuna-pea-spaghetti.webp",
+    "alt": "Tuna and pea spaghetti served for dinner",
+    "credit": "10Rosso via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spaghetti_al_tonno.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 435,
+    "protein": 35.7,
+    "carbs": 57.2,
+    "fat": 7,
+    "fibre": 9.4
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

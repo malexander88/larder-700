@@ -1,0 +1,100 @@
+{
+  "slug": "egg-carrot-rice",
+  "title": "Egg and carrot fried rice",
+  "summary": "Eggs scrambled with carrot, spring onion and rice. The rice is cooked and spread out first so it fries instead of steaming.",
+  "cuisine": "Chinese",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Box grater"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 130,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 100,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 10
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 240
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Grate the carrot, slice the spring onion and beat the eggs with a pinch of salt. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Spread it on a plate so the steam escapes.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Heat half the oil and scramble the eggs until just set. Tip them out.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the rest of the oil, the carrot and rice, and toss until hot. Fold in the eggs, tamari and spring onion.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "egg-carrot-rice.webp",
+    "alt": "Egg fried rice",
+    "credit": "Alpha from Melbourne via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Special_Fried_Rice_-_Dumplings_Plus_AUD7_(3522091044).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 432,
+    "protein": 18.6,
+    "carbs": 57,
+    "fat": 14.4,
+    "fibre": 2.4
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "pepper-egg-rice",
+  "title": "Pepper eggs with rice",
+  "summary": "Eggs scrambled with red and green peppers, cumin and tomato, on rice. A mild pepper fry without a chilli paste.",
+  "cuisine": "Mexican",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 125,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 120,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "green-pepper",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 80,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the peppers, halve the tomatoes and beat the eggs with a pinch of salt. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the peppers with the cumin until they soften.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the tomatoes and eggs and stir until the eggs are just set. Serve on the rice with coriander.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "pepper-egg-rice.webp",
+    "alt": "Eggs with peppers and tomato",
+    "credit": "Luca Nebuloni from Milan via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huevos_Rancheros_(11494813583).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 427,
+    "protein": 18.7,
+    "carbs": 56,
+    "fat": 14.3,
+    "fibre": 3.1
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

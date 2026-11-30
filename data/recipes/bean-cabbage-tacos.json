@@ -1,0 +1,108 @@
+{
+  "slug": "bean-cabbage-tacos",
+  "title": "Black bean and pepper tortillas",
+  "summary": "Black beans and red pepper warmed with cumin, piled into corn tortillas with sweetcorn and lime. A vegan taco without cabbage.",
+  "cuisine": "Mexican",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 11,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "black-beans-canned",
+      "grams": 280,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 140,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sweetcorn-canned",
+      "grams": 100,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 140
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 50,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 14
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Drain the beans and sweetcorn, slice the pepper and chop the onion finely."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and soften the onion and pepper. Add the beans, sweetcorn, cumin and salt and heat through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the remaining lime juice and taste the beans for salt."
+    },
+    {
+      "minutes": 3,
+      "instruction": "Warm the tortillas and fill them with the beans, cabbage and coriander.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "bean-cabbage-tacos.webp",
+    "alt": "Black bean tacos",
+    "credit": "Jennifer from Vancouver via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetables_and_Black_Bean_Tacos_(7212559656).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 404,
+    "protein": 17.2,
+    "carbs": 68.1,
+    "fat": 6.9,
+    "fibre": 16.6
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

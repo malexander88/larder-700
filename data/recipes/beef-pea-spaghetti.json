@@ -1,0 +1,100 @@
+{
+  "slug": "beef-pea-spaghetti",
+  "title": "Beef and pea spaghetti",
+  "summary": "Beef mince and peas with wholewheat spaghetti, garlic and chilli. A straightforward ragu that uses the pasta water to loosen the sauce.",
+  "cuisine": "Italian",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 5,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large saucepan"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-mince-5",
+      "grams": 240
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 110
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 130
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 0.4
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 900
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 5,
+      "instruction": "Boil the kettle and slice the garlic ready for the mince."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Boil the spaghetti in the water with half the salt. Add the peas for the last 2 minutes and drain, saving a splash of water.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Fry the mince in the oil with the garlic and chilli until browned.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Toss the pasta, peas, mince and parsley with a little cooking water."
+    }
+  ],
+  "image": {
+    "file": "beef-pea-spaghetti.webp",
+    "alt": "Spaghetti with beef and peas",
+    "credit": "HaJunkiyada via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Spaghetti_bolognese_with_peas.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 435,
+    "protein": 36.5,
+    "carbs": 45.8,
+    "fat": 11.7,
+    "fibre": 8.4
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

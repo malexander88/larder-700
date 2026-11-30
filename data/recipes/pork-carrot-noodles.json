@@ -1,0 +1,104 @@
+{
+  "slug": "pork-carrot-noodles",
+  "title": "Pork and carrot rice noodles",
+  "summary": "Pork fillet and carrot matchsticks tossed with rice noodles, garlic and tamari. A short dry fry, with the carrot still a little sweet.",
+  "cuisine": "Chinese",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 12,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Box grater"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 110
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 140,
+      "prepNote": "cut into matchsticks"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soak the noodles in boiled water until they bend, then drain. Slice the pork and garlic and cut the carrot into matchsticks."
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat the sesame oil and stir-fry the pork until it just loses its pink colour.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the carrot and garlic and toss until the carrot is bright but still crisp.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold in the noodles, tamari and spring onion and serve at once.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "pork-carrot-noodles.webp",
+    "alt": "Pork noodles",
+    "credit": "jeffreyw via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_lo_mein_(6023224149).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 437,
+    "protein": 35.8,
+    "carbs": 53.6,
+    "fat": 8.9,
+    "fibre": 2.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

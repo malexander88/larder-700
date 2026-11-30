@@ -1,0 +1,103 @@
+{
+  "slug": "garlic-pork-basil",
+  "title": "Garlic pork with basil rice",
+  "summary": "Pork mince fried with a lot of garlic and basil, served on rice. The basil goes in off the heat so it stays fragrant.",
+  "cuisine": "Thai",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 280
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 115,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 16,
+      "prepNote": "leaves picked"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 14,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Chop the garlic, slice the chilli and pick the basil. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and fry the mince, breaking it up, until browned. Add the garlic and chilli.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Take the pan off the heat, toss through the basil and lime juice, and serve on the rice."
+    }
+  ],
+  "image": {
+    "file": "garlic-pork-basil.webp",
+    "alt": "Garlic pork with basil rice served for dinner",
+    "credit": "T.Tseng via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moo_sadoong_-_%E2%80%98startled_pig%E2%80%99_%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B8%AA%E0%B8%B0%E0%B8%94%E0%B8%B8%E0%B9%89%E0%B8%87-_grilled_pork,_basil,_lemongrass,_garlic,_fish_sauce,_lime,_chile,_onions,_cilantro.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 431,
+    "protein": 34.5,
+    "carbs": 47.6,
+    "fat": 11.3,
+    "fibre": 0.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

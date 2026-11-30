@@ -1,0 +1,107 @@
+{
+  "slug": "turkey-lentil-dal",
+  "title": "Turkey and spinach lentil pot",
+  "summary": "Turkey mince and red lentils cooked in coconut milk with spinach, ginger and lime. No tomato, so the pot stays pale and creamy.",
+  "cuisine": "Indian",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 28,
+  "equipment": [
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 260
+    },
+    {
+      "nutritionId": "red-lentils-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 140
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 80
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 12,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Grate the ginger and rinse the lentils until the water runs clearer."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and brown the mince with the ginger and turmeric.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 16,
+      "instruction": "Add the lentils, water and salt. Cover and simmer until the lentils are soft.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the coconut milk and spinach and warm until the leaves wilt.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Add the lime juice and serve the pot in warm bowls."
+    }
+  ],
+  "image": {
+    "file": "turkey-lentil-dal.webp",
+    "alt": "Lentil dal with flatbread",
+    "credit": "Wind Hashira via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dal_tadka_and_naan.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 418,
+    "protein": 46.1,
+    "carbs": 33.4,
+    "fat": 11.1,
+    "fibre": 6.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "beef-brussels-tray",
+  "title": "Beef and Brussels tray",
+  "summary": "Frying steak roasted with Brussels sprouts and carrots, with a little mustard in the oil. A one-tin supper.",
+  "cuisine": "British",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Small bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 280
+    },
+    {
+      "nutritionId": "brussels",
+      "grams": 220,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 280,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 120,
+      "prepNote": "batons"
+    },
+    {
+      "nutritionId": "dijon-gf",
+      "grams": 12
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Halve the sprouts and cut the carrots into batons. Stir the mustard into the oil with half the salt."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Toss the carrots and sprouts with two thirds of the mustard oil. Roast until they start to colour.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Rub the steak with the rest of the mustard oil, salt and pepper."
+    },
+    {
+      "minutes": 10,
+      "instruction": "Add the steak and roast until it is cooked to your liking.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Rest the steak for a minute, slice it and serve with the vegetables."
+    }
+  ],
+  "image": {
+    "file": "beef-brussels-tray.webp",
+    "alt": "Beef and Brussels tray served for dinner",
+    "credit": "Famartin via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-06-12_12_36_55_A_plate_of_rice,_carrots,_brussels_sprouts,_mushrooms_and_beef_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 404,
+    "protein": 39.7,
+    "carbs": 31.6,
+    "fat": 13.2,
+    "fibre": 8.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

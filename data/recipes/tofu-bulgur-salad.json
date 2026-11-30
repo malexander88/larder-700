@@ -1,0 +1,102 @@
+{
+  "slug": "tofu-bulgur-salad",
+  "title": "Tofu and bulgur salad",
+  "summary": "Warm cumin tofu on bulgur with cucumber, mint and lemon. A main salad with enough grain and tofu for dinner.",
+  "cuisine": "Middle Eastern",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 260,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "bulgur",
+      "grams": 125
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 80,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 14
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Cube the tofu and dice the cucumber. Rinse the bulgur if it is dusty."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Simmer the bulgur in the water with a pinch of salt until the water is absorbed. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm half the oil and fry the tofu with the cumin and the rest of the salt until golden.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fluff the bulgur and fold in the cucumber, mint, lemon juice and the remaining oil. Top with the tofu."
+    }
+  ],
+  "image": {
+    "file": "tofu-bulgur-salad.webp",
+    "alt": "Tofu and bulgur salad served for dinner",
+    "credit": "Karen and Brad Emerson via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemony_bulgur_with_asparagus_and_spinach_w_tofu_(3410831762).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 427,
+    "protein": 24.3,
+    "carbs": 48.1,
+    "fat": 15.2,
+    "fibre": 6.1
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "egg-olive-tomatoes",
+  "title": "Eggs with olives and tomatoes",
+  "summary": "Eggs baked in cherry tomatoes and black olives with oregano. New potatoes roast in the same tin so the plate is complete.",
+  "cuisine": "Mediterranean",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 32,
+  "equipment": [
+    {
+      "name": "Ovenproof frying pan or dish"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 600,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 120
+    },
+    {
+      "nutritionId": "olives",
+      "grams": 25,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 1
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Halve the potatoes and olives and slice the garlic."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Toss the potatoes with half the oil, the garlic and half the salt. Roast until they start to soften.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the tomatoes, olives and oregano. Make four dips and crack in the eggs."
+    },
+    {
+      "minutes": 10,
+      "instruction": "Bake until the egg whites are set and the yolks are still soft.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Season the eggs with a little salt and serve them from the tin with the potatoes."
+    }
+  ],
+  "image": {
+    "file": "egg-olive-tomatoes.webp",
+    "alt": "Eggs with olives and tomatoes served for dinner",
+    "credit": "Daderot via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salad_of_boiled_eggs,_potatoes,_and_peas,_served_cold_with_tomatoes,_vinegar_carrot,_olive_oil,_black_pepper,_and_garlic_sea_salt_-_Massachusetts.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 416,
+    "protein": 19.4,
+    "carbs": 49,
+    "fat": 15.8,
+    "fibre": 5.8
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

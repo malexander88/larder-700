@@ -1,0 +1,105 @@
+{
+  "slug": "chicken-carrot-rice",
+  "title": "Chicken and carrot fried rice",
+  "summary": "Chicken breast and grated carrot fried with cooked rice and tamari. A simple fried rice with the chicken sliced thin.",
+  "cuisine": "Chinese",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Box grater"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 125,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 80,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the chicken and garlic, grate the carrot and slice the spring onion. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Spread it out so it steams off.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat the oil and stir-fry the chicken and garlic until just cooked.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the rice, carrot and tamari and toss until hot. Finish with spring onion.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "chicken-carrot-rice.webp",
+    "alt": "Chicken fried rice",
+    "credit": "Vee Satayamas from Bangkok via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_chicken_(17234644521).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 429,
+    "protein": 38.2,
+    "carbs": 54.3,
+    "fat": 6.5,
+    "fibre": 2.1
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

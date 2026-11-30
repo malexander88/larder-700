@@ -1,0 +1,107 @@
+{
+  "slug": "mozzarella-egg-bake",
+  "title": "Mozzarella and egg tomato bake",
+  "summary": "Eggs baked in tomato with light mozzarella and oregano, with a small portion of wholewheat spaghetti on the side.",
+  "cuisine": "Italian",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 24,
+  "equipment": [
+    {
+      "name": "Ovenproof dish"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "mozzarella-light",
+      "grams": 80,
+      "prepNote": "torn"
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 80
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 300
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 1
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Heat the oven to 190°C fan. Slice the garlic and boil the kettle."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil, soften the garlic, and stir in the tomatoes, oregano and salt. Pour into the dish.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Make four dips, crack in the eggs and scatter the mozzarella over."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Bake until the whites are set. Meanwhile boil the spaghetti in the water until tender and drain.",
+      "temperatureC": 190
+    },
+    {
+      "minutes": 2,
+      "instruction": "Scatter with basil and serve the eggs with the spaghetti."
+    }
+  ],
+  "image": {
+    "file": "mozzarella-egg-bake.webp",
+    "alt": "Baked eggs in tomato",
+    "credit": "Calliopejen1 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 413,
+    "protein": 27.1,
+    "carbs": 34.1,
+    "fat": 18.7,
+    "fibre": 5.1
+  },
+  "dietary": [
+    "vegetarian"
+  ]
+}

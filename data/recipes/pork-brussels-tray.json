@@ -1,0 +1,100 @@
+{
+  "slug": "pork-brussels-tray",
+  "title": "Pork and Brussels tray",
+  "summary": "Pork fillet roasted with Brussels sprouts and red onion, with sage in the oil. The sprouts go in later so they char rather than stew.",
+  "cuisine": "British",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 36,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 320
+    },
+    {
+      "nutritionId": "brussels",
+      "grams": 280,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 100,
+      "prepNote": "wedges"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 360,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "sage",
+      "grams": 3,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Halve the sprouts and potatoes and cut the onion into wedges. Chop the sage."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Toss the potatoes and onion with half the oil, the sage and half the salt. Roast until the potatoes start to colour.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Rub the pork with the rest of the salt and the pepper. Toss the sprouts with the remaining oil."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Add the pork and sprouts and roast until the pork is just cooked and the sprouts are charred at the edges.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Rest the pork for a couple of minutes, slice it and serve with the tin."
+    }
+  ],
+  "image": {
+    "file": "pork-brussels-tray.webp",
+    "alt": "Pork and Brussels tray served for dinner",
+    "credit": "Cajsa Lilliehook from Portland via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saut%C3%A9ed_Brussels_Sprouts_%26_Pork_(11015646274).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 428,
+    "protein": 44.2,
+    "carbs": 37.3,
+    "fat": 11.2,
+    "fibre": 9.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

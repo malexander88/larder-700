@@ -1,0 +1,103 @@
+{
+  "slug": "prawn-edamame-rice",
+  "title": "Prawn and edamame rice",
+  "summary": "Prawns and edamame tossed with rice, ginger and tamari. The rice is cooked first and then fried briefly.",
+  "cuisine": "Japanese",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 240
+    },
+    {
+      "nutritionId": "edamame",
+      "grams": 120
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 130,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 10
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 210
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the ginger and spring onion. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Spread it on a plate.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the sesame oil and fry the ginger and prawns until the prawns turn pink.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the rice, edamame and tamari and toss until hot. Finish with spring onion.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "prawn-edamame-rice.webp",
+    "alt": "Prawn rice bowl",
+    "credit": "pelican from Tokyo via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_bowl_topped_with_shrimp_tempura_(8281030764).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 424,
+    "protein": 32.6,
+    "carbs": 57.5,
+    "fat": 7.1,
+    "fibre": 4
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

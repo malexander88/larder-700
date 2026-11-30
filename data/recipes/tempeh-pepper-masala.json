@@ -1,0 +1,113 @@
+{
+  "slug": "tempeh-pepper-masala",
+  "title": "Coconut tempeh with spinach",
+  "summary": "Crumbed tempeh and spinach in coconut milk with ginger and lime, with rice. No tomato and no garam masala.",
+  "cuisine": "Indian",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 24,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tempeh",
+      "grams": 220,
+      "prepNote": "crumbled"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 100
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 150
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Crumble the tempeh, grate the ginger and slice the chilli. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the tempeh with the ginger and chilli until it colours.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Pour in the coconut milk and salt, fold in the spinach and warm until the leaves wilt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and serve the tempeh with the rice."
+    }
+  ],
+  "image": {
+    "file": "tempeh-pepper-masala.webp",
+    "alt": "Fried tempeh",
+    "credit": "Bryn Pinzgauer via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempeh_curry_-_25331253656.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 472,
+    "protein": 26,
+    "carbs": 44.9,
+    "fat": 20.9,
+    "fibre": 7.3
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

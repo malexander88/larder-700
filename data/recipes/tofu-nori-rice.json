@@ -1,0 +1,104 @@
+{
+  "slug": "tofu-nori-rice",
+  "title": "Tofu and nori rice",
+  "summary": "Crisped tofu on rice with snipped nori, cucumber and sesame. A quiet Japanese bowl seasoned with tamari.",
+  "cuisine": "Japanese",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 280,
+      "prepNote": "cubed and patted dry"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 125,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "nori",
+      "grams": 4,
+      "prepNote": "snipped"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 10
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 4
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Cube and dry the tofu, slice the cucumber and snip the nori. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the sesame oil and fry the tofu until golden. Splash in the tamari.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve the tofu on the rice with cucumber, nori and sesame seeds."
+    }
+  ],
+  "image": {
+    "file": "tofu-nori-rice.webp",
+    "alt": "Tofu rice bowl",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_%26_Mushroom_Curry_Don_(V)_-_Sunoso_2023-11-28.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 434,
+    "protein": 23.4,
+    "carbs": 53.3,
+    "fat": 14.1,
+    "fibre": 1.9
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

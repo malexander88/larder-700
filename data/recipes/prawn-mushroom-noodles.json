@@ -1,0 +1,107 @@
+{
+  "slug": "prawn-mushroom-noodles",
+  "title": "Prawn and pak choi soba",
+  "summary": "Prawns and pak choi with buckwheat noodles, ginger and lime. A short noodle fry without mushrooms or tamari.",
+  "cuisine": "Chinese",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 16,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 260
+    },
+    {
+      "nutritionId": "buckwheat-noodles",
+      "grams": 160
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 120,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 0.4
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the pak choi, ginger and spring onion. Boil the kettle."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Boil the noodles in the water with a pinch of salt until tender, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the sesame oil and stir-fry the ginger, chilli and pak choi.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the prawns and cook until pink. Toss with the noodles, lime juice and spring onion.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "prawn-mushroom-noodles.webp",
+    "alt": "Prawns with noodles",
+    "credit": "Daderot via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Squid,_clams,_mussels,_shrimp,_and_corn_on_soba_noodles,_with_shoyu_and_Ning_Chi_garlic_chili_paste_-_Massachusetts.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 406,
+    "protein": 32.9,
+    "carbs": 55,
+    "fat": 6,
+    "fibre": 4.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

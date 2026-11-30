@@ -1,0 +1,106 @@
+{
+  "slug": "beef-cabbage-tacos",
+  "title": "Beef and cabbage tacos",
+  "summary": "Mince fried with cumin and smoked paprika, piled into corn tortillas with shredded white cabbage and lime.",
+  "cuisine": "Mexican",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 13,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-mince-5",
+      "grams": 280
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 140,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 140
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 60,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 14
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Shred the cabbage and toss it with half the lime juice and a pinch of salt. Chop the onion."
+    },
+    {
+      "minutes": 7,
+      "instruction": "Warm the oil and fry the onion and mince with the cumin and paprika until browned.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the rest of the salt and the remaining lime juice.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Warm the tortillas and fill them with the mince, cabbage and coriander.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "beef-cabbage-tacos.webp",
+    "alt": "Beef and cabbage tacos served for dinner",
+    "credit": "pelican from Tokyo via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mi_Amigo%27s_Mexican_Grill_-_beef_tacos_(32963027705).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 406,
+    "protein": 34.6,
+    "carbs": 38.4,
+    "fat": 12.7,
+    "fibre": 6.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

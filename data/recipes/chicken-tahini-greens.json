@@ -1,0 +1,105 @@
+{
+  "slug": "chicken-tahini-greens",
+  "title": "Chicken with tahini greens",
+  "summary": "Spiced chicken with spinach, a spoon of tahini and lemon, plus bulgur. The tahini is loosened with lemon so it does not clump.",
+  "cuisine": "Middle Eastern",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Small bowl"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "bulgur",
+      "grams": 80
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 80
+    },
+    {
+      "nutritionId": "tahini",
+      "grams": 18
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 14
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 5,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the chicken and grate the garlic. Stir the tahini with the lemon juice and a spoon of water until smooth."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Simmer the bulgur in the remaining water with a pinch of salt until swollen. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the chicken with the cumin, garlic and the rest of the salt until just cooked.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the spinach and the tahini sauce and toss until the leaves wilt. Serve on the bulgur.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "chicken-tahini-greens.webp",
+    "alt": "Chicken with rice and greens",
+    "credit": "HaJunkiyada via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_grilled_chicken_thighs_with_rice_and_Israeli_salad.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 401,
+    "protein": 42.3,
+    "carbs": 31,
+    "fat": 11.9,
+    "fibre": 4.7
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "tofu-cabbage-noodles",
+  "title": "Tofu and cabbage rice noodles",
+  "summary": "Crisped tofu and white cabbage with rice noodles, garlic and tamari. The cabbage is shredded fine so it wilts in a minute.",
+  "cuisine": "Chinese",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 12,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 280,
+      "prepNote": "cubed and patted dry"
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 160,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 110
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soak the noodles, then drain. Cube and dry the tofu, shred the cabbage and slice the garlic and spring onion."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the sesame oil and fry the tofu until golden. Push it aside.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the cabbage and garlic and stir-fry until the cabbage softens at the edges.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss in the noodles, tamari and spring onion and serve straight away.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "tofu-cabbage-noodles.webp",
+    "alt": "Vegetable noodles",
+    "credit": "Francesc Fort via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakisoba_amb_verdures_-_Tora_Taverna_Japonesa.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 427,
+    "protein": 22.8,
+    "carbs": 53.2,
+    "fat": 13.7,
+    "fibre": 3.6
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

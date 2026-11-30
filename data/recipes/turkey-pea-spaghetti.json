@@ -1,0 +1,96 @@
+{
+  "slug": "turkey-pea-spaghetti",
+  "title": "Turkey and pea spaghetti",
+  "summary": "Turkey mince and peas with wholewheat spaghetti, garlic and parsley. The peas cook in the pasta water.",
+  "cuisine": "Italian",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 5,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large saucepan"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Kettle"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 240
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 110
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 140
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 900
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 5,
+      "instruction": "Boil the kettle and slice the garlic for the sauce."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Boil the spaghetti in the water with half the salt. Add the peas for the last 2 minutes, then drain, saving a splash.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Fry the mince in the oil with the garlic until cooked through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Toss the pasta, peas, mince and parsley with a little of the cooking water."
+    }
+  ],
+  "image": {
+    "file": "turkey-pea-spaghetti.webp",
+    "alt": "Turkey and pea spaghetti served for dinner",
+    "credit": "alanagkelly from Salt Lake City via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_turkey_meatballs.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 419,
+    "protein": 39.8,
+    "carbs": 46.4,
+    "fat": 8.1,
+    "fibre": 8.6
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

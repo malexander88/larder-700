@@ -1,0 +1,105 @@
+{
+  "slug": "tofu-leek-bake",
+  "title": "Mustard tofu with leeks",
+  "summary": "Firm tofu roasted with leeks and carrots, brushed with Dijon. A British tray that uses mustard instead of cheese.",
+  "cuisine": "British",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Small bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 300,
+      "prepNote": "thick slices"
+    },
+    {
+      "nutritionId": "leek",
+      "grams": 180,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 160,
+      "prepNote": "batons"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 360,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "dijon-gf",
+      "grams": 12
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Slice the tofu and leek and cut the carrots into batons. Stir the mustard into half the oil."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Toss the carrots and leek with the rest of the oil and half the salt. Roast until the carrots start to soften.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Brush the tofu with the mustard oil and the rest of the salt."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Add the tofu and roast until it is hot and the leek is soft.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Scatter with parsley and serve from the tin."
+    }
+  ],
+  "image": {
+    "file": "tofu-leek-bake.webp",
+    "alt": "Baked tofu with vegetables",
+    "credit": "Miscellaneous contributor via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_Tofu_with_Asparagus_and_Rice.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 418,
+    "protein": 24.9,
+    "carbs": 41.8,
+    "fat": 16.7,
+    "fibre": 7.6
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

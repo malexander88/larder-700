@@ -1,0 +1,110 @@
+{
+  "slug": "beef-pea-rice",
+  "title": "Beef mince with minted peas",
+  "summary": "Lean mince with peas, mint and yoghurt, served with rice. The yoghurt goes in off the heat so it stays smooth.",
+  "cuisine": "Indian",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 25,
+  "equipment": [
+    {
+      "name": "Lidded frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-mince-5",
+      "grams": 280
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 160
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 80
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 60,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 8
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 7
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Chop the onion and the mint. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 7,
+      "instruction": "Warm the oil, soften the onion and brown the mince.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the peas and the rest of the salt and cook until they are hot.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Take the pan off the heat, stir in the yoghurt, mint and lemon juice, and serve with the rice."
+    }
+  ],
+  "image": {
+    "file": "beef-pea-rice.webp",
+    "alt": "Minced beef with peas",
+    "credit": "Fatimahope via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keema_Matar_Salan.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 470,
+    "protein": 41.8,
+    "carbs": 50.2,
+    "fat": 11.2,
+    "fibre": 5.1
+  },
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ]
+}

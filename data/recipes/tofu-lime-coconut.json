@@ -1,0 +1,109 @@
+{
+  "slug": "tofu-lime-coconut",
+  "title": "Tofu and sweet potato curry",
+  "summary": "Tofu and sweet potato in coconut milk with ginger and lime, with rice. A mild curry without mango or cucumber.",
+  "cuisine": "Thai",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 260,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "sweet-potato",
+      "grams": 280,
+      "prepNote": "peeled and cubed"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 70,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 120
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 340
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cube the tofu and peel and cube the sweet potato. Grate the ginger and rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in 160 g of the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil and fry the tofu and ginger until the tofu colours. Add the sweet potato.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Pour in the coconut milk, the rest of the water and the salt. Cover and simmer until the sweet potato is tender.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and serve the curry with the rice."
+    }
+  ],
+  "image": {
+    "file": "tofu-lime-coconut.webp",
+    "alt": "Sweet potato curry",
+    "credit": "Yakshitha via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Curry.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 474,
+    "protein": 21.5,
+    "carbs": 60.2,
+    "fat": 16.3,
+    "fibre": 5.4
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

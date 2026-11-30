@@ -1,0 +1,95 @@
+{
+  "slug": "turkey-leek-potatoes",
+  "title": "Turkey and leek potatoes",
+  "summary": "Turkey breast baked with leeks and new potatoes, with sage in the oil. A plain British tray with no mustard.",
+  "cuisine": "British",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 38,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-breast",
+      "grams": 300
+    },
+    {
+      "nutritionId": "leek",
+      "grams": 160,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 560,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "sage",
+      "grams": 3,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Slice the leek, halve the potatoes and chop the sage."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Toss the potatoes and leek with the oil, sage and half the salt. Roast until the potatoes start to soften.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Season the turkey with the rest of the salt and the pepper."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Lay the turkey on the tin and roast until it is cooked through.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Rest the turkey for a couple of minutes, slice it and serve with the potatoes and leek."
+    }
+  ],
+  "image": {
+    "file": "turkey-leek-potatoes.webp",
+    "alt": "Roast turkey with potatoes",
+    "credit": "Acabashi via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunday_Roast_Turkey_Dinner_Great_Easton_Essex_darker.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 416,
+    "protein": 42.9,
+    "carbs": 45.4,
+    "fat": 7,
+    "fibre": 5.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

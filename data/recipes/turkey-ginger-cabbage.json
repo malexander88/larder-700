@@ -1,0 +1,108 @@
+{
+  "slug": "turkey-ginger-cabbage",
+  "title": "Turkey and red cabbage rice",
+  "summary": "Turkey breast stir-fried with red cabbage, ginger and sesame, then folded through rice. No tamari, so the sesame and chilli do the seasoning.",
+  "cuisine": "Chinese",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Wok or large frying pan"
+    },
+    {
+      "name": "Small lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-breast",
+      "grams": 300,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "red-cabbage",
+      "grams": 160,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 120,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 12,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 0.4
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 5
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 210
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the turkey and ginger and shred the red cabbage. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, for 10 minutes. Leave it covered.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat the sesame oil and stir-fry the turkey until just cooked. Lift it aside.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir-fry the red cabbage, ginger and chilli for 2 minutes. Return the turkey.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Fold the turkey and cabbage through the rice and finish with sesame seeds."
+    }
+  ],
+  "image": {
+    "file": "turkey-ginger-cabbage.webp",
+    "alt": "Turkey served over rice",
+    "credit": "Original uploader was 阿貴 at zh.wikipedia via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penshuei_Turkey_Rice.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 442,
+    "protein": 42.2,
+    "carbs": 52.1,
+    "fat": 7.2,
+    "fibre": 2.7
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

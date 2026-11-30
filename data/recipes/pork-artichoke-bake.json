@@ -1,0 +1,110 @@
+{
+  "slug": "pork-artichoke-bake",
+  "title": "Pork and artichoke bake",
+  "summary": "Pork mince baked with artichoke hearts, tomato and oregano, with new potatoes in the same dish. Lemon and parsley go on at the end.",
+  "cuisine": "Mediterranean",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 36,
+  "equipment": [
+    {
+      "name": "Ovenproof dish"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 260
+    },
+    {
+      "nutritionId": "artichoke-hearts",
+      "grams": 180,
+      "prepNote": "drained and halved"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 420,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 200
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 8
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 190°C fan. Halve the potatoes and artichokes and chop the onion."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil and brown the mince with the onion and oregano.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the tomatoes, artichokes, potatoes and salt."
+    },
+    {
+      "minutes": 22,
+      "instruction": "Tip the mixture into the dish and bake until the potatoes are tender.",
+      "temperatureC": 190
+    },
+    {
+      "minutes": 2,
+      "instruction": "Squeeze over the lemon juice, scatter with parsley and serve from the dish."
+    }
+  ],
+  "image": {
+    "file": "pork-artichoke-bake.webp",
+    "alt": "Roast pork with potatoes",
+    "credit": "Acabashi via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_pork_Sunday_roast_at_The_Stag,_Little_Easton,_Essex,_England.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 421,
+    "protein": 35,
+    "carbs": 45,
+    "fat": 11.2,
+    "fibre": 9.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

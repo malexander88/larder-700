@@ -1,0 +1,103 @@
+{
+  "slug": "beef-olive-potatoes",
+  "title": "Beef with olives and potatoes",
+  "summary": "Steak strips roasted with new potatoes, black olives and cherry tomatoes. Oregano and lemon finish the tin.",
+  "cuisine": "Mediterranean",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 36,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 280,
+      "prepNote": "cut into strips"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 440,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "olives",
+      "grams": 30,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 140
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 0.3
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Halve the potatoes and olives and cut the steak into strips."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Toss the potatoes with half the oil, the oregano and half the salt. Roast until they start to soften.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Toss the steak with the rest of the oil, salt and pepper."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Add the steak, olives and tomatoes and roast until the steak is just cooked.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Squeeze over the lemon juice and serve from the tin."
+    }
+  ],
+  "image": {
+    "file": "beef-olive-potatoes.webp",
+    "alt": "Beef stew with potatoes",
+    "credit": "Andrea Nguyen via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claypot_beef_stew_with_potatoes_and_mushrooms.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 422,
+    "protein": 37.5,
+    "carbs": 36.6,
+    "fat": 14,
+    "fibre": 4.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}
