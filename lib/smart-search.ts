@@ -445,10 +445,10 @@ const FREE_WORDS: Record<string, { exclusion: Exclusion; label: string }> = {
 }
 
 export const SEARCH_SUGGESTIONS = [
-  "Asian noodles, no eggs, under 20 mins",
-  "An English dinner with mince and potatoes",
-  "Vegetarian, high protein, under 500 calories",
-  "Quick prawns, dairy-free",
+  "Asian noodles under 20 min",
+  "I have chicken, rice, peppers",
+  "High protein, no dairy",
+  "English mince and potatoes",
 ]
 
 export function normalizeQuery(input: string) {

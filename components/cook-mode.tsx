@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react"
 import { Pause, Play, X } from "lucide-react"
-import { Button } from "@/components/ui/button"
 import { holdScreenAwake } from "@/lib/wake-lock"
 import type { Recipe } from "@/lib/schema"
 
@@ -15,9 +14,10 @@ function clock(totalSeconds: number) {
 export function CookMode({ recipe, onClose }: { recipe: Recipe; onClose: () => void }) {
   const [index, setIndex] = useState(0)
   const step = recipe.steps[index]
-  const [remaining, setRemaining] = useState(step.minutes * 60)
+  const total = Math.max(1, step.minutes * 60)
+  const [remaining, setRemaining] = useState(total)
   const [running, setRunning] = useState(false)
-  const [awake, setAwake] = useState<"on" | "off">("off")
+  const [awake, setAwake] = useState(false)
 
   useEffect(() => {
     setRemaining(step.minutes * 60)
@@ -45,7 +45,7 @@ export function CookMode({ recipe, onClose }: { recipe: Recipe; onClose: () => v
       if (cancel) done()
       else {
         release = done
-        setAwake("on")
+        setAwake(true)
       }
     })
     return () => {
@@ -54,53 +54,57 @@ export function CookMode({ recipe, onClose }: { recipe: Recipe; onClose: () => v
     }
   }, [])
 
-  const done = remaining === 0
+  const radius = 78
+  const circumference = 2 * Math.PI * radius
+  const progress = remaining / total
   const last = index === recipe.steps.length - 1
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-background text-foreground" role="dialog" aria-modal="true" aria-label="Cook mode">
-      <div className="flex items-center justify-between gap-3 px-4 pt-4">
-        <p className="text-xs tracking-[0.16em] text-primary uppercase">
-          Step {index + 1} of {recipe.steps.length}
+    <div className="fixed inset-0 z-50 flex flex-col bg-black text-white" role="dialog" aria-modal="true" aria-label="Cook mode">
+      <div className="flex items-center justify-between px-5 pt-5">
+        <p className="font-mono text-[11px] tracking-[0.18em] text-white/50 uppercase">
+          {index + 1} / {recipe.steps.length}
         </p>
-        <button type="button" className="grid size-11 place-items-center rounded-full hover:bg-secondary" onClick={onClose} aria-label="Close cook mode">
-          <X className="size-5" />
+        <button type="button" className="grid size-11 place-items-center rounded-full text-white/70" onClick={onClose} aria-label="Close cook mode">
+          <X className="size-5" strokeWidth={1.5} />
         </button>
       </div>
-      <div className="mx-4 mt-3 h-1 overflow-hidden rounded-full bg-secondary">
-        <div className="h-full bg-primary" style={{ width: `${((index + 1) / recipe.steps.length) * 100}%` }} />
-      </div>
-      <div className="flex flex-1 flex-col justify-center px-6 py-8">
-        <p className="font-serif text-5xl tracking-tight">{clock(remaining)}</p>
-        <p className="mt-2 text-sm text-muted-foreground">{awake === "on" ? "Screen stays awake" : "Screen may sleep if the phone blocks wake lock"}</p>
-        <div className="mt-6 flex flex-wrap gap-2 text-sm">
-          <span className="rounded-full bg-secondary px-3 py-1">{step.minutes} min</span>
-          {step.temperatureC ? <span className="rounded-full bg-secondary px-3 py-1">Fan {step.temperatureC}°C</span> : null}
-          {step.heat ? <span className="rounded-full bg-secondary px-3 py-1 capitalize">{step.heat}</span> : null}
+      <div className="flex flex-1 flex-col items-center justify-center px-6">
+        <div className="relative grid size-52 place-items-center">
+          <svg className="absolute inset-0 -rotate-90" viewBox="0 0 180 180" aria-hidden>
+            <circle cx="90" cy="90" r={radius} fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="2" />
+            <circle
+              cx="90"
+              cy="90"
+              r={radius}
+              fill="none"
+              stroke="white"
+              strokeWidth="2"
+              strokeDasharray={circumference}
+              strokeDashoffset={circumference * (1 - progress)}
+              strokeLinecap="round"
+            />
+          </svg>
+          <p className="text-5xl tracking-tight">{clock(remaining)}</p>
         </div>
-        <p className="mt-6 max-w-xl text-xl leading-8">{step.instruction}</p>
-        {step.tip ? <p className="mt-4 max-w-xl text-base leading-7 text-muted-foreground">Tip: {step.tip}</p> : null}
-        {done ? <p className="mt-4 text-sm font-medium text-primary">Time on this step is up.</p> : null}
+        <p className="mt-8 max-w-md text-center text-2xl leading-snug tracking-tight">{step.instruction}</p>
+        <p className="mt-4 font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">
+          {[`${step.minutes} min`, step.temperatureC ? `Fan ${step.temperatureC}°C` : "", step.heat ?? "", awake ? "Awake" : ""].filter(Boolean).join(" · ")}
+        </p>
+        {step.tip ? <p className="mt-4 max-w-md text-center text-sm text-white/60">{step.tip}</p> : null}
+        {remaining === 0 ? <p className="mt-4 text-sm text-white/70">Time on this step is up.</p> : null}
       </div>
-      <div className="grid grid-cols-[auto_1fr_auto] items-center gap-3 px-4 pb-6">
-        <Button type="button" variant="outline" className="h-12 rounded-full px-4" disabled={index === 0} onClick={() => setIndex((value) => value - 1)}>
+      <div className="grid grid-cols-3 items-center gap-3 px-5 pb-8">
+        <button type="button" className="h-12 text-sm text-white/70 disabled:opacity-30" disabled={index === 0} onClick={() => setIndex((value) => value - 1)}>
           Back
-        </Button>
-        <Button type="button" className="h-12 rounded-full" onClick={() => setRunning((value) => !value)} aria-pressed={running}>
+        </button>
+        <button type="button" className="grid h-12 place-items-center rounded-full bg-white text-black" onClick={() => setRunning((value) => !value)} aria-pressed={running}>
           {running ? <Pause className="size-4" /> : <Play className="size-4" />}
-          {running ? "Pause timer" : done ? "Restart timer" : "Start timer"}
-        </Button>
-        <Button
-          type="button"
-          variant="outline"
-          className="h-12 rounded-full px-4"
-          onClick={() => {
-            if (last) onClose()
-            else setIndex((value) => value + 1)
-          }}
-        >
+          <span className="sr-only">{running ? "Pause timer" : "Start timer"}</span>
+        </button>
+        <button type="button" className="h-12 text-sm text-white" onClick={() => (last ? onClose() : setIndex((value) => value + 1))}>
           {last ? "Finish" : "Next"}
-        </Button>
+        </button>
       </div>
     </div>
   )

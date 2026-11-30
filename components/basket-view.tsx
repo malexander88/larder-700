@@ -46,9 +46,9 @@ export function ShoppingListView() {
   if (lines.length === 0) {
     return (
       <div className="mx-auto max-w-xl px-4 py-20 text-center">
-        <h1 className="font-serif text-4xl">Nothing on the list yet</h1>
+        <h1 className="text-4xl tracking-tight">Nothing on the list yet</h1>
         <p className="mt-3 text-muted-foreground">Open a dinner and add its ingredients. They stay on this phone until you clear them.</p>
-        <Button className="mt-6 h-11" render={<Link href="/" />}>
+        <Button className="mt-6 h-11" nativeButton={false} render={<Link href="/" />}>
           Browse dinners
         </Button>
       </div>
@@ -57,12 +57,12 @@ export function ShoppingListView() {
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-5">
-      <h1 className="font-serif text-3xl">Shopping list</h1>
-      <p className="mt-1 text-sm text-muted-foreground" aria-live="polite">
+      <h1 className="text-3xl tracking-tight">Shopping list</h1>
+      <p className="mt-1 font-mono text-[11px] tracking-[0.14em] text-foreground/50 uppercase" aria-live="polite">
         {remaining.length} still to buy · {lines.length - remaining.length} ticked off. The same ingredient from two recipes is one line.
       </p>
       <div className="mt-3 flex flex-wrap gap-2">
-        <Button type="button" className="h-11 rounded-full px-5" onClick={() => void shareList()}>
+        <Button type="button" className="h-11 rounded-full bg-white px-5 text-black" onClick={() => void shareList()}>
           Share
         </Button>
         <Button type="button" variant="outline" className="h-11 rounded-full px-5" onClick={copyList}>
@@ -80,8 +80,8 @@ export function ShoppingListView() {
       <div className="mt-5 space-y-5">
         {groups.map((group) => (
           <section key={group.aisle}>
-            <h2 className="font-serif text-2xl">{group.label}</h2>
-            <ul className="mt-3 divide-y divide-border overflow-hidden rounded-3xl bg-card shadow-[0_12px_40px_-28px_rgba(40,30,20,0.5)]">
+            <h2 className="font-mono text-[11px] tracking-[0.16em] text-foreground/50 uppercase">{group.label}</h2>
+            <ul className="mt-2 divide-y divide-white/10">
               {group.lines.map((line) => (
                 <li key={line.key} className="flex items-start gap-2 px-3 py-2">
                   <Checkbox

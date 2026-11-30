@@ -4,62 +4,40 @@ import { useEffect, useState } from "react"
 import { Moon, Sun } from "lucide-react"
 
 export const THEME_KEY = "larder700:theme"
-export type ThemeChoice = "system" | "light" | "dark"
 
-function choiceFromStorage(): ThemeChoice {
-  try {
-    const stored = localStorage.getItem(THEME_KEY)
-    if (stored === "light" || stored === "dark" || stored === "system") return stored
-  } catch {
-    // Private mode can block storage.
-  }
-  return "system"
-}
-
-export function applyTheme(choice: ThemeChoice) {
-  const dark = choice === "dark" || (choice === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches)
-  document.documentElement.classList.toggle("dark", dark)
-  document.documentElement.style.colorScheme = dark ? "dark" : "light"
+function isLight() {
+  return document.documentElement.classList.contains("light")
 }
 
 export function ThemeToggle() {
-  const [choice, setChoice] = useState<ThemeChoice>("system")
+  const [light, setLight] = useState(false)
 
   useEffect(() => {
-    const stored = choiceFromStorage()
-    setChoice(stored)
-    applyTheme(stored)
-    const media = window.matchMedia("(prefers-color-scheme: dark)")
-    const onChange = () => {
-      if (choiceFromStorage() === "system") applyTheme("system")
-    }
-    media.addEventListener("change", onChange)
-    return () => media.removeEventListener("change", onChange)
+    setLight(isLight())
   }, [])
 
-  function cycle() {
-    const next: ThemeChoice = choice === "system" ? "dark" : choice === "dark" ? "light" : "system"
+  function toggle() {
+    const next = !isLight()
+    document.documentElement.classList.toggle("light", next)
+    document.documentElement.classList.toggle("dark", !next)
+    document.documentElement.style.colorScheme = next ? "light" : "dark"
     try {
-      localStorage.setItem(THEME_KEY, next)
+      localStorage.setItem(THEME_KEY, next ? "light" : "dark")
     } catch {
       // The class still updates for this visit.
     }
-    applyTheme(next)
-    setChoice(next)
+    setLight(next)
   }
 
-  const label = choice === "dark" ? "Dark theme on" : choice === "light" ? "Light theme on" : "Theme follows the system"
-  const Icon = choice === "light" ? Sun : Moon
-
+  const Icon = light ? Sun : Moon
   return (
     <button
       type="button"
-      onClick={cycle}
-      aria-label={`${label}. Change theme.`}
-      title={label}
-      className="grid size-10 place-items-center rounded-full text-foreground hover:bg-secondary"
+      onClick={toggle}
+      aria-label={light ? "Switch to dark" : "Switch to light"}
+      className="grid size-10 place-items-center rounded-full text-foreground/80 hover:bg-white/5"
     >
-      <Icon className="size-5" />
+      <Icon className="size-5" strokeWidth={1.5} />
     </button>
   )
 }

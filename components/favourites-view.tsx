@@ -21,9 +21,9 @@ export function FavouritesView({ catalog: seed }: { catalog: CatalogItem[] }) {
   if (saved.length === 0) {
     return (
       <div className="mx-auto max-w-xl px-5 py-20 text-center">
-        <h1 className="font-serif text-4xl">No favourites yet</h1>
+        <h1 className="text-4xl tracking-tight">No favourites yet</h1>
         <p className="mt-3 text-muted-foreground">Tap the heart on a dinner to keep it here. Favourites stay on this phone.</p>
-        <Button className="mt-6 h-11 rounded-full px-5" render={<Link href="/" />}>
+        <Button className="mt-6 h-11 rounded-full px-5" nativeButton={false} render={<Link href="/" />}>
           Browse dinners
         </Button>
       </div>
@@ -33,20 +33,22 @@ export function FavouritesView({ catalog: seed }: { catalog: CatalogItem[] }) {
   return (
     <div className="pb-8">
       <div className="px-5 py-6">
-        <h1 className="font-serif text-4xl">Favourites</h1>
-        <p className="mt-2 text-muted-foreground">{saved.length} saved {saved.length === 1 ? "dinner" : "dinners"}. Tap the heart again to remove one.</p>
+        <h1 className="text-4xl tracking-tight">Favourites</h1>
+        <p className="mt-2 text-foreground/60">{saved.length} saved {saved.length === 1 ? "dinner" : "dinners"}. Tap the heart again to remove one.</p>
       </div>
-      <ul className="grid sm:grid-cols-2 xl:grid-cols-3">
+      <ul className="grid gap-3 px-3 sm:grid-cols-2 xl:grid-cols-3">
         {saved.map((recipe) => {
           const href = library.native ? `/recipe/view/?slug=${encodeURIComponent(recipe.slug)}` : `/recipe/${recipe.slug}/`
           return (
             <li key={recipe.slug} className="relative">
-              <Link href={href} className="relative block overflow-hidden">
+              <Link href={href} className="relative block overflow-hidden rounded-[22px]">
                 <DishImage file={recipe.image.replace(/^.*\//, "")} alt={recipe.imageAlt} className="aspect-[4/5] w-full object-cover" />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-4 text-white">
-                  <p className="text-[11px] tracking-[0.16em] uppercase">{recipe.cuisine}</p>
-                  <h2 className="mt-1 font-serif text-2xl">{recipe.title}</h2>
+                  <h2 className="text-2xl tracking-tight">{recipe.title}</h2>
+                  <p className="mt-2 font-mono text-[11px] tracking-[0.14em] text-white/70 uppercase">
+                    {recipe.calories} kcal · {recipe.proteinG}g protein · {recipe.totalMinutes} min
+                  </p>
                 </div>
               </Link>
               <FavouriteButton slug={recipe.slug} className="absolute top-3 right-3" />

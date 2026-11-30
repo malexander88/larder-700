@@ -2,12 +2,12 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Compass, Heart, ShoppingBasket } from "lucide-react"
+import { Heart, Search, ShoppingBasket } from "lucide-react"
 import { useShoppingList } from "@/components/use-basket"
 import { cn } from "cn"
 
 const tabs = [
-  { href: "/", label: "Home", icon: Compass },
+  { href: "/", label: "Search", icon: Search },
   { href: "/favourites/", label: "Favourites", icon: Heart },
   { href: "/basket/", label: "List", icon: ShoppingBasket },
 ]
@@ -19,10 +19,11 @@ export function MobileTabs() {
 
   return (
     <nav
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-border/80 bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden"
+      className="fixed inset-x-0 bottom-4 z-40 flex justify-center px-6 md:hidden"
       aria-label="Primary"
+      style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >
-      <ul className="mx-auto grid max-w-lg grid-cols-3">
+      <ul className="flex items-center gap-1 rounded-full border border-white/10 bg-black/70 px-2 py-1.5 shadow-none backdrop-blur-xl">
         {tabs.map((tab) => {
           const active = tab.href === "/" ? pathname === "/" : pathname.startsWith(tab.href.replace(/\/$/, ""))
           const Icon = tab.icon
@@ -31,17 +32,15 @@ export function MobileTabs() {
               <Link
                 href={tab.href}
                 className={cn(
-                  "relative flex min-h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-medium tracking-wide text-muted-foreground",
-                  active && "text-primary",
+                  "relative grid size-12 place-items-center rounded-full text-white/50",
+                  active && "bg-white/10 text-white",
                 )}
                 aria-current={active ? "page" : undefined}
+                aria-label={tab.href === "/basket/" && count > 0 ? `${tab.label}, ${count} to buy` : tab.label}
               >
-                <Icon className="size-5" strokeWidth={active ? 2.25 : 1.75} />
-                {tab.label}
+                <Icon className="size-5" strokeWidth={1.5} />
                 {tab.href === "/basket/" && count > 0 && (
-                  <span className="absolute top-1.5 right-[28%] grid min-w-4 place-items-center rounded-full bg-primary px-1 text-[10px] text-primary-foreground">
-                    {count}
-                  </span>
+                  <span className="absolute top-2.5 right-2.5 size-1.5 rounded-full bg-white" />
                 )}
               </Link>
             </li>

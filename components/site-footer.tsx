@@ -2,14 +2,12 @@ import Link from "next/link"
 
 export function SiteFooter() {
   return (
-    <footer className="mt-16 border-t border-border">
-      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-        <p>Calories are estimates from the ingredient weights.</p>
-        <p>
-          <Link href="/about/" className="underline-offset-4 hover:underline">
-            Nutrition method and shop links
-          </Link>
-        </p>
+    <footer className="mt-20 border-t border-white/8">
+      <div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-[11px] tracking-[0.14em] text-foreground/50 uppercase sm:flex-row sm:justify-between">
+        <p>Estimates from ingredient weights</p>
+        <Link href="/about/" className="hover:text-foreground">
+          How we count
+        </Link>
       </div>
     </footer>
   )

@@ -94,25 +94,16 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
           priority
           className="aspect-[3/4] w-full object-cover sm:aspect-[16/9] lg:max-h-[36rem]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-black/10" />
-        <div className="absolute inset-x-0 bottom-0 mx-auto max-w-6xl px-5 pb-6 text-white sm:px-8 sm:pb-10">
-          <p className="text-xs tracking-[0.18em] uppercase">
-            <Link href="/" className="hover:underline">
-              Dinners
-            </Link>{" "}
-            / {recipe.cuisine}
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 mx-auto max-w-3xl px-5 pb-8 text-white sm:px-8">
+          <p className="font-mono text-[11px] tracking-[0.16em] text-white/60 uppercase">{recipe.cuisine}</p>
+          <h1 className="mt-2 max-w-3xl text-4xl leading-none tracking-tight sm:text-6xl">{recipe.title}</h1>
+          <p className="mt-4 font-mono text-[11px] tracking-[0.14em] text-white/70 uppercase">
+            {Math.round(per.calories)} kcal · {per.protein}g protein · {formatMinutes(recipe.prepMinutes + recipe.cookMinutes)}
           </p>
-          <h1 className="mt-2 max-w-3xl font-serif text-4xl leading-tight tracking-tight sm:text-6xl">{recipe.title}</h1>
-          <div className="mt-4 flex flex-wrap gap-2">
-            <span className="rounded-full bg-white/15 px-3 py-1 text-xs backdrop-blur-sm">{formatKcal(per.calories)}</span>
-            <span className="rounded-full bg-white/15 px-3 py-1 text-xs backdrop-blur-sm">{per.protein} g protein</span>
-            <span className="rounded-full bg-white/15 px-3 py-1 text-xs backdrop-blur-sm">
-              {formatMinutes(recipe.prepMinutes + recipe.cookMinutes)}
-            </span>
-            <button type="button" className="rounded-full bg-white px-4 py-1.5 text-sm font-medium text-black" onClick={startCooking}>
-              Start cooking
-            </button>
-          </div>
+          <button type="button" className="mt-5 h-11 rounded-full bg-white px-5 text-sm font-medium text-black" onClick={startCooking}>
+            Start cooking
+          </button>
         </div>
         <FavouriteButton slug={recipe.slug} className="absolute top-4 right-4" />
       </header>
@@ -167,7 +158,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             <h2 className="font-serif text-2xl">Ingredients</h2>
             <p className="text-sm text-muted-foreground">Scaled to {servings}</p>
           </div>
-          <ul className="mt-4 divide-y divide-border overflow-hidden rounded-3xl bg-card shadow-[0_12px_40px_-28px_rgba(40,30,20,0.5)]">
+          <ul className="mt-4 divide-y divide-white/10">
             {recipe.ingredients.map((ingredient, index) => {
               const food = foods[ingredient.nutritionId]
               const grams = ingredient.grams * scale
@@ -192,10 +183,10 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             })}
           </ul>
           <div className="mt-4 flex flex-wrap gap-2">
-            <Button type="button" className="h-12 rounded-full px-5" onClick={() => add("selected")}>
+            <Button type="button" className="h-11 rounded-full bg-white px-5 text-black" onClick={() => add("selected")}>
               Add to shopping list
             </Button>
-            <Button variant="ghost" className="h-12 rounded-full" render={<Link href="/basket/" />}>
+            <Button variant="ghost" className="h-12 rounded-full" nativeButton={false} render={<Link href="/basket/" />}>
               Open list
             </Button>
           </div>
@@ -224,11 +215,11 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
           </p>
           <ol className="mt-5 space-y-5">
             {recipe.steps.map((step, index) => (
-              <li key={index} className="grid grid-cols-[2.5rem_1fr] gap-3">
-                <span className="grid size-10 place-items-center rounded-full bg-primary font-serif text-primary-foreground">
+              <li key={index} className="grid grid-cols-[3rem_1fr] gap-3">
+                <span className="pt-1 text-3xl font-light tracking-tight text-white/35">
                   {index + 1}
                 </span>
-                <div className="rounded-3xl bg-card p-4 shadow-[0_10px_30px_-24px_rgba(40,30,20,0.6)]">
+                <div className="border-t border-white/10 py-4">
                   <div className="mb-2 flex flex-wrap gap-1.5">
                     <span className="rounded-full bg-secondary px-2.5 py-1 text-xs">{step.minutes} min</span>
                     {step.temperatureC && (
