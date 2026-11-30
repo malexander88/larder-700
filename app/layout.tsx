@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
+import { GeistMono } from "geist/font/mono"
+import { GeistSans } from "geist/font/sans"
 import { MobileTabs } from "@/components/mobile-tabs"
 import { ExternalLinks } from "@/components/external-links"
 import { LibraryProvider } from "@/components/library-provider"
@@ -7,11 +8,6 @@ import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import { AndroidBack } from "@/components/android-back"
 import "./globals.css"
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-outfit",
-})
 
 export const metadata: Metadata = {
   applicationName: "Low Cal Dinners",
@@ -27,7 +23,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-GB" className={`${inter.variable} dark`} suppressHydrationWarning>
+    <html lang="en-GB" className={`${GeistSans.variable} ${GeistMono.variable} dark`} suppressHydrationWarning>
       <body className="min-h-screen bg-background text-foreground antialiased">
         <script
           dangerouslySetInnerHTML={{
