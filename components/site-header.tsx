@@ -17,7 +17,7 @@ export function SiteHeader() {
   const home = pathname === "/"
 
   return (
-    <header className="sticky top-0 z-40 bg-background/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 h-14 bg-background">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4">
         <Link href="/" className={cn("text-sm tracking-tight text-foreground/80", home && "sr-only")}>
           Low Cal Dinners

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react"
 import Link from "next/link"
-import { ArrowUp, SlidersHorizontal } from "lucide-react"
+import { ArrowUp, Search, SlidersHorizontal } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -22,6 +22,7 @@ import { applyFilters, DEFAULT_FILTERS, type CatalogItem, type Filters, type Sor
 import { useShoppingList } from "@/components/use-basket"
 import { foods } from "@/lib/foods"
 import { addToShoppingList } from "@/lib/shopping-list"
+import { homeSections } from "@/lib/home-feed"
 import { constraintChips, pantryCoverage, parseSmartQuery, removePantryMode, removePhrase, SEARCH_SUGGESTIONS, searchRecipes, unrecognizedKeywords, type PantryScore } from "@/lib/smart-search"
 import { FavouriteButton } from "@/components/favourite-button"
 import { useScrollRestoration } from "@/components/use-scroll-restoration"
@@ -29,12 +30,12 @@ import { cn } from "cn"
 
 const PAGE = 24
 
-const SORTS: { id: SortKey; label: string }[] = [
-  { id: "time", label: "Shortest time" },
-  { id: "calories-asc", label: "Calories, low to high" },
-  { id: "calories-desc", label: "Calories, high to low" },
-  { id: "protein", label: "Highest protein" },
-  { id: "title", label: "Name" },
+const SORTS: { id: SortKey; label: string; short: string }[] = [
+  { id: "time", label: "Shortest time", short: "Time" },
+  { id: "calories-asc", label: "Calories, low to high", short: "Fewest kcal" },
+  { id: "calories-desc", label: "Calories, high to low", short: "Most kcal" },
+  { id: "protein", label: "Highest protein", short: "Protein" },
+  { id: "title", label: "Name", short: "Name" },
 ]
 
 function toggle(list: string[], value: string) {
@@ -65,6 +66,7 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
   const [visible, setVisible] = useState(PAGE)
   const [filtersOpen, setFiltersOpen] = useState(false)
   const [glow, setGlow] = useState(false)
+  const [searching, setSearching] = useState(false)
   const sentinelRef = useRef<HTMLDivElement>(null)
   const searchRef = useRef<HTMLInputElement>(null)
 
@@ -137,13 +139,23 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
   )
 
   useEffect(() => {
-    if (!filters.query) return
+    if (!hydrated || !filters.query) {
+      setSearching(false)
+      return
+    }
     setGlow(true)
-    const timer = window.setTimeout(() => setGlow(false), 320)
-    return () => window.clearTimeout(timer)
-  }, [filters.query])
+    setSearching(true)
+    const shimmer = window.setTimeout(() => setGlow(false), 320)
+    const reveal = window.setTimeout(() => setSearching(false), 280)
+    return () => {
+      window.clearTimeout(shimmer)
+      window.clearTimeout(reveal)
+    }
+  }, [filters.query, filters.sort, hydrated])
 
   const grid = shown
+  const sections = useMemo(() => homeSections(catalog), [catalog])
+  const browsing = !filters.query && activeCount === 0
 
   return (
     <div
@@ -162,11 +174,20 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
         setPull(0)
       }}
     >
-      <section className={cn("mx-auto flex w-full max-w-2xl flex-col px-5", filters.query ? "pt-6" : "min-h-[68vh] justify-center pt-10")}>
-        {!filters.query && <h1 className="text-center text-sm tracking-tight text-foreground/80">Low Cal Dinners</h1>}
-        {filters.query && <h1 className="sr-only">Search results</h1>}
+      <section className={cn("relative mx-auto w-full max-w-2xl px-4", filters.query ? "pt-4" : "pt-6")}>
+        {!filters.query && (
+          <div className="pointer-events-none absolute inset-x-8 -top-4 h-64 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.16),transparent_70%)]" aria-hidden />
+        )}
+        {!filters.query ? (
+          <div className="relative text-center">
+            <h1 className="text-[2.5rem] leading-none font-semibold tracking-[-0.055em]">Low Cal Dinners</h1>
+            <p className="mt-2 text-sm text-white/45">{catalog.length} dinners under 700 kcal</p>
+          </div>
+        ) : (
+          <h1 className="sr-only">Search results</h1>
+        )}
         <form
-          className={cn("relative", filters.query ? "" : "mt-8")}
+          className={cn("relative", filters.query ? "" : "mt-6")}
           onSubmit={(event) => {
             event.preventDefault()
             searchRef.current?.blur()
@@ -208,14 +229,14 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
           </p>
         )}
         {filters.query ? (
-          <div className="mt-5" aria-live="polite">
+          <div className="mt-4" aria-live="polite">
             {chips.length > 0 && (
               <ul className="flex flex-wrap gap-2">
                 {chips.map((chip) => (
                   <li key={chip.id}>
                     <button
                       type="button"
-                      className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-white/15 bg-transparent px-3 py-1 text-xs text-foreground/80"
+                      className="inline-flex h-8 items-center gap-2 rounded-full border border-white/15 bg-transparent px-3 text-xs text-foreground/80"
                       onClick={() =>
                         setFilters({
                           ...filters,
@@ -231,19 +252,38 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
                 ))}
               </ul>
             )}
-            <p className="mt-4 font-mono text-[11px] tracking-[0.16em] text-foreground/50 uppercase">
-              {showingRelaxed
-                ? `Nothing matches all of that. ${results.length} if we drop ${outcome.relaxed?.label}.`
-                : `${results.length} ${results.length === 1 ? "dinner" : "dinners"}`}
-            </p>
+            <div className="mt-4 flex items-center justify-between gap-2">
+              <p className="font-mono text-[11px] tracking-[0.16em] text-foreground/50 uppercase">
+                {searching
+                  ? "Searching"
+                  : showingRelaxed
+                    ? `${results.length} if we drop ${outcome.relaxed?.label}`
+                    : `${results.length} ${results.length === 1 ? "dinner" : "dinners"}`}
+              </p>
+              <label className="sr-only" htmlFor="result-sort">
+                Sort
+              </label>
+              <select
+                id="result-sort"
+                value={filters.sort}
+                onChange={(event) => setFilters({ ...filters, sort: event.target.value as SortKey })}
+                className="h-8 rounded-full border border-white/10 bg-transparent px-3 text-xs text-foreground/80"
+              >
+                {SORTS.map((sort) => (
+                  <option key={sort.id} value={sort.id}>
+                    {sort.short}
+                  </option>
+                ))}
+              </select>
+            </div>
           </div>
         ) : (
-          <div className="mt-5 flex flex-wrap justify-center gap-2" aria-label="Search suggestions">
+          <div className="relative -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 no-scrollbar" aria-label="Search suggestions">
             {SEARCH_SUGGESTIONS.map((suggestion) => (
               <button
                 key={suggestion}
                 type="button"
-                className="rounded-full border border-white/10 px-3.5 py-2 text-sm text-foreground/70 hover:bg-white/5"
+                className="h-8 shrink-0 rounded-full border border-white/10 px-3 text-sm text-foreground/70 hover:bg-white/5"
                 onClick={() => setFilters({ ...filters, query: suggestion })}
               >
                 {suggestion}
@@ -253,37 +293,32 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
         )}
       </section>
 
-      <div className="mt-8 lg:grid lg:grid-cols-[16rem_1fr] lg:gap-8 lg:px-6">
+      <div className={cn("lg:grid lg:grid-cols-[16rem_1fr] lg:gap-8 lg:px-6", browsing ? "mt-6" : "mt-6")} data-feed>
         <aside className="hidden lg:block">
-          <div className="sticky top-24 rounded-[24px] border border-white/10 bg-[#111] p-5">{fields}</div>
+          <div className="sticky top-24 rounded-[24px] border border-white/10 bg-[#111] p-4">{fields}</div>
         </aside>
         <div>
-          {!hydrated ? (
-            <ul className="grid gap-3 px-3 sm:grid-cols-2 sm:px-4 xl:grid-cols-3">
-              {Array.from({ length: 6 }, (_, index) => (
-                <li key={index} className="animate-pulse overflow-hidden rounded-[22px] bg-[#111]">
-                  <div className="aspect-[4/5] bg-muted" />
-                  <div className="space-y-2 p-4">
-                    <div className="h-3 w-1/3 rounded-full bg-muted" />
-                    <div className="h-5 w-3/4 rounded-full bg-muted" />
-                  </div>
-                </li>
-              ))}
-            </ul>
+          {!hydrated || (filters.query && searching) ? (
+            <SearchSkeleton />
           ) : results.length === 0 ? (
-            <div className="mx-4 rounded-[22px] border border-white/10 px-6 py-16 text-center">
-              <h2 className="text-3xl tracking-tight">Nothing matches that</h2>
-              <p className="mt-2 text-muted-foreground">
+            <div className="mx-4 rounded-[24px] border border-white/10 px-6 py-16 text-center">
+              <div className="mx-auto grid size-12 place-items-center rounded-full border border-white/10 text-white/70">
+                <Search className="size-5" strokeWidth={1.5} />
+              </div>
+              <h2 className="mt-4 text-2xl tracking-tight">Nothing matches</h2>
+              <p className="mx-auto mt-2 max-w-xs text-sm leading-6 text-white/50">
                 {filters.query
-                  ? "Even dropping one part of that description leaves nothing. Try a broader ingredient, like chicken or tomato."
-                  : "Clear a filter or try a broader ingredient, like chicken or tomato."}
+                  ? "Even dropping one part of that description leaves nothing. Try chicken, or clear the search."
+                  : "Clear a filter, or try a broader ingredient such as chicken or tomato."}
               </p>
-              <Button type="button" className="mt-5 h-11 rounded-full px-5" onClick={() => setFilters(DEFAULT_FILTERS)}>
-                Reset filters
+              <Button type="button" className="mt-6 h-10 rounded-full bg-white px-4 text-black" onClick={() => setFilters(DEFAULT_FILTERS)}>
+                Clear search
               </Button>
             </div>
+          ) : browsing ? (
+            <HomeFeed sections={sections} native={library.native} />
           ) : (
-            <ul className="grid gap-3 px-3 sm:grid-cols-2 sm:px-4 xl:grid-cols-3">
+            <ul className="grid gap-4 px-4 sm:grid-cols-2 xl:grid-cols-3">
               {grid.map((recipe) => (
                 <li key={recipe.slug}>
                   <RecipeCard recipe={recipe} native={library.native} pantry={parsed.pantry ? pantryCoverage(recipe, parsed) : null} />
@@ -305,7 +340,7 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
       <Sheet open={filtersOpen} onOpenChange={setFiltersOpen}>
         <SheetContent side="bottom" className="max-h-[86vh] overflow-y-auto rounded-t-3xl px-2 pb-8">
           <SheetHeader>
-            <SheetTitle className="font-serif text-2xl">Filters</SheetTitle>
+            <SheetTitle className="text-2xl tracking-tight">Filters</SheetTitle>
           </SheetHeader>
           <div className="px-4">{fields}</div>
           <div className="px-4 pt-2">
@@ -331,7 +366,7 @@ function FilterFields({
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h2 className="font-serif text-lg">Filters</h2>
+        <h2 className="text-base tracking-tight">Filters</h2>
         <button type="button" className="text-sm text-primary underline-offset-4 hover:underline" onClick={onClear}>
           Clear
         </button>
@@ -439,30 +474,79 @@ function ChipGroup({
   )
 }
 
+function SearchSkeleton() {
+  return (
+    <ul className="grid gap-4 px-4 sm:grid-cols-2 xl:grid-cols-3" aria-hidden>
+      {Array.from({ length: 3 }, (_, index) => (
+        <li key={index} className="skeleton-shimmer aspect-[4/5] overflow-hidden rounded-[24px]" />
+      ))}
+    </ul>
+  )
+}
+
+function HomeFeed({ sections, native }: { sections: ReturnType<typeof homeSections>; native: boolean }) {
+  return (
+    <div className="space-y-8">
+      <section>
+        <h2 className="px-4 text-sm font-medium tracking-tight">Tonight&apos;s picks</h2>
+        {sections.feature ? (
+          <div className="mt-4 px-4">
+            <RecipeCard recipe={sections.feature} native={native} size="feature" />
+          </div>
+        ) : null}
+        <CardRail items={sections.tonight} native={native} />
+      </section>
+      <section>
+        <h2 className="px-4 text-sm font-medium tracking-tight">Quick under 20</h2>
+        <CardRail items={sections.quick} native={native} />
+      </section>
+      <section>
+        <h2 className="px-4 text-sm font-medium tracking-tight">High protein</h2>
+        <CardRail items={sections.protein} native={native} />
+      </section>
+    </div>
+  )
+}
+
+function CardRail({ items, native }: { items: CatalogItem[]; native: boolean }) {
+  if (items.length === 0) return null
+  return (
+    <ul className="mt-4 flex gap-2 overflow-x-auto px-4 no-scrollbar">
+      {items.map((recipe) => (
+        <li key={recipe.slug} className="w-40 shrink-0">
+          <RecipeCard recipe={recipe} native={native} size="tall" />
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 function RecipeCard({
   recipe,
   native,
   pantry,
-  featured = false,
+  size = "result",
 }: {
   recipe: CatalogItem
   native: boolean
   pantry?: PantryScore | null
-  featured?: boolean
+  size?: "feature" | "tall" | "result"
 }) {
   const href = native ? `/recipe/view/?slug=${encodeURIComponent(recipe.slug)}` : `/recipe/${recipe.slug}/`
+  const aspect = size === "tall" ? "aspect-[3/4]" : "aspect-[4/5]"
+  const title = size === "tall" ? "text-base" : "text-2xl"
   return (
     <div className="relative">
-      <Link href={href} className="group relative block overflow-hidden rounded-[22px] bg-[#111]">
+      <Link href={href} className="group relative block overflow-hidden rounded-[24px] bg-[#111]">
         <DishImage
           file={recipe.image.replace(/^.*\//, "")}
           alt={recipe.imageAlt}
-          priority={featured}
-          className="aspect-[4/5] w-full object-cover"
+          priority={size === "feature"}
+          className={cn(aspect, "w-full object-cover")}
         />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 p-4 text-white">
-          <h2 className="text-2xl leading-tight tracking-tight">{recipe.title}</h2>
+          <h2 className={cn("leading-tight tracking-tight", title)}>{recipe.title}</h2>
           <p className="mt-2 font-mono text-[11px] tracking-[0.14em] text-white/70 uppercase">
             {recipe.calories} kcal · {recipe.proteinG}g protein · {recipe.totalMinutes} min
           </p>
