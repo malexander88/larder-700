@@ -5,11 +5,13 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Checkbox } from "@/components/ui/checkbox"
 import { useShoppingList } from "@/components/use-basket"
+import { useScrollRestoration } from "@/components/use-scroll-restoration"
 import { sharePlainText } from "@/lib/share-list"
 import { formatQuantityList, groupShoppingList, linesToShare, shoppingListPlainText, type ShoppingLine } from "@/lib/shopping-list"
 
 export function ShoppingListView() {
   const { lines, ready, replace } = useShoppingList()
+  useScrollRestoration(ready)
   const [notice, setNotice] = useState("")
   const groups = useMemo(() => groupShoppingList(lines), [lines])
   const remaining = lines.filter((line) => !line.checked)

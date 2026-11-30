@@ -11,12 +11,13 @@
     "start": "next start -H 0.0.0.0 -p 3847",
     "lint": "eslint",
     "validate": "tsx scripts/validate.ts",
-    "test": "tsx --test lib/shopping-list.test.ts lib/smart-search.test.ts lib/favourites.test.ts",
+    "test": "tsx --test lib/shopping-list.test.ts lib/smart-search.test.ts lib/favourites.test.ts lib/navigation.test.ts",
     "schema": "tsx scripts/generate-schema.ts",
     "image": "tsx scripts/optimize-image.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
+    "@capacitor/app": "^8.1.2",
     "@capacitor/browser": "^8.0.5",
     "@capacitor/core": "^8.6.3",
     "@capacitor/filesystem": "^8.1.5",

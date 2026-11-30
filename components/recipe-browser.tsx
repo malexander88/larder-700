@@ -24,6 +24,7 @@ import { foods } from "@/lib/foods"
 import { addToShoppingList } from "@/lib/shopping-list"
 import { constraintChips, pantryCoverage, parseSmartQuery, removePantryMode, removePhrase, SEARCH_SUGGESTIONS, searchRecipes, unrecognizedKeywords, type PantryScore } from "@/lib/smart-search"
 import { FavouriteButton } from "@/components/favourite-button"
+import { useScrollRestoration } from "@/components/use-scroll-restoration"
 import { cn } from "cn"
 
 const PAGE = 24
@@ -66,10 +67,15 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
   const sentinelRef = useRef<HTMLDivElement>(null)
   const searchRef = useRef<HTMLInputElement>(null)
 
+  useScrollRestoration(hydrated)
+
   useEffect(() => {
-    setFilters(readFilters())
+    const apply = () => setFilters(readFilters())
+    apply()
     setHydrated(true)
     if (focusSearch) searchRef.current?.focus()
+    window.addEventListener("popstate", apply)
+    return () => window.removeEventListener("popstate", apply)
   }, [focusSearch])
 
   useEffect(() => {

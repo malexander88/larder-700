@@ -5,6 +5,7 @@ import { ExternalLinks } from "@/components/external-links"
 import { LibraryProvider } from "@/components/library-provider"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
+import { AndroidBack } from "@/components/android-back"
 import "./globals.css"
 
 const sourceSans = Source_Sans_3({
@@ -50,6 +51,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <main id="content" className="pb-24 md:pb-0">{children}</main>
           <SiteFooter />
           <MobileTabs />
+          <AndroidBack />
         </LibraryProvider>
       </body>
     </html>

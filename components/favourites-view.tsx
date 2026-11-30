@@ -5,6 +5,7 @@ import { FavouriteButton } from "@/components/favourite-button"
 import { DishImage } from "@/components/dish-image"
 import { useLibrary } from "@/components/library-provider"
 import { useFavourites } from "@/components/use-favourites"
+import { useScrollRestoration } from "@/components/use-scroll-restoration"
 import { Button } from "@/components/ui/button"
 import type { CatalogItem } from "@/lib/filter"
 
@@ -12,6 +13,7 @@ export function FavouritesView({ catalog: seed }: { catalog: CatalogItem[] }) {
   const library = useLibrary()
   const catalog = library.catalog ?? seed
   const { slugs, ready } = useFavourites()
+  useScrollRestoration(ready)
   const saved = slugs.map((slug) => catalog.find((recipe) => recipe.slug === slug)).filter((recipe): recipe is CatalogItem => Boolean(recipe))
 
   if (!ready) return <p className="px-5 py-16 text-muted-foreground">Opening favourites…</p>

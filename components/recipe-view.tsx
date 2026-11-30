@@ -1,11 +1,12 @@
 "use client"
 
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import Link from "next/link"
+import { ArrowLeft, Check, Minus, Plus } from "lucide-react"
 import { DishImage } from "@/components/dish-image"
 import { CookMode } from "@/components/cook-mode"
 import { FavouriteButton } from "@/components/favourite-button"
-import { Check, Minus, Plus } from "lucide-react"
+import { shouldUseHistoryBack } from "@/lib/navigation"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Checkbox } from "@/components/ui/checkbox"
@@ -27,6 +28,27 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
   )
   const [notice, setNotice] = useState("")
   const [cooking, setCooking] = useState(false)
+
+  useEffect(() => {
+    const onPop = () => setCooking(window.history.state?.cook === true)
+    window.addEventListener("popstate", onPop)
+    return () => window.removeEventListener("popstate", onPop)
+  }, [])
+
+  function startCooking() {
+    window.history.pushState({ ...(window.history.state ?? {}), cook: true }, "")
+    setCooking(true)
+  }
+
+  function stopCooking() {
+    if (window.history.state?.cook) window.history.back()
+    else setCooking(false)
+  }
+
+  function goBack() {
+    if (shouldUseHistoryBack(window.history.length)) window.history.back()
+    else window.location.assign("/")
+  }
   const { lines, replace } = useShoppingList()
   const scale = servings / base
   const per = roundNutrients(perServing(recipe, foods))
@@ -56,8 +78,16 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
 
   return (
     <article>
-      {cooking ? <CookMode recipe={recipe} onClose={() => setCooking(false)} /> : null}
+      {cooking ? <CookMode recipe={recipe} onClose={stopCooking} /> : null}
       <header className="relative">
+        <button
+          type="button"
+          onClick={goBack}
+          aria-label="Back"
+          className="absolute top-4 left-4 z-10 grid size-11 place-items-center rounded-full bg-black/40 text-white backdrop-blur-sm"
+        >
+          <ArrowLeft className="size-5" />
+        </button>
         <DishImage
           file={recipe.image.file}
           alt={recipe.image.alt}
@@ -79,7 +109,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             <span className="rounded-full bg-white/15 px-3 py-1 text-xs backdrop-blur-sm">
               {formatMinutes(recipe.prepMinutes + recipe.cookMinutes)}
             </span>
-            <button type="button" className="rounded-full bg-white px-4 py-1.5 text-sm font-medium text-black" onClick={() => setCooking(true)}>
+            <button type="button" className="rounded-full bg-white px-4 py-1.5 text-sm font-medium text-black" onClick={startCooking}>
               Start cooking
             </button>
           </div>
