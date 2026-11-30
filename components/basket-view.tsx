@@ -54,13 +54,12 @@ export function ShoppingListView() {
   }
 
   return (
-    <div className="mx-auto max-w-3xl px-5 py-8">
-      <p className="text-xs tracking-[0.18em] text-primary uppercase">For the shop</p>
-      <h1 className="mt-2 font-serif text-4xl">Shopping list</h1>
-      <p className="mt-2 text-muted-foreground" aria-live="polite">
+    <div className="mx-auto max-w-3xl px-4 py-5">
+      <h1 className="font-serif text-3xl">Shopping list</h1>
+      <p className="mt-1 text-sm text-muted-foreground" aria-live="polite">
         {remaining.length} still to buy · {lines.length - remaining.length} ticked off. The same ingredient from two recipes is one line.
       </p>
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-3 flex flex-wrap gap-2">
         <Button type="button" className="h-11 rounded-full px-5" onClick={() => void shareList()}>
           Share
         </Button>
@@ -76,13 +75,13 @@ export function ShoppingListView() {
           {notice}
         </p>
       )}
-      <div className="mt-8 space-y-8">
+      <div className="mt-5 space-y-5">
         {groups.map((group) => (
           <section key={group.aisle}>
             <h2 className="font-serif text-2xl">{group.label}</h2>
             <ul className="mt-3 divide-y divide-border overflow-hidden rounded-3xl bg-card shadow-[0_12px_40px_-28px_rgba(40,30,20,0.5)]">
               {group.lines.map((line) => (
-                <li key={line.key} className="flex items-start gap-3 px-3 py-3">
+                <li key={line.key} className="flex items-start gap-2 px-3 py-2">
                   <Checkbox
                     checked={line.checked}
                     onCheckedChange={(checked) => update(line.key, { checked: checked === true })}
@@ -107,7 +106,6 @@ export function ShoppingListView() {
           </section>
         ))}
       </div>
-      <textarea readOnly value={text} className="mt-8 h-40 w-full rounded-lg border border-input bg-background p-2 text-xs" aria-label="Shopping list text" />
     </div>
   )
 }

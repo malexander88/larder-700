@@ -1,5 +1,6 @@
 import fs from "node:fs"
 import path from "node:path"
+import { foodIsNut } from "./smart-search"
 import { foods } from "./foods"
 import type { CatalogItem } from "./filter"
 import { perServing, roundNutrients } from "./nutrition"
@@ -37,9 +38,17 @@ export function getRecipe(slug: string): Recipe | undefined {
 export function loadCatalog(): CatalogItem[] {
   return loadRecipes().map((recipe) => {
     const per = roundNutrients(perServing(recipe, foods))
-    const ingredientNames = recipe.ingredients.map(
-      (ingredient) => foods[ingredient.nutritionId]?.shopName ?? ingredient.nutritionId,
-    )
+    const ingredients = recipe.ingredients.map((ingredient) => {
+      const food = foods[ingredient.nutritionId]
+      return {
+        id: ingredient.nutritionId,
+        name: food?.shopName ?? ingredient.nutritionId,
+        flags: food?.flags ?? [],
+        grams: ingredient.grams,
+      }
+    })
+    const ingredientNames = ingredients.map((ingredient) => ingredient.name)
+    const hasNuts = ingredients.some((ingredient) => foodIsNut(ingredient.id, ingredient.name))
     return {
       slug: recipe.slug,
       title: recipe.title,
@@ -62,6 +71,9 @@ export function loadCatalog(): CatalogItem[] {
       search: [recipe.title, recipe.summary, recipe.cuisine, recipe.protein, ...ingredientNames]
         .join(" ")
         .toLowerCase(),
+      ingredients,
+      ingredientCount: recipe.ingredients.filter((ingredient) => foods[ingredient.nutritionId]?.shopping !== false).length,
+      hasNuts,
     }
   })
 }

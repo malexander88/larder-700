@@ -2,13 +2,13 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Compass, Search, ShoppingBasket } from "lucide-react"
+import { Compass, Heart, ShoppingBasket } from "lucide-react"
 import { useShoppingList } from "@/components/use-basket"
 import { cn } from "cn"
 
 const tabs = [
-  { href: "/", label: "Discover", icon: Compass },
-  { href: "/search/", label: "Search", icon: Search },
+  { href: "/", label: "Home", icon: Compass },
+  { href: "/favourites/", label: "Favourites", icon: Heart },
   { href: "/basket/", label: "List", icon: ShoppingBasket },
 ]
 

@@ -1,7 +1,15 @@
-import { RecipeBrowser } from "@/components/recipe-browser"
-import { loadCatalog } from "@/lib/recipes.server"
+import { redirect } from "next/navigation"
 
-export default function SearchPage() {
-  const catalog = loadCatalog()
-  return <RecipeBrowser catalog={catalog} focusSearch />
+export default async function SearchPage({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>
+}) {
+  const params = await searchParams
+  const query = new URLSearchParams()
+  for (const [key, value] of Object.entries(params)) {
+    if (typeof value === "string") query.set(key, value)
+  }
+  const suffix = query.toString()
+  redirect(suffix ? `/?${suffix}` : "/")
 }

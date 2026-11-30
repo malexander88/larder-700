@@ -3,11 +3,13 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ShoppingBasket } from "lucide-react"
+import { ThemeToggle } from "@/components/theme-toggle"
 import { useShoppingList } from "@/components/use-basket"
 import { cn } from "cn"
 
 const links = [
   { href: "/", label: "Dinners" },
+  { href: "/favourites/", label: "Favourites" },
   { href: "/basket/", label: "List" },
   { href: "/about/", label: "How we count" },
 ]
@@ -26,7 +28,9 @@ export function SiteHeader() {
           </span>
           <span className="truncate">Low Cal Dinners</span>
         </Link>
-        <nav className="ml-auto hidden items-center gap-1 md:flex" aria-label="Primary">
+        <div className="ml-auto flex items-center gap-1">
+          <ThemeToggle />
+        <nav className="hidden items-center gap-1 md:flex" aria-label="Primary">
           {links.map((link) => {
             const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href.replace(/\/$/, ""))
             return (
@@ -57,6 +61,7 @@ export function SiteHeader() {
             )}
           </Link>
         </nav>
+        </div>
       </div>
     </header>
   )

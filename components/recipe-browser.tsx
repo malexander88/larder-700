@@ -19,6 +19,11 @@ import {
 import { DishImage } from "@/components/dish-image"
 import { useLibrary } from "@/components/library-provider"
 import { applyFilters, DEFAULT_FILTERS, type CatalogItem, type Filters, type SortKey } from "@/lib/filter"
+import { useShoppingList } from "@/components/use-basket"
+import { foods } from "@/lib/foods"
+import { addToShoppingList } from "@/lib/shopping-list"
+import { constraintChips, pantryCoverage, parseSmartQuery, removePantryMode, removePhrase, SEARCH_SUGGESTIONS, searchRecipes, unrecognizedKeywords, type PantryScore } from "@/lib/smart-search"
+import { FavouriteButton } from "@/components/favourite-button"
 import { cn } from "cn"
 
 const PAGE = 24
@@ -82,7 +87,13 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
     window.history.replaceState(null, "", query ? `/?${query}` : "/")
   }, [filters, hydrated])
 
-  const results = useMemo(() => applyFilters(catalog, filters), [catalog, filters])
+  const parsed = useMemo(() => parseSmartQuery(filters.query), [filters.query])
+  const base = useMemo(() => applyFilters(catalog, { ...filters, query: "" }), [catalog, filters])
+  const outcome = useMemo(() => searchRecipes(base, parsed), [base, parsed])
+  const unrecognized = useMemo(() => unrecognizedKeywords(catalog, parsed), [catalog, parsed])
+  const chips = useMemo(() => constraintChips(parsed, unrecognized), [parsed, unrecognized])
+  const showingRelaxed = outcome.matches.length === 0 && (outcome.relaxed?.items.length ?? 0) > 0
+  const results = showingRelaxed ? outcome.relaxed!.items : outcome.matches
   const shown = results.slice(0, visible)
   const filterKey = JSON.stringify(filters)
 
@@ -123,7 +134,7 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
 
   return (
     <div
-      className="mx-auto max-w-6xl pb-8"
+      className="pb-8"
       onTouchStart={(event) => {
         if (!library.native || window.scrollY > 0) return
         event.currentTarget.dataset.pullStart = String(event.touches[0]?.clientY ?? 0)
@@ -138,60 +149,26 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
         setPull(0)
       }}
     >
-      <div className="px-5 pt-6 md:px-6">
-        <p className="text-xs font-medium tracking-[0.18em] text-primary uppercase">Tasty dinners under 700 calories</p>
-        <h1 className="mt-2 font-serif text-4xl tracking-tight sm:text-5xl">{focusSearch ? "Search" : "Tonight"}</h1>
-        <p className="mt-3 max-w-xl text-base leading-7 text-muted-foreground">
-          {catalog.length} measured suppers. Pick one, scale the servings, and send the ingredients to your list.
+      <h1 className="sr-only">Dinners</h1>
+      {library.native && (
+        <p className="px-5 pt-3 text-sm text-primary md:px-6" aria-live="polite">
+          {library.refreshing ? "Checking for new dinners…" : library.status || "Pull down to refresh dinners."}
         </p>
-        {library.native && (
-          <p className="mt-2 text-sm text-primary" aria-live="polite">
-            {library.refreshing ? "Checking for new dinners…" : library.status || "Pull down to refresh dinners."}
-          </p>
-        )}
-      </div>
+      )}
 
-      <div className="mt-5 flex gap-2 overflow-x-auto px-5 pb-1 md:px-6" aria-label="Cuisines">
-        <button
-          type="button"
-          className={cn(
-            "shrink-0 rounded-full px-3.5 py-2 text-sm transition",
-            filters.cuisines.length === 0 ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground",
-          )}
-          onClick={() => setFilters({ ...filters, cuisines: [] })}
-        >
-          All
-        </button>
-        {CUISINES.map((cuisine) => {
-          const on = filters.cuisines.includes(cuisine)
-          return (
-            <button
-              key={cuisine}
-              type="button"
-              aria-pressed={on}
-              className={cn(
-                "shrink-0 rounded-full px-3.5 py-2 text-sm transition",
-                on ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground",
-              )}
-              onClick={() => setFilters({ ...filters, cuisines: on ? [] : [cuisine] })}
-            >
-              {cuisine}
-            </button>
-          )
-        })}
-      </div>
-
-      <div className="mt-4 flex items-end gap-2 px-5 md:px-6">
+      <div className="mt-3 flex items-end gap-2 px-4 pt-3 md:px-6">
         <div className="min-w-0 flex-1">
           <Label htmlFor="recipe-search" className="sr-only">
-            Search by name or ingredient
+            Describe a dinner
           </Label>
           <Input
             ref={searchRef}
             id="recipe-search"
             value={filters.query}
             onChange={(event) => setFilters({ ...filters, query: event.target.value })}
-            placeholder="Salmon, chickpea, pak choi…"
+            placeholder="Asian noodles, no eggs, under 20 mins"
+            autoComplete="off"
+            enterKeyHint="search"
             className="h-12 rounded-full border-transparent bg-card px-5 shadow-sm"
           />
         </div>
@@ -201,24 +178,106 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
         </Button>
       </div>
 
+      {filters.query ? (
+        <div className="mt-3 px-5 md:px-6" aria-live="polite">
+          <p className="text-xs font-medium tracking-[0.14em] text-muted-foreground uppercase">Understood</p>
+          {chips.length ? (
+            <ul className="mt-2 flex flex-wrap gap-2">
+              {chips.map((chip) => (
+                <li key={chip.id}>
+                  <button
+                    type="button"
+                    className={cn(
+                      "inline-flex min-h-9 items-center gap-1.5 rounded-full px-3 py-1.5 text-sm",
+                      chip.unrecognized
+                        ? "border border-dashed border-primary/50 bg-transparent text-foreground"
+                        : "bg-primary text-primary-foreground",
+                    )}
+                    onClick={() =>
+                      setFilters({
+                        ...filters,
+                        query: chip.kind === "pantry" ? removePantryMode(filters.query, chip.phrase) : removePhrase(filters.query, chip.phrase),
+                      })
+                    }
+                    aria-label={chip.unrecognized ? `Remove unrecognised word ${chip.label}` : `Remove ${chip.label}`}
+                  >
+                    {chip.unrecognized ? `Not recognised: ${chip.label}` : chip.label}
+                    <span aria-hidden="true">×</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="mt-2 text-sm text-muted-foreground">Try a cuisine, an ingredient, or a time, such as quick chicken.</p>
+          )}
+        </div>
+      ) : (
+        <div className="mt-3 flex gap-2 overflow-x-auto px-5 pb-1 md:px-6" aria-label="Search suggestions">
+          {SEARCH_SUGGESTIONS.map((suggestion) => (
+            <button
+              key={suggestion}
+              type="button"
+              className="shrink-0 rounded-full bg-secondary px-3.5 py-2 text-left text-sm text-foreground"
+              onClick={() => setFilters({ ...filters, query: suggestion })}
+            >
+              {suggestion}
+            </button>
+          ))}
+        </div>
+      )}
+
+      <div className="mt-4 px-5 md:px-6">
+        <p className="text-xs font-medium tracking-[0.14em] text-muted-foreground uppercase">Browse by cuisine</p>
+        <div className="mt-2 flex gap-2 overflow-x-auto pb-1" aria-label="Cuisines">
+          <button
+            type="button"
+            className={cn(
+              "shrink-0 rounded-full px-3 py-1.5 text-sm transition",
+              filters.cuisines.length === 0 ? "bg-secondary text-foreground" : "bg-card text-muted-foreground",
+            )}
+            onClick={() => setFilters({ ...filters, cuisines: [] })}
+          >
+            All
+          </button>
+          {CUISINES.map((cuisine) => {
+            const on = filters.cuisines.includes(cuisine)
+            return (
+              <button
+                key={cuisine}
+                type="button"
+                aria-pressed={on}
+                className={cn(
+                  "shrink-0 rounded-full px-3 py-1.5 text-sm transition",
+                  on ? "bg-primary text-primary-foreground" : "bg-card text-muted-foreground",
+                )}
+                onClick={() => setFilters({ ...filters, cuisines: on ? [] : [cuisine] })}
+              >
+                {cuisine}
+              </button>
+            )
+          })}
+        </div>
+      </div>
+
       {featured && (
-        <div className="mt-6 px-0 md:px-6">
-          <RecipeCard recipe={featured} native={library.native} featured />
+        <div className="mt-3">
+          <RecipeCard recipe={featured} native={library.native} pantry={parsed.pantry ? pantryCoverage(featured, parsed) : null} featured />
         </div>
       )}
 
       <p className="mt-6 px-5 text-sm text-muted-foreground md:px-6" aria-live="polite">
-        {results.length} {results.length === 1 ? "dinner" : "dinners"}
-        {filters.query ? ` matching “${filters.query}”` : ""}
+        {showingRelaxed
+          ? `Nothing matches all of that. ${results.length} ${results.length === 1 ? "dinner" : "dinners"} if we drop “${outcome.relaxed?.label}”.`
+          : `${results.length} ${results.length === 1 ? "dinner" : "dinners"}${filters.query ? " from that description" : ""}`}
       </p>
 
-      <div className="mt-4 grid gap-8 px-5 md:px-6 lg:grid-cols-[16rem_1fr]">
+      <div className="mt-4 lg:grid lg:grid-cols-[16rem_1fr] lg:gap-8 lg:px-6">
         <aside className="hidden lg:block">
           <div className="sticky top-24 rounded-3xl bg-card p-5 shadow-sm">{fields}</div>
         </aside>
         <div>
           {!hydrated ? (
-            <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+            <ul className="grid sm:grid-cols-2 xl:grid-cols-3">
               {Array.from({ length: 6 }, (_, index) => (
                 <li key={index} className="animate-pulse overflow-hidden rounded-3xl bg-card shadow-sm">
                   <div className="aspect-[4/5] bg-muted" />
@@ -233,16 +292,20 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
             <div className="rounded-3xl bg-card px-6 py-16 text-center shadow-sm">
               <UtensilsCrossed className="mx-auto size-8 text-primary" />
               <h2 className="mt-4 font-serif text-3xl">Nothing matches that</h2>
-              <p className="mt-2 text-muted-foreground">Clear a filter or try a broader ingredient, like chicken or tomato.</p>
+              <p className="mt-2 text-muted-foreground">
+                {filters.query
+                  ? "Even dropping one part of that description leaves nothing. Try a broader ingredient, like chicken or tomato."
+                  : "Clear a filter or try a broader ingredient, like chicken or tomato."}
+              </p>
               <Button type="button" className="mt-5 h-11 rounded-full px-5" onClick={() => setFilters(DEFAULT_FILTERS)}>
                 Reset filters
               </Button>
             </div>
           ) : (
-            <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+            <ul className="grid sm:grid-cols-2 xl:grid-cols-3">
               {grid.map((recipe) => (
                 <li key={recipe.slug}>
-                  <RecipeCard recipe={recipe} native={library.native} />
+                  <RecipeCard recipe={recipe} native={library.native} pantry={parsed.pantry ? pantryCoverage(recipe, parsed) : null} />
                 </li>
               ))}
             </ul>
@@ -395,32 +458,69 @@ function ChipGroup({
   )
 }
 
-function RecipeCard({ recipe, native, featured = false }: { recipe: CatalogItem; native: boolean; featured?: boolean }) {
+function RecipeCard({
+  recipe,
+  native,
+  pantry,
+  featured = false,
+}: {
+  recipe: CatalogItem
+  native: boolean
+  pantry?: PantryScore | null
+  featured?: boolean
+}) {
   const href = native ? `/recipe/view/?slug=${encodeURIComponent(recipe.slug)}` : `/recipe/${recipe.slug}/`
   return (
-    <Link
-      href={href}
-      className={cn(
-        "group relative block overflow-hidden bg-card shadow-[0_12px_40px_-24px_rgba(40,30,20,0.45)] transition duration-300 hover:-translate-y-0.5",
-        featured ? "md:rounded-3xl" : "rounded-3xl",
-      )}
-    >
-      <DishImage
-        file={recipe.image.replace(/^.*\//, "")}
-        alt={recipe.imageAlt}
-        priority={featured}
-        className={cn("w-full object-cover", featured ? "aspect-[4/5] sm:aspect-[16/9]" : "aspect-[4/5]")}
-      />
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
-      <div className={cn("absolute inset-x-0 bottom-0 text-white", featured ? "p-5 pb-20 sm:p-8 sm:pb-8" : "p-4")}>
-        <p className="text-[11px] tracking-[0.16em] uppercase opacity-90">{recipe.cuisine}</p>
-        <h2 className={cn("mt-1 font-serif leading-tight", featured ? "text-3xl sm:text-5xl" : "text-2xl")}>{recipe.title}</h2>
-        <div className="mt-3 flex flex-wrap gap-1.5">
-          <span className="rounded-full bg-white/15 px-2.5 py-1 text-xs backdrop-blur-sm">{recipe.calories} kcal</span>
-          <span className="rounded-full bg-white/15 px-2.5 py-1 text-xs backdrop-blur-sm">{recipe.proteinG} g protein</span>
-          <span className="rounded-full bg-white/15 px-2.5 py-1 text-xs backdrop-blur-sm">{recipe.totalMinutes} min</span>
+    <div className="relative">
+      <Link href={href} className="group relative block overflow-hidden bg-card">
+        <DishImage
+          file={recipe.image.replace(/^.*\//, "")}
+          alt={recipe.imageAlt}
+          priority={featured}
+          className={cn("w-full object-cover", featured ? "aspect-[4/5] sm:aspect-[16/8]" : "aspect-[4/5]")}
+        />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/10" />
+        <div className={cn("absolute inset-x-0 bottom-0 text-white", featured ? "p-5 pb-24 sm:p-8 sm:pb-8" : "p-4 pb-20 md:pb-4")}>
+          <p className="text-[11px] tracking-[0.16em] uppercase opacity-90">{recipe.cuisine}</p>
+          <h2 className={cn("mt-1 font-serif leading-tight", featured ? "text-3xl sm:text-5xl" : "text-2xl")}>{recipe.title}</h2>
+          <div className="mt-3 flex flex-wrap gap-1.5">
+            <span className="rounded-full bg-white/15 px-2.5 py-1 text-xs backdrop-blur-sm">{recipe.calories} kcal</span>
+            <span className="rounded-full bg-white/15 px-2.5 py-1 text-xs backdrop-blur-sm">{recipe.proteinG} g protein</span>
+            <span className="rounded-full bg-white/15 px-2.5 py-1 text-xs backdrop-blur-sm">{recipe.totalMinutes} min</span>
+            {pantry ? <span className="rounded-full bg-white px-2.5 py-1 text-xs font-medium text-black">You have {pantry.have}/{pantry.total}</span> : null}
+          </div>
+          {pantry ? <p className="mt-2 text-sm text-white/90">{pantry.missing.length ? `Missing: ${pantry.missing.map((item) => item.name).join(", ")}` : "You have everything except the basics."}</p> : null}
+          {pantry && pantry.missing.length > 0 ? <AddMissing recipe={recipe} missing={pantry.missing} /> : null}
         </div>
-      </div>
-    </Link>
+      </Link>
+      <FavouriteButton slug={recipe.slug} className="absolute top-3 right-3 z-10" />
+    </div>
+  )
+}
+
+function AddMissing({ recipe, missing }: { recipe: CatalogItem; missing: PantryScore["missing"] }) {
+  const { lines, replace } = useShoppingList()
+  const [added, setAdded] = useState(false)
+  return (
+    <button
+      type="button"
+      className="mt-3 rounded-full bg-white px-3 py-1.5 text-xs font-medium text-black"
+      onClick={(event) => {
+        event.preventDefault()
+        event.stopPropagation()
+        replace(
+          addToShoppingList(
+            lines,
+            missing
+              .filter((item) => item.grams > 0)
+              .map((item) => ({ nutritionId: item.id, grams: item.grams, source: { slug: recipe.slug, title: recipe.title } })),
+            foods,
+          ),
+        )
+        setAdded(true)
+      }}
+    >
+      {added ? "Added the missing items" : "Add missing to shopping list"}
+    </button>
   )
 }

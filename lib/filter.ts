@@ -20,6 +20,10 @@ export type CatalogItem = {
   image: string
   imageAlt: string
   search: string
+  /** Present on catalogues built with this app. Older cached catalogues may omit it. */
+  ingredients?: { id: string; name: string; flags: string[]; grams?: number }[]
+  ingredientCount?: number
+  hasNuts?: boolean
 }
 
 export type SortKey = "calories-asc" | "calories-desc" | "time" | "protein" | "title"

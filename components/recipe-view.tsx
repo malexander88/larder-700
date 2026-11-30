@@ -3,6 +3,8 @@
 import { useMemo, useState } from "react"
 import Link from "next/link"
 import { DishImage } from "@/components/dish-image"
+import { CookMode } from "@/components/cook-mode"
+import { FavouriteButton } from "@/components/favourite-button"
 import { Check, Minus, Plus } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -24,6 +26,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
     Object.fromEntries(recipe.ingredients.map((ingredient, index) => [index, !ingredient.optional])),
   )
   const [notice, setNotice] = useState("")
+  const [cooking, setCooking] = useState(false)
   const { lines, replace } = useShoppingList()
   const scale = servings / base
   const per = roundNutrients(perServing(recipe, foods))
@@ -53,6 +56,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
 
   return (
     <article>
+      {cooking ? <CookMode recipe={recipe} onClose={() => setCooking(false)} /> : null}
       <header className="relative">
         <DishImage
           file={recipe.image.file}
@@ -75,8 +79,12 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             <span className="rounded-full bg-white/15 px-3 py-1 text-xs backdrop-blur-sm">
               {formatMinutes(recipe.prepMinutes + recipe.cookMinutes)}
             </span>
+            <button type="button" className="rounded-full bg-white px-4 py-1.5 text-sm font-medium text-black" onClick={() => setCooking(true)}>
+              Start cooking
+            </button>
           </div>
         </div>
+        <FavouriteButton slug={recipe.slug} className="absolute top-4 right-4" />
       </header>
       <div className="mx-auto max-w-6xl px-5 py-8 sm:px-8">
         <p className="max-w-2xl text-lg leading-8 text-muted-foreground">{recipe.summary}</p>
