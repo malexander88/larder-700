@@ -92,9 +92,11 @@
   "image": {
     "file": "chicken-sweetcorn-bake.webp",
     "alt": "Baked chicken, tomato and sweetcorn, plated for dinner",
-    "credit": "Apeach316 via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_chicken_steak_pasta_with_tomato_sauce.jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Declan Sun on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1778996525694-e87e5eff7a76?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8N3x8Y2hpY2tlbiUyMHN3ZWV0Y29ybiUyMGJha2V8ZW58MXwwfHx8MTc5NjExNjQ4Mnww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@declansun?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 411,

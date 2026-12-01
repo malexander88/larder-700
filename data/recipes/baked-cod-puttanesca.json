@@ -111,9 +111,11 @@
   "image": {
     "file": "baked-cod-puttanesca.webp",
     "alt": "Baked cod puttanesca, plated for dinner",
-    "credit": "Prayitno / Thank you for (12 millions +) view from Los Angeles via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ling_Cod_with_Baked_Potato_(15988408872).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Tuggsy Agency on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1689199407130-4694f3f5344e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8Y29kJTIwcHV0dGFuZXNjYXxlbnwxfDB8fHwxNzk2MTIwMTQ4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@tuggsy?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 461,

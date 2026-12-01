@@ -92,9 +92,11 @@
   "image": {
     "file": "egg-mushroom-donburi.webp",
     "alt": "Egg and mushroom donburi, plated for dinner",
-    "credit": "Tony Wills via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_shaped_mushroom.jpg",
-    "license": "CC BY 2.5"
+    "credit": "Photo by Emanuel Ekström on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1600688654899-379ec76aca42?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8ZWdnJTIwcmljZSUyMGJvd2wlMjBtdXNocm9vbXxlbnwxfDB8fHwxNzk2MTIwMTYyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@emanuelekstrom?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 434,

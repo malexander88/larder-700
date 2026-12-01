@@ -81,9 +81,11 @@
   "image": {
     "file": "steak-mushroom-greens.webp",
     "alt": "Steak with mushrooms and greens, plated for dinner",
-    "credit": "David Pursehouse from Kawasaki via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steak_on_salad_and_garlic-fried_mushrooms_(3473147771).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by joe boshra on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1762631884998-05cb22996fb2?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8c3RlYWslMjBtdXNocm9vbXMlMjBncmVlbnN8ZW58MXwwfHx8MTc5NjExNjQ3OHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@joestudios?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 455,

@@ -106,9 +106,11 @@
   "image": {
     "file": "chicken-mushroom-donburi.webp",
     "alt": "Chicken and mushroom donburi, plated for dinner",
-    "credit": "Yinan Chen via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gfp-chicken-mushroom-pasta.jpg",
-    "license": "Public Domain"
+    "credit": "Photo by Satrio Hutomo | lil.swordfish 🐟 on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1588908009549-ab0c7c34d08f?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTF8fGNoaWNrZW4lMjBkb25idXJpJTIwcmljZSUyMGJvd2x8ZW58MXwwfHx8MTc5NjExNjQ3Mnww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@satriohutomo_?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 537,

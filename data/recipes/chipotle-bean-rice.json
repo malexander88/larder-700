@@ -97,9 +97,11 @@
   "image": {
     "file": "chipotle-bean-rice.webp",
     "alt": "Chipotle black bean rice, plated for dinner",
-    "credit": "J Doll via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Beans_In_Chipotle_Adobo_Sauce_(140491537).jpeg",
-    "license": "CC BY 3.0"
+    "credit": "Photo by Josselyn Solorzano on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1583851935475-97f6924ae98b?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8YmxhY2slMjBiZWFucyUyMGFuZCUyMHJpY2V8ZW58MHwwfHx8MTc5NjEyMDI3N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@joss_solo81?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 445,

@@ -85,9 +85,11 @@
   "image": {
     "file": "mushroom-egg-hash.webp",
     "alt": "Mushroom and egg hash, plated for dinner",
-    "credit": "Tony Wills via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_shaped_mushroom-2.jpg",
-    "license": "CC BY 2.5"
+    "credit": "Photo by Nik on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1740313002856-a9093d79d267?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8bXVzaHJvb20lMjBlZ2clMjBoYXNofGVufDF8MHx8fDE3OTYxMTY0ODR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@helloimnik?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 446,

@@ -78,9 +78,11 @@
   "image": {
     "file": "pork-pea-spaghetti.webp",
     "alt": "Pork and pea spaghetti, plated for dinner",
-    "credit": "Daderot via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Char_siu_pork_on_green_peas_and_dinosaur_pasta,_with_antipasto,_soy_sauce,_and_olive_oil_-_Massachusetts.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Gennady Zakharin on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1741753312406-143966df8c76?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8cG9yayUyMHNwYWdoZXR0aSUyMHBlYXN8ZW58MXwwfHx8MTc5NjExNjQ3N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@gennady107?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 439,

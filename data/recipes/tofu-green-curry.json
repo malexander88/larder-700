@@ -93,9 +93,11 @@
   "image": {
     "file": "tofu-green-curry.webp",
     "alt": "Tofu and vegetable red curry, plated for dinner",
-    "credit": "Mx._Granger via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_and_vegetable_curry_at_Eatery_17.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Inc inductgroup on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1788016487976-83c66e2d602c?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8Y3VycnklMjBib3dsfGVufDB8MHx8fDE3OTYxMjAzNjF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@sofia_induct?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 452,

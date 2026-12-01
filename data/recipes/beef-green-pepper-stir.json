@@ -92,9 +92,11 @@
   "image": {
     "file": "beef-green-pepper-stir.webp",
     "alt": "Beef and green pepper stir-fry, plated for dinner",
-    "credit": "Peachyeung316 via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_steak_with_truffle_mush_potato_and_green_peppers_with_cheery_tomatoes.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Davis Dai on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1760504526069-ff0f8bf6e4ca?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8YmVlZiUyMHBlcHBlciUyMHN0aXIlMjBmcnl8ZW58MXwwfHx8MTc5NjEyMDE0OXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@lingo4208?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 439,

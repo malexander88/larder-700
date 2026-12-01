@@ -92,9 +92,11 @@
   "image": {
     "file": "sumac-chicken-salad.webp",
     "alt": "Sumac-style chicken salad, plated for dinner",
-    "credit": "Andy Li via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:VG_Marinated_Roast_Chicken_Breast_-_T_@_The_Prince_George_2023-10-15.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Frames For Your Heart on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1599021419847-d8a7a6aba5b4?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8c3VtYWMlMjBjaGlja2VuJTIwc2FsYWR8ZW58MXwwfHx8MTc5NjExNjQ3OXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@framesforyourheart?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 516,

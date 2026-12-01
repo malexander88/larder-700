@@ -100,9 +100,11 @@
   "image": {
     "file": "lentil-ragu-spaghetti.webp",
     "alt": "Green lentil ragu with spaghetti, plated for dinner",
-    "credit": "Adiel lo via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Lentils.JPG",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Stefan Schauberger on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1623243020684-9f8bcefe6e94?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8bGVudGlsJTIwcmFndSUyMHNwYWdoZXR0aXxlbnwxfDB8fHwxNzk2MTIwMTczfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@wuf2018?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 538,

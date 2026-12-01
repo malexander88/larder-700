@@ -98,9 +98,11 @@
   "image": {
     "file": "chicken-satay-noodles.webp",
     "alt": "Chicken satay noodles, plated for dinner",
-    "credit": "Gunawan Kartapranata via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_satay_on_banana_leaf_in_Java.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Zayed Ahmed Zadu on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1781332152753-1199601d73d2?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8Y2hpY2tlbiUyMHNhdGF5JTIwbm9vZGxlc3xlbnwxfDB8fHwxNzk2MTIwMTU2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@zayed_ahmed_zadu?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 457,

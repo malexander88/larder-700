@@ -99,9 +99,11 @@
   "image": {
     "file": "egg-pepper-curry.webp",
     "alt": "Pepper and egg curry, plated for dinner",
-    "credit": "MOs810 via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pepper,_egg,_cucumber_2013.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Kalindu Waranga on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1764315197254-94385571df22?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8ZWdnJTIwcGVwcGVyJTIwY3Vycnl8ZW58MXwwfHx8MTc5NjEyMDE2M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@kalindu0waranga?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 456,
