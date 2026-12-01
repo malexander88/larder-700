@@ -88,9 +88,11 @@
   "image": {
     "file": "sage-turkey-cannellini.webp",
     "alt": "Sage turkey with cannellini",
-    "credit": "Jim via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_turkey_from_fall_season.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Janine Meuche on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1592905745289-523ec1c46fc8?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8d2hpdGUlMjBiZWFuJTIwdG9tYXRvJTIwc3Rld3xlbnwxfDB8fHwxNzk2MTQ4ODU1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@janine152?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 439,

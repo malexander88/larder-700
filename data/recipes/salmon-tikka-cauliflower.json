@@ -92,9 +92,11 @@
   "image": {
     "file": "salmon-tikka-cauliflower.webp",
     "alt": "Salmon tikka with cauliflower",
-    "credit": "HaJunkiyada via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Salmon_Fillet_with_Green_Chili_and_Garlic.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by You Le on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1707576517985-a2e912cca325?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8dGFuZG9vcmklMjBzYWxtb24lMjBjYXVsaWZsb3dlcnxlbnwwfDB8fHwxNzk2MTQ0ODA5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@le_y0u?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 432,

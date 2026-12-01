@@ -111,9 +111,11 @@
   "image": {
     "file": "harissa-cod-couscous.webp",
     "alt": "Baked white fish with couscous and vegetables",
-    "credit": "Suleiman213 via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couscous_with_fish_stew_and_vegetables.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Keesha's Kitchen on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1665582038443-7d55b4673c57?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8ZmlzaCUyMGNvdXNjb3VzJTIwaGFyaXNzYXxlbnwwfDB8fHwxNzk2MTQ0NzkyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@keeshasskitchen?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 505,

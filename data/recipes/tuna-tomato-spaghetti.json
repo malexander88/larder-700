@@ -89,9 +89,11 @@
   "image": {
     "file": "tuna-tomato-spaghetti.webp",
     "alt": "Tuna and sun-dried tomato spaghetti served for dinner",
-    "credit": "Luca Nebuloni from Milan via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pasta_with_tuna,_squash,_tomatoes_and_philadelphia_(5896331175).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Bimo Prasetyo on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1785603921644-82097bc7b2ac?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8dHVuYSUyMHRvbWF0byUyMHBhc3RhfGVufDB8MHx8fDE3OTYxNDg0Nzl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@bimoprasetyo?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 415,

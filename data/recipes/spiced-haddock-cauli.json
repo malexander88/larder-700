@@ -96,9 +96,11 @@
   "image": {
     "file": "spiced-haddock-cauli.webp",
     "alt": "Spiced haddock with cauliflower",
-    "credit": "GodwinPaya via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roasted_Talapia_Fish_at_Jabi_Fish_Village.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Elena Leya on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1664288377740-1bec924cd622?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8c3BpY2VkJTIwZmlzaCUyMGNhdWxpZmxvd2VyfGVufDB8MHx8fDE3OTYxNDg0NzF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@foodistika?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 465,

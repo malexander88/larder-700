@@ -91,9 +91,11 @@
   "image": {
     "file": "tofu-potato-mushroom.webp",
     "alt": "Tofu, potato and mushroom bake, plated for dinner",
-    "credit": "Daderot via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_with_vegetables,_tofu_with_several_kinds_of_mushrooms,_chestnuts,_and_mashed_potato_-_Massachusetts.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Sawyer Bergeron on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1720669271944-bdf4bfd53f71?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8dG9mdSUyMG11c2hyb29tJTIwcG90YXRvJTIwYmFrZXxlbnwwfDB8fHwxNzk2MTQ4NDc3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@sbergeron?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 438,

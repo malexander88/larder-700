@@ -91,9 +91,11 @@
   "image": {
     "file": "smoked-tofu-leek-bake.webp",
     "alt": "Smoked tofu and leek bake, plated for dinner",
-    "credit": "Vegan Feast Catering via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italian_Greens_with_Heirloom_Tomatoes,_Enokki,_Lemon_Asparagus,_and_Smoked_Tofu_(4483284362).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Adi Nugroho on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1564510871019-d75f39c9f0f7?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8YmFrZWQlMjB0b2Z1JTIwY2Fzc2Vyb2xlfGVufDB8MHx8fDE3OTYxNDg0NzB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@adisini?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 441,

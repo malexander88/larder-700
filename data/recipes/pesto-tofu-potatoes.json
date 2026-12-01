@@ -83,9 +83,11 @@
   "image": {
     "file": "pesto-tofu-potatoes.webp",
     "alt": "A tofu salad",
-    "credit": "Vegan Feast Catering via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Me_Casa_Tofu_Salad_(3725200265).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Vladimir Wang on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1732690987227-47fb4a63b606?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8dG9mdSUyMHBvdGF0b2VzJTIwZGlubmVyfGVufDF8MHx8fDE3OTYxNDg4NTF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@gh05t?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 425,

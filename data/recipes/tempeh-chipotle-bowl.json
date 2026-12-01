@@ -95,9 +95,11 @@
   "image": {
     "file": "tempeh-chipotle-bowl.webp",
     "alt": "Tempeh chipotle bowl",
-    "credit": "J Doll via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smoky_Grilled_Tempeh_(140491151).jpeg",
-    "license": "CC BY 3.0"
+    "credit": "Photo by rakhmat suwandi on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1599354607448-8ad6e92b027a?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8dGVtcGVoJTIwcmljZXxlbnwwfDB8fHwxNzk2MTQ4NTE5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@rakhmatsuwandi?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 541,

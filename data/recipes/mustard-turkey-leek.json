@@ -89,9 +89,11 @@
   "image": {
     "file": "mustard-turkey-leek.webp",
     "alt": "A roast turkey dinner with vegetables",
-    "credit": "Acabashi via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_turkey_dinner_Old_Nelson_Brewers_Fayre_Premier_Inn_Stroud_Gloucestershire.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Mirko Fabian on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1651307429050-219c6b950776?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8dHVya2V5JTIwbGVlayUyMGNhc3Nlcm9sZXxlbnwwfDB8fHwxNzk2MTQ0Nzk4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@mirkofabian?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 421,

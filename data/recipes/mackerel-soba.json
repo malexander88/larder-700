@@ -84,9 +84,11 @@
   "image": {
     "file": "mackerel-soba.webp",
     "alt": "Mackerel and ginger soba served for dinner",
-    "credit": "Khanh Ha via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sticky_rice_noodle_with_Mackerel_and_chives.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by George Cummings on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1657618337955-7dcd9a3d6f14?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8Z3JpbGxlZCUyMGZpc2glMjBub29kbGUlMjBib3dsfGVufDF8MHx8fDE3OTYxNDg4NTN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@shotsbygorgie?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 405,

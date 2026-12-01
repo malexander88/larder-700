@@ -93,9 +93,11 @@
   "image": {
     "file": "tempeh-kimchi-rice.webp",
     "alt": "Rice with fried tempeh, chilli sambal and cucumber",
-    "credit": "Ahmedsheeran via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nasi_3T_(Telur,_Tahu,_Tempe).jpg",
-    "license": "CC BY 4.0"
+    "credit": "Photo by Karl Janisse on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1560963859-6f618d786177?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8dGVtcGVoJTIwcmljZSUyMGJvd2x8ZW58MHwwfHx8MTc5NjE0ODQ3NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@karl_janisse?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 429,

@@ -84,9 +84,11 @@
   "image": {
     "file": "tofu-artichoke-salad.webp",
     "alt": "Tofu salad on a plate",
-    "credit": "Vegan Feast Catering via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Me_Casa_Tofu_Salad_(3725200257).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Zoshua Colah on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1788537330018-5bdc6ae1ff4c?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8dG9mdSUyMHNhbGFkJTIwYm93bHxlbnwwfDB8fHwxNzk2MTQ4NDc1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@zoshuacolah?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 405,

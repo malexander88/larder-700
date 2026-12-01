@@ -90,9 +90,11 @@
   "image": {
     "file": "salmon-fennel-orange.webp",
     "alt": "Salmon with fennel and orange",
-    "credit": "Daderot via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salad_with_blackened_salmon,_watermelon_radish,_pine_nuts,_fennel_crystals,_etc_-_San_Francisco,_CA.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Thembi Johnson on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1642463002682-a63e802cbc3f?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8c2FsbW9uJTIwZmVubmVsJTIwb3JhbmdlfGVufDB8MHx8fDE3OTYxNDQ4MDd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@tastytin?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 440,

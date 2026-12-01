@@ -84,9 +84,11 @@
   "image": {
     "file": "prawn-edamame-rice.webp",
     "alt": "Prawn rice bowl",
-    "credit": "pelican from Tokyo via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_bowl_topped_with_shrimp_tempura_(8281030764).jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by nrd on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1636044990623-074abdf6e994?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8c2hyaW1wJTIwcmljZSUyMGJvd2wlMjBlZGFtYW1lfGVufDB8MHx8fDE3OTYxNDQ4MDR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@nicotitto?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 424,

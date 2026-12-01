@@ -105,9 +105,11 @@
   "image": {
     "file": "haddock-leek-gratin.webp",
     "alt": "A baked fish gratin in a dish",
-    "credit": "Smabs Sputzer via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vin_des_Allobroges_et_gratin_de_poisson.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by David Trinks on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1726455431752-fed6c661a31e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8ZmlzaCUyMGdyYXRpbiUyMGxlZWt8ZW58MHwwfHx8MTc5NjE0NDc5MXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@dtrinksrph?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 413,

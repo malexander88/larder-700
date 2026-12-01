@@ -93,9 +93,11 @@
   "image": {
     "file": "prawn-chickpea-stew.webp",
     "alt": "Prawn and chickpea stew",
-    "credit": "Judgefloro via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:980Shrimp_and_prawn_stew_with_Baguio_beans,_napa_cabbage,_tomatoes_and_tamarind_soup_in_lemon_grass.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by ABDULRAHMAN BA TIS on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1740500203238-5165ae25834a?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8c2hyaW1wJTIwY2hpY2twZWElMjBzdGV3fGVufDB8MHx8fDE3OTYxNDQ4MDN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@ikazuo?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 436,

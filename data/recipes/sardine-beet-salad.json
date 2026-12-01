@@ -83,9 +83,11 @@
   "image": {
     "file": "sardine-beet-salad.webp",
     "alt": "Sardines served on a salad with tomato and herbs",
-    "credit": "E4024 via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salad_with_sardines.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Yoav Hornung on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1566714637542-e4410b9edc48?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8c2FyZGluZSUyMHNhbGFkfGVufDB8MHx8fDE3OTYxNDg0OTJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@yoav?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 455,

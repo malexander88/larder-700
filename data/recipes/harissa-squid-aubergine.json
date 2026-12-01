@@ -87,9 +87,11 @@
   "image": {
     "file": "harissa-squid-aubergine.webp",
     "alt": "Harissa squid with aubergine",
-    "credit": "Ocdp via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_fried_squid_001.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by KG Baek on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1644883426004-917cfd0d8105?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8c3F1aWQlMjBlZ2dwbGFudCUyMHN0ZXd8ZW58MHwwfHx8MTc5NjE0NDc5M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@kgbaek?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 471,
