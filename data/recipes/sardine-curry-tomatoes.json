@@ -99,9 +99,11 @@
   "image": {
     "file": "sardine-curry-tomatoes.webp",
     "alt": "Sardine tomato curry, plated for dinner",
-    "credit": "BrokenSphere via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sardines_in_olive_oil_%26_tomato_sauce.JPG",
-    "license": "CC BY 3.0"
+    "credit": "Photo by Zulfahmi Al Ridhawi on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1740993385258-ac78bd4e6e0b?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTZ8fHNhcmRpbmUlMjBjdXJyeSUyMHRvbWF0b2VzfGVufDF8MHx8fDE3OTYxMTE5NTl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@madebymi?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 448,

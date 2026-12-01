@@ -117,7 +117,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
           <ArrowLeft className="size-5" strokeWidth={1.5} />
         </button>
         <DishImage
-          file={recipe.image.file}
+          file={recipe.image.hotlink ?? recipe.image.file}
           alt={recipe.image.alt}
           priority
           className="aspect-[4/5] w-full object-cover sm:aspect-[16/9] sm:max-h-[36rem]"
@@ -138,10 +138,25 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
       <div className="mx-auto max-w-3xl px-4 py-6">
         <p className="max-w-2xl text-base leading-7 text-white/70">{recipe.summary}</p>
         <p className="mt-2 text-xs text-white/40">
-          Photo: {recipe.image.credit}. {recipe.image.license}.{" "}
-          <a href={recipe.image.sourceUrl} className="underline-offset-4 hover:underline">
-            Source
-          </a>
+          {recipe.image.hotlink && recipe.image.photographerUrl ? (
+            <>
+              Photo by{" "}
+              <a href={recipe.image.photographerUrl} className="underline-offset-4 hover:underline">
+                {recipe.image.credit.replace(/^Photo by /, "").replace(/ on Unsplash$/, "")}
+              </a>{" "}
+              on{" "}
+              <a href={recipe.image.sourceUrl} className="underline-offset-4 hover:underline">
+                Unsplash
+              </a>
+            </>
+          ) : (
+            <>
+              Photo: {recipe.image.credit}. {recipe.image.license}.{" "}
+              <a href={recipe.image.sourceUrl} className="underline-offset-4 hover:underline">
+                Source
+              </a>
+            </>
+          )}
         </p>
         <ul className="mt-4 flex flex-wrap gap-2">
           <li className="rounded-full border border-white/10 px-3 py-1 text-xs text-white/70">{PROTEIN_LABELS[recipe.protein]}</li>

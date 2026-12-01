@@ -82,9 +82,11 @@
   "image": {
     "file": "turkey-mushroom-soba.webp",
     "alt": "Turkey and mushroom soba",
-    "credit": "Vyacheslav Argenberg via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thai_noodle_soup,_Khao_Yai,_Thailand.jpg",
-    "license": "CC BY 4.0"
+    "credit": "Photo by emteekay on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1709734545554-03f7c019627f?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8dHVya2V5JTIwbXVzaHJvb20lMjBzb2JhJTIwbm9vZGxlc3xlbnwxfDB8fHwxNzk2MTExOTM0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@emteekay?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 438,

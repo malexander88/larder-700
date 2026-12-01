@@ -89,9 +89,11 @@
   "image": {
     "file": "turkey-ginger-cabbage.webp",
     "alt": "Turkey served over rice",
-    "credit": "Original uploader was 阿貴 at zh.wikipedia via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penshuei_Turkey_Rice.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Jesi Jnr on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1728657824943-8ef95b197b98?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8Y2FiYmFnZSUyMHN0aXIlMjBmcnklMjBtZWF0fGVufDF8MHx8fDE3OTYxMTIyNTd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@jesiofficial?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 442,

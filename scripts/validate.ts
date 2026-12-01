@@ -194,9 +194,37 @@ if (!fs.existsSync(schemaPath)) {
   }
 }
 
+function unsplashPhotoId(url: string) {
+  const match = url.match(/images\.unsplash\.com\/(photo-[a-zA-Z0-9_-]+)/)
+  return match?.[1] ?? url
+}
+
 async function checkImages() {
   const used = new Set<string>()
+  const usedPhotos = new Set<string>()
   await mapPool(recipes, 12, async (recipe) => {
+    const hotlink = recipe.image.hotlink
+    if (hotlink) {
+      const photoId = unsplashPhotoId(hotlink)
+      if (usedPhotos.has(photoId)) fail(`${recipe.slug}: Unsplash photo ${photoId} is used more than once`)
+      usedPhotos.add(photoId)
+      if (!hotlink.includes("w=1200") || !hotlink.includes("fm=webp")) {
+        fail(`${recipe.slug}: Unsplash hotlink must request w=1200 and fm=webp`)
+      }
+      if (recipe.image.license !== "Unsplash License") {
+        fail(`${recipe.slug}: Unsplash hotlink requires the Unsplash License`)
+      }
+      if (!/^Photo by .+ on Unsplash$/.test(recipe.image.credit)) {
+        fail(`${recipe.slug}: Unsplash credit must read "Photo by Name on Unsplash"`)
+      }
+      if (!recipe.image.photographerUrl?.includes("utm_source=low_cal_dinners") || !recipe.image.photographerUrl.includes("utm_medium=referral")) {
+        fail(`${recipe.slug}: photographer link needs the Unsplash referral parameters`)
+      }
+      if (!recipe.image.sourceUrl.includes("utm_source=low_cal_dinners") || !recipe.image.sourceUrl.includes("utm_medium=referral")) {
+        fail(`${recipe.slug}: Unsplash link needs the referral parameters`)
+      }
+      return
+    }
     const file = recipe.image.file
     if (used.has(file)) fail(`${recipe.slug}: image ${file} is used more than once`)
     used.add(file)

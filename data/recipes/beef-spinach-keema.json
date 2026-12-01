@@ -102,9 +102,11 @@
   "image": {
     "file": "beef-spinach-keema.webp",
     "alt": "Beef and spinach keema, plated for dinner",
-    "credit": "Peachyeung316 via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stir_fried_Water_Spinach_and_Beef_with_Shrimp_Paste_from_Tsui_King_Lau_Kowloon.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Vishnu Vk on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1559203244-78de52adba0e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8aW5kaWFuJTIwbWluY2VkJTIwY3Vycnl8ZW58MXwwfHx8MTc5NjExMjMwNXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@iamtechvk?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 448,

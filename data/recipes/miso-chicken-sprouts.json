@@ -90,9 +90,11 @@
   "image": {
     "file": "miso-chicken-sprouts.webp",
     "alt": "Miso chicken tray with sprouts, plated for dinner",
-    "credit": "Gunawan Kartapranata via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_Chicken_Ramen_in_Jakarta_2.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Stacey Doyle on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1512003867696-6d5ce6835040?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8Y2hpY2tlbiUyMG1pc28lMjBzb3VwfGVufDF8MHx8fDE3OTYxMTIzMDV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@hippiefarmgirl?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 440,

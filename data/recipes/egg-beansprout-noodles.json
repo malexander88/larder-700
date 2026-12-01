@@ -90,9 +90,11 @@
   "image": {
     "file": "egg-beansprout-noodles.webp",
     "alt": "Egg and beansprout noodles, plated for dinner",
-    "credit": "Alpha from Melbourne via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turmeric_rice_with_beef_rendang,_fried_chicken_wings_with_a_dark_soy_sauce_and_beansprouts_-_Minang_Nasi_Padang_AUD6.50_%2B_AUD0.50_(3158453383).jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Zoshua Colah on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1791408842505-0e14eb77f5d8?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8ZWdnJTIwbm9vZGxlJTIwc3RpciUyMGZyeSUyMGJlYW4lMjBzcHJvdXRzfGVufDF8MHx8fDE3OTYxMTE5NDV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@zoshuacolah?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 432,

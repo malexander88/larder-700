@@ -88,9 +88,11 @@
   "image": {
     "file": "chicken-mango-bowl.webp",
     "alt": "Chicken mango salsa bowl, plated for dinner",
-    "credit": "stu_spivack via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mango_chicken_(1344355388).jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Zayed Ahmed Zadu on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1775039984426-544b16dc2993?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MjF8fGNoaWNrZW4lMjBtYW5nbyUyMGJvd2x8ZW58MXwwfHx8MTc5NjExMTk3NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@zayed_ahmed_zadu?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 441,

@@ -86,9 +86,11 @@
   "image": {
     "file": "harissa-tempeh-salad.webp",
     "alt": "Harissa tempeh salad",
-    "credit": "J Doll via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Pear_And_Tempeh_Salad_(140491821).jpeg",
-    "license": "CC BY 3.0"
+    "credit": "Photo by Aveedibya Dey on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1664681340334-5e45eae48e4e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTd8fGhhcmlzc2ElMjB0ZW1wZWglMjBzYWxhZHxlbnwxfDB8fHwxNzk2MTExOTIxfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@aveedibya?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 442,

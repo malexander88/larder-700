@@ -542,7 +542,7 @@ function RecipeCard({
     <div className="relative">
       <Link href={href} className="group relative block overflow-hidden rounded-[24px] bg-[#111]">
         <DishImage
-          file={recipe.image.replace(/^.*\//, "")}
+          file={recipe.image.startsWith("http") ? recipe.image : recipe.image.replace(/^.*\//, "")}
           alt={recipe.imageAlt}
           priority={size === "feature"}
           className={cn(aspect, "w-full object-cover")}

@@ -93,9 +93,11 @@
   "image": {
     "file": "turkey-bean-curry.webp",
     "alt": "Basil fried mince with rice",
-    "credit": "Bitterschoko via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ka-phrao_mu_(basil_fried_minced_pork)_with_rice_%26_egg,_Bangkok,_2017-11-07_(4).jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by joe boshra on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1762631383815-784c04533802?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTV8fHR1cmtleSUyMGJlYW4lMjBjdXJyeXxlbnwxfDB8fHwxNzk2MTExOTMyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@joestudios?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 456,

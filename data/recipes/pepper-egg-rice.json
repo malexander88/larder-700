@@ -90,9 +90,11 @@
   "image": {
     "file": "pepper-egg-rice.webp",
     "alt": "Pepper eggs with rice, plated for dinner",
-    "credit": "Kakei.R via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eggs_and_Green_peppers_fried_rice_(9123923411).jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Pichara on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1589942151968-89bfe5d60c61?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mjh8fHBlcHBlciUyMGVnZyUyMGZyaWVkJTIwcmljZXxlbnwxfDB8fHwxNzk2MTExOTQ5fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@pichara?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 427,

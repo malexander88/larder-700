@@ -83,9 +83,11 @@
   "image": {
     "file": "salmon-tahini-greens.webp",
     "alt": "Salmon with tahini greens, plated for dinner",
-    "credit": "Vegan Feast Catering via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sesame_Mustard_Greens,_Beetroot_Tangelo_Couscous_and_Veggie_Salmon_in_a_Lemon_Tahini_Sauce_with_Sunburst_Squash_(4915229846).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Farhad Ibrahimzade on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1625944226626-9bd664656506?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mjd8fHNhbG1vbiUyMHRhaGluaSUyMGdyZWVuc3xlbnwxfDB8fHwxNzk2MTExOTU4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@ferhadd?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 436,

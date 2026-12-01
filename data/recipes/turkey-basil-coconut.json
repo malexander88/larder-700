@@ -113,9 +113,11 @@
   "image": {
     "file": "turkey-basil-coconut.webp",
     "alt": "Green curry with rice",
-    "credit": "Takeaway via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khao_phat_kaeng_khiao_wan.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Zoshua Colah on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1720949579179-b4d04403f548?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MjV8fHR1cmtleSUyMGJhc2lsJTIwY29jb251dCUyMGN1cnJ5fGVufDF8MHx8fDE3OTYxMTE5MzB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@zoshuacolah?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 419,

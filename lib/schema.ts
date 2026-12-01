@@ -67,6 +67,16 @@ export const imageSchema = z.object({
   credit: z.string().min(2).max(180),
   sourceUrl: z.string().url().refine((url) => url.startsWith("https://"), "Image source must be https"),
   license: z.enum(LICENSES),
+  hotlink: z
+    .string()
+    .url()
+    .refine((url) => url.startsWith("https://images.unsplash.com/"), "Hotlink must be an images.unsplash.com URL")
+    .optional(),
+  photographerUrl: z
+    .string()
+    .url()
+    .refine((url) => url.startsWith("https://unsplash.com/"), "Photographer link must be an unsplash.com profile")
+    .optional(),
 })
 
 export const recipeSchema = z

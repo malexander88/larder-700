@@ -48,11 +48,12 @@ export function DishImage({
   className?: string
   priority?: boolean
 }) {
-  const local = bundledUrl(`/images/recipes/${file}`)
+  const remote = /^https?:\/\//.test(file)
+  const local = remote ? file : bundledUrl(`/images/recipes/${file}`)
   const [src, setSrc] = useState(local)
 
   useEffect(() => {
-    if (!Capacitor.isNativePlatform()) return
+    if (remote || !Capacitor.isNativePlatform()) return
     let cancel = false
     nativeImage(file).then((cached) => {
       if (!cancel && cached) setSrc(cached)
@@ -60,7 +61,7 @@ export function DishImage({
     return () => {
       cancel = true
     }
-  }, [file])
+  }, [file, remote])
 
   if (src.startsWith("http") || src.startsWith("capacitor") || src.startsWith("https://localhost")) {
     // Native file and remote URLs are already sized WebPs. next/image cannot load capacitor://.

@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
         hostname: "malexander88.github.io",
         pathname: "/larder-700/**",
       },
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+        pathname: "/**",
+      },
     ],
   },
   trailingSlash: true,

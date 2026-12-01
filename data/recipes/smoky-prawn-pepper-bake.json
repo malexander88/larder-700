@@ -118,9 +118,11 @@
   "image": {
     "file": "smoky-prawn-pepper-bake.webp",
     "alt": "Prawns and peppers roasted in a tin with spices",
-    "credit": "Luca Nebuloni from Milan, Italy via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shrimp_fajitas_(7327176592).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Jesi Jnr on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1709327515207-110f910e8913?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTZ8fGJha2VkJTIwc2hyaW1wJTIwcGVwcGVyc3xlbnwxfDB8fHwxNzk2MTExOTI0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@jesiofficial?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 497,

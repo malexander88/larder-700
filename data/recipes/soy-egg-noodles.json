@@ -90,9 +90,11 @@
   "image": {
     "file": "soy-egg-noodles.webp",
     "alt": "Soy eggs with rice noodles, plated for dinner",
-    "credit": "毒島みるく via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_chicken_flavoured_with_soy_sauce_and_fried_chicken_flavoured_with_sweet_and_spicy_sauce,_and_rice_mixed_with_leaf_mustard_and_spicy_fish_eggs_lunch_box_of_NewDays.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Bimo Agmi on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1761125174582-a1538be4ec19?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTd8fHNveSUyMHNhdWNlJTIwZWdnJTIwbm9vZGxlc3xlbnwxfDB8fHwxNzk2MTExOTYxfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@bybimoagmi?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 431,

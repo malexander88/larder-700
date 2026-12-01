@@ -87,9 +87,11 @@
   "image": {
     "file": "eggs-aubergine-yoghurt.webp",
     "alt": "Eggs with aubergine and yoghurt",
-    "credit": "Petar Milošević via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penne_with_eggplant_and_basil_in_yogurt-tomato_sauce.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Amin Zabardast on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1762638896659-71c459861a45?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8ZWdncGxhbnQlMjBlZ2dzJTIweW9ndXJ0fGVufDF8MHx8fDE3OTYxMTE5MTh8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@aminzabardast?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 437,

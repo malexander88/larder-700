@@ -90,9 +90,11 @@
   "image": {
     "file": "tofu-pineapple-salad.webp",
     "alt": "Tofu pineapple herb salad, plated for dinner",
-    "credit": "Bart Everson via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pineapple_Tofu_Chili.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Aldino Hartan Putra on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1680173073730-852e0ec93bec?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTN8fHRvZnUlMjBwaW5lYXBwbGUlMjBzYWxhZHxlbnwxfDB8fHwxNzk2MTExOTcxfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@dinoseus?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 447,

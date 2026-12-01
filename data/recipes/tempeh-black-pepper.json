@@ -94,9 +94,11 @@
   "image": {
     "file": "tempeh-black-pepper.webp",
     "alt": "Black pepper tempeh stir-fry, plated for dinner",
-    "credit": "TheRanchKeeper via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Indian_Black_Pepper_fruit_with_spider_webs_around_them.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Lee Milo on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1762305195108-be2a505b4b59?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8YmxhY2slMjBwZXBwZXIlMjB0ZW1wZWglMjBzdGlyJTIwZnJ5fGVufDF8MHx8fDE3OTYxMTE5NjV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@miloleetw?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 479,

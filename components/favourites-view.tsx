@@ -42,7 +42,7 @@ export function FavouritesView({ catalog: seed }: { catalog: CatalogItem[] }) {
           return (
             <li key={recipe.slug} className="relative">
               <Link href={href} className="relative block overflow-hidden rounded-[22px]">
-                <DishImage file={recipe.image.replace(/^.*\//, "")} alt={recipe.imageAlt} className="aspect-[4/5] w-full object-cover" />
+                <DishImage file={recipe.image.startsWith("http") ? recipe.image : recipe.image.replace(/^.*\//, "")} alt={recipe.imageAlt} className="aspect-[4/5] w-full object-cover" />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-4 text-white">
                   <h2 className="text-2xl tracking-tight">{recipe.title}</h2>

@@ -86,9 +86,11 @@
   "image": {
     "file": "tempeh-satay-bowl.webp",
     "alt": "Tempeh satay bowl, plated for dinner",
-    "credit": "Vegan Feast Catering via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempeh_Satay_(4099954154).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by XinYing Lin on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1764674963000-0d113663bc0d?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MjF8fHRlbXBlaCUyMHNhdGF5JTIwYm93bHxlbnwxfDB8fHwxNzk2MTExOTY4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@xinyinglin?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 441,

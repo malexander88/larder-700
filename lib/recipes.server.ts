@@ -66,7 +66,7 @@ export function loadCatalog(): CatalogItem[] {
       carbsG: per.carbs,
       fatG: per.fat,
       fibreG: per.fibre,
-      image: `/images/recipes/${recipe.image.file}`,
+      image: recipe.image.hotlink ?? `/images/recipes/${recipe.image.file}`,
       imageAlt: recipe.image.alt,
       search: [recipe.title, recipe.summary, recipe.cuisine, recipe.protein, ...ingredientNames]
         .join(" ")

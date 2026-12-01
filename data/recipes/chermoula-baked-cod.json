@@ -96,9 +96,11 @@
   "image": {
     "file": "chermoula-baked-cod.webp",
     "alt": "Chermoula baked cod served for dinner",
-    "credit": "Michelle Tribe via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chermoula_tagine.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by David B Townsend on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1614549099339-729737b3cfd9?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8Y2hlcm1vdWxhJTIwYmFrZWQlMjBjb2R8ZW58MXwwfHx8MTc5NjExMTkxNHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@dbtownsend?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 435,

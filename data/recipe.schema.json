@@ -218,6 +218,14 @@
                 "Public domain",
                 "Public Domain"
               ]
+            },
+            "hotlink": {
+              "type": "string",
+              "format": "uri"
+            },
+            "photographerUrl": {
+              "type": "string",
+              "format": "uri"
             }
           },
           "required": [
