@@ -126,9 +126,11 @@
   "image": {
     "file": "turkey-kofta-salad.webp",
     "alt": "Grilled kofta with salad and yoghurt",
-    "credit": "Strawberrypotato via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_Kefta_Skewers.jpg",
-    "license": "CC BY 4.0"
+    "credit": "Photo by Natalia Gusakova on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1693422661212-82a6ed1f0417?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8a29mdGElMjBzYWxhZCUyMHBsYXRlfGVufDF8MHx8fDE3OTYxNTYzODN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@nataliaraylenegusakova?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 460,

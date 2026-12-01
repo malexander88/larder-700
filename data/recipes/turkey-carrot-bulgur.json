@@ -89,9 +89,11 @@
   "image": {
     "file": "turkey-carrot-bulgur.webp",
     "alt": "Couscous with vegetables",
-    "credit": "Lmmima via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroccan_cuscus,_from_Casablanca,_September_2018.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Markus Winkler on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1644131448316-887558f9882b?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8dHVya2V5JTIwYnVsZ3VyJTIwdmVnZXRhYmxlJTIwYm93bHxlbnwxfDB8fHwxNzk2MTU2MzgzfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@markuswinkler?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 442,

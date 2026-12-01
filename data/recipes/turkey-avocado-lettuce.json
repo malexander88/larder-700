@@ -90,9 +90,11 @@
   "image": {
     "file": "turkey-avocado-lettuce.webp",
     "alt": "Turkey lettuce cups with avocado served for dinner",
-    "credit": "Missvain via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tacos_with_ground_turkey_-_May_2023_-_Sarah_Stierch.jpg",
-    "license": "CC BY 4.0"
+    "credit": "Photo by Giorgio Trovato on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1752095809096-f09d22c466c5?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8bGV0dHVjZSUyMHdyYXAlMjBjaGlja2VuJTIwYXZvY2Fkb3xlbnwxfDB8fHwxNzk2MTU2NDA0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@giorgiotrovato?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 371,

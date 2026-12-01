@@ -97,9 +97,11 @@
   "image": {
     "file": "lentil-cauli-dal.webp",
     "alt": "Cauliflower and lentil dal served for dinner",
-    "credit": "Chiring chandan via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_kind_of_Assamese_veg_thali_with_moog_dal,_Red_dal,_Black_dal_with_elephant_apple,_alloo_sabji,_banana_blosom_sabji,,_couliflower_sabjipumpkin_sabji,_mixed_saag_sabji,_aloo_pitika_..raw_banana_fry_and_cucumbrer_slices.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Kashish Lamba on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1676976196632-d0f4be7af574?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8Y2F1bGlmbG93ZXIlMjBsZW50aWwlMjBkYWx8ZW58MXwwfHx8MTc5NjE1NjQwNXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@drunkenchimp?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 389,

@@ -95,9 +95,11 @@
   "image": {
     "file": "tofu-cucumber-peanut.webp",
     "alt": "Tofu, cucumber and peanut rice served for dinner",
-    "credit": "Raunaround via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_tofu_skewer_with_spicy_peanut_sauce_2018.jpg",
-    "license": "CC BY 4.0"
+    "credit": "Photo by Max Saeling on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1619957666462-23c135cb215b?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8dG9mdSUyMGN1Y3VtYmVyJTIwcmljZSUyMGJvd2x8ZW58MXwwfHx8MTc5NjE1NjM5OHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@maxsaeling?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 466,

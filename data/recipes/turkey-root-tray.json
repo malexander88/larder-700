@@ -91,9 +91,11 @@
   "image": {
     "file": "turkey-root-tray.webp",
     "alt": "Turkey and root vegetable tray",
-    "credit": "Wikimedia Commons contributor via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2019-12-22_Roast_turkey_served_vegtables,_pigs_in_blanket,_stuffing,_cranberry_sauce_tartlet,_and_gravy,_Trimingham.JPG",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Victoria Priessnitz on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1581978392671-1a22cfd638d2?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8cm9hc3QlMjBjaGlja2VuJTIwcm9vdCUyMHZlZ2V0YWJsZXMlMjB0cmF5fGVufDF8MHx8fDE3OTYxNTYzODZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@victoriapriessnitz?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 441,

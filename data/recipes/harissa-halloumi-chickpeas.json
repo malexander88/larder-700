@@ -78,9 +78,11 @@
   "image": {
     "file": "harissa-halloumi-chickpeas.webp",
     "alt": "Harissa halloumi with chickpeas served for dinner",
-    "credit": "Andy Li via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_Fried_Halloumi_-_Sheppy%27s_2025-07-27.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Cihat Hıdır on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1669472546359-418a98630699?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8Z3JpbGxlZCUyMGhhbGxvdW1pJTIwY2hpY2twZWElMjBzYWxhZHxlbnwxfDB8fHwxNzk2MTU2Mzk4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@cihathidir?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 441,

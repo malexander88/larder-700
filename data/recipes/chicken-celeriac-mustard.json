@@ -84,9 +84,11 @@
   "image": {
     "file": "chicken-celeriac-mustard.webp",
     "alt": "Mustard chicken with celeriac served for dinner",
-    "credit": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2020-02-24_Dijon_Chicken,_Cream_of_Mushroom,_Nutmeg,_Spinach_Sauce,_Bay_Scented_Smashed_Roast_Potatoes,_Trimingham.JPG",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Kostiantyn Li on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1633683789521-99cba8ec5d1b?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8bXVzdGFyZCUyMGNoaWNrZW4lMjByb2FzdCUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NjE1NjQwMHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@leekos?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 453,

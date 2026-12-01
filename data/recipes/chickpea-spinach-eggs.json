@@ -86,9 +86,11 @@
   "image": {
     "file": "chickpea-spinach-eggs.webp",
     "alt": "Baked eggs with chickpeas and spinach served for dinner",
-    "credit": "Junbinhuang via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shakshuka_Dish.jpg",
-    "license": "CC BY 4.0"
+    "credit": "Photo by Aron Snowsill on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1738673363712-a2700a132bfc?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8YmFrZWQlMjBlZ2dzJTIwc3BpbmFjaCUyMGNoaWNrcGVhc3xlbnwxfDB8fHwxNzk2MTU2NDAwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@aron_snowsill?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 373,

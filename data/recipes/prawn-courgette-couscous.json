@@ -85,9 +85,11 @@
   "image": {
     "file": "prawn-courgette-couscous.webp",
     "alt": "Prawn and courgette couscous served for dinner",
-    "credit": "cyclonebill via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Gnocchi_med_rejer,_squash_og_tomat.jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Terry Granger on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1703876087121-50a1c0a00e4d?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8c2hyaW1wJTIwenVjY2hpbmklMjBjb3VzY291c3xlbnwxfDB8fHwxNzk2MTU2Mzk0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@ukterryg?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 325,

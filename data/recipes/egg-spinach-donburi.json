@@ -86,9 +86,11 @@
   "image": {
     "file": "egg-spinach-donburi.webp",
     "alt": "Egg and spinach donburi served for dinner",
-    "credit": "Bibazi via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_bowl_with_sunny_side_egg.jpg",
-    "license": "CC BY 4.0"
+    "credit": "Photo by suradeach saetang on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1669863329825-6e4e39ce752c?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8ZWdnJTIwc3BpbmFjaCUyMHJpY2UlMjBib3dsfGVufDF8MHx8fDE3OTYxNTYzOTd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@jointstar?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 351,

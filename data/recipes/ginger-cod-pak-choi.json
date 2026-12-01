@@ -87,9 +87,11 @@
   "image": {
     "file": "ginger-cod-pak-choi.webp",
     "alt": "Ginger cod with pak choi served for dinner",
-    "credit": "Pingbaoseimhuo via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_food_dinner_streamed_fish_July-2012.JPG",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by You Le on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1726452842860-e7e8066f3341?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8c3RlYW1lZCUyMGZpc2glMjBib2slMjBjaG95fGVufDF8MHx8fDE3OTYxNTY0MDJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@le_y0u?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 332,

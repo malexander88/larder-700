@@ -96,9 +96,11 @@
   "image": {
     "file": "turkey-mangetout-rice.webp",
     "alt": "Turkey and mangetout rice served for dinner",
-    "credit": "https://www.flickr.com/photos/bexwalton/ via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey_tacos_at_Punto_y_Coma.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Zayed Ahmed Zadu on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1757715376249-b2a3e943cdf5?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8N3x8Y2hpY2tlbiUyMHNub3clMjBwZWFzJTIwcmljZXxlbnwxfDB8fHwxNzk2MTU2MzkwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@zayed_ahmed_zadu?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 386,

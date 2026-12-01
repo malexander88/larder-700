@@ -95,9 +95,11 @@
   "image": {
     "file": "turkey-sweet-potato-tray.webp",
     "alt": "Sliced roast turkey with roast potatoes and vegetables",
-    "credit": "Acabashi via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunday_Roast_Turkey_Dinner_Great_Easton_Essex_darker.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Gina's Auckland on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1724041305833-2e2791f4b6b5?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8N3x8Y2hpY2tlbiUyMHN3ZWV0JTIwcG90YXRvJTIwdHJheSUyMGJha2V8ZW58MXwwfHx8MTc5NjE1NjM4N3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@ginasauckland?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 403,

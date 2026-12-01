@@ -78,9 +78,11 @@
   "image": {
     "file": "turkey-pea-spaghetti.webp",
     "alt": "Turkey and pea spaghetti served for dinner",
-    "credit": "alanagkelly from Salt Lake City via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_turkey_meatballs.jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Bakd&Raw by Karolin Baitinger on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1625128726788-3fee36746aaa?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8c3BhZ2hldHRpJTIwcGVhcyUyMGRpbm5lcnxlbnwxfDB8fHwxNzk2MTU2Mzg1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@bakdandraw?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 419,
