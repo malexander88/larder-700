@@ -1,0 +1,115 @@
+{
+  "slug": "turkey-mangetout-rice",
+  "title": "Turkey and mangetout rice",
+  "summary": "Turkey strips with mangetout, red pepper and ginger on a modest bowl of rice. A weeknight stir-fry with the rice cooked alongside.",
+  "cuisine": "Chinese",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-breast",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "mangetout",
+      "grams": 140
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 110,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 12,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 25,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the turkey and pepper and grate the ginger. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with the salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat the oil and fry the turkey until it colours. Add the ginger and garlic.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the pepper and mangetout, then the tamari and spring onion, and toss until the vegetables are just tender.",
+      "heat": "high hob",
+      "tip": "Mangetout should stay snappy. A minute is usually enough."
+    }
+  ],
+  "image": {
+    "file": "turkey-mangetout-rice.webp",
+    "alt": "Turkey and mangetout rice served for dinner",
+    "credit": "https://www.flickr.com/photos/bexwalton/ via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey_tacos_at_Punto_y_Coma.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 386,
+    "protein": 41,
+    "carbs": 44.1,
+    "fat": 5,
+    "fibre": 3.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "pork-rosemary-polenta",
+  "title": "Rosemary pork with polenta",
+  "summary": "Lean pork mince simmered with rosemary and passata, spooned over soft polenta. The polenta is cooked in the same half hour as the sauce.",
+  "cuisine": "Italian",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 280
+    },
+    {
+      "nutritionId": "polenta",
+      "grams": 90
+    },
+    {
+      "nutritionId": "passata",
+      "grams": 300
+    },
+    {
+      "nutritionId": "rosemary",
+      "grams": 3,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Chop the onion, garlic and rosemary. Set a pan of water on to boil for the polenta and salt it lightly."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Heat the oil and brown the mince, breaking it up, until it loses its raw look. Add the onion, garlic and rosemary and cook until the onion softens.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Pour in the passata and the rest of the salt. Simmer, stirring now and then, until the sauce is thick enough to sit on the polenta.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Rain the polenta into the boiling water, whisking, and cook until it is thick and comes away from the side of the pan. Spoon the pork over it.",
+      "heat": "medium hob",
+      "tip": "Keep whisking for the first minute so the polenta does not form lumps."
+    }
+  ],
+  "image": {
+    "file": "pork-rosemary-polenta.webp",
+    "alt": "Rosemary pork with polenta served for dinner",
+    "credit": "Horacio Cambeiro via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polenta_tradicional_con_rag%C3%BA_de_carne.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 433,
+    "protein": 35.9,
+    "carbs": 46.1,
+    "fat": 11.8,
+    "fibre": 3.7
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

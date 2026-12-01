@@ -1,0 +1,106 @@
+{
+  "slug": "coconut-salmon-broccoli",
+  "title": "Coconut salmon with broccoli",
+  "summary": "Salmon simmered briefly in a thin coconut and ginger sauce with broccoli, lime and basil. A light curry rather than a baked fillet.",
+  "cuisine": "Thai",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "salmon-raw",
+      "grams": 240
+    },
+    {
+      "nutritionId": "broccoli",
+      "grams": 160,
+      "prepNote": "small florets"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 100
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "fish-sauce",
+      "grams": 8
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 6,
+      "prepNote": "sliced"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Cut the salmon into four pieces and the broccoli into small florets. Grate the ginger and slice the chilli. Start the rice in the water with a pinch of salt, covered."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Put the broccoli in a lidded pan with a splash of water and steam it until it is almost tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Add the coconut milk, ginger, fish sauce and chilli. Lay the salmon on top, cover, and simmer until the fish is just opaque.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Stir in the lime juice and basil, trying not to break the salmon.",
+      "heat": "low hob",
+      "tip": "Salmon carries on cooking in the hot sauce. Take it off while the centre is still slightly translucent."
+    }
+  ],
+  "image": {
+    "file": "coconut-salmon-broccoli.webp",
+    "alt": "Coconut salmon with broccoli served for dinner",
+    "credit": "Gordon Joly from London via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salmon_with_curry_paste_(371129943).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 434,
+    "protein": 30.1,
+    "carbs": 37.2,
+    "fat": 18.2,
+    "fibre": 2.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

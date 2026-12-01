@@ -1,0 +1,114 @@
+{
+  "slug": "pork-kimchi-cabbage",
+  "title": "Pork and kimchi cabbage",
+  "summary": "Pork mince fried with kimchi, white cabbage, garlic and a little gochujang, served with rice. The cabbage stays hot and glossy rather than soupy.",
+  "cuisine": "Japanese",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 17,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 260
+    },
+    {
+      "nutritionId": "kimchi",
+      "grams": 100
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 150,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 25,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "gochujang",
+      "grams": 14
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Shred the cabbage and chop the garlic and spring onion. Grate the ginger. Start the rice in the water with a pinch of salt, covered."
+    },
+    {
+      "minutes": 7,
+      "instruction": "Heat the oil and brown the mince, breaking it up, until it is cooked through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Add the garlic, ginger, cabbage and a pinch of salt and fry until the cabbage softens.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the kimchi and gochujang and cook until the pan looks glossy. Scatter the spring onion over the top.",
+      "heat": "medium hob",
+      "tip": "Kimchi is already salty. Taste before you add the pinch of salt."
+    }
+  ],
+  "image": {
+    "file": "pork-kimchi-cabbage.webp",
+    "alt": "Pork and kimchi cabbage served for dinner",
+    "credit": "pelican from Tokyo via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_kimchi_stir-fry_(9116083172).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 408,
+    "protein": 33.5,
+    "carbs": 45.5,
+    "fat": 10.2,
+    "fibre": 4
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

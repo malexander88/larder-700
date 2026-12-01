@@ -1,0 +1,105 @@
+{
+  "slug": "chickpea-spinach-eggs",
+  "title": "Baked eggs with chickpeas and spinach",
+  "summary": "Eggs baked in a pan of chickpeas, spinach and cumin tomatoes. A cousin of shakshuka that uses beans for bulk instead of more bread.",
+  "cuisine": "Middle Eastern",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 24,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 240,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 100
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 220
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 60,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Chop the onion and garlic. Drain the chickpeas."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil and soften the onion and garlic. Add the cumin and paprika and fry for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the tomatoes, chickpeas and salt and simmer until the sauce is thick. Fold in the spinach until it wilts.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Make hollows in the sauce, pour in the beaten eggs, cover, and cook until the whites are set and the yolks are still soft.",
+      "heat": "low hob",
+      "tip": "Cover the pan or the whites stay translucent on top."
+    }
+  ],
+  "image": {
+    "file": "chickpea-spinach-eggs.webp",
+    "alt": "Baked eggs with chickpeas and spinach served for dinner",
+    "credit": "Junbinhuang via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shakshuka_Dish.jpg",
+    "license": "CC BY 4.0"
+  },
+  "statedPerServing": {
+    "calories": 373,
+    "protein": 24.7,
+    "carbs": 28.9,
+    "fat": 17.6,
+    "fibre": 8.3
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

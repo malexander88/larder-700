@@ -1,0 +1,105 @@
+{
+  "slug": "mackerel-miso-pak-choi",
+  "title": "Mackerel with miso and pak choi",
+  "summary": "Mackerel warmed in a spoon of rice miso with pak choi and ginger, beside a small bowl of rice. A salty, savoury plate rather than a soup.",
+  "cuisine": "Japanese",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "mackerel",
+      "grams": 200,
+      "prepNote": "flaked"
+    },
+    {
+      "nutritionId": "miso-rice",
+      "grams": 18
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 160,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 25,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 240
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 4
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Flake the mackerel and check for bones. Halve the pak choi, grate the ginger and slice the spring onion. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in 200 g of the water with a pinch of salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Wilt the pak choi in a lidded pan with the rest of the water and the ginger.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir the miso into a spoon of the hot pan juices, not into a boiling pot, then fold through the mackerel and spring onion. Serve with the rice and sesame seeds.",
+      "heat": "low hob",
+      "tip": "Boiling miso makes it harsh. Take the pan off the heat before you stir it in."
+    }
+  ],
+  "image": {
+    "file": "mackerel-miso-pak-choi.webp",
+    "alt": "Mackerel with miso and pak choi served for dinner",
+    "credit": "권재원 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_Saba.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 403,
+    "protein": 25.3,
+    "carbs": 39.4,
+    "fat": 16,
+    "fibre": 2.1
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

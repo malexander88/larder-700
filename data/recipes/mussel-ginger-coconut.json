@@ -1,0 +1,114 @@
+{
+  "slug": "mussel-ginger-coconut",
+  "title": "Mussels in ginger coconut broth",
+  "summary": "Mussels steamed open in a thin coconut broth with ginger, chilli and lime, with a little rice on the side. Throw away any mussel that stays shut.",
+  "cuisine": "Thai",
+  "protein": "seafood",
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "mussels",
+      "grams": 500,
+      "prepNote": "cleaned"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 120
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 12,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 10
+    },
+    {
+      "nutritionId": "fish-sauce",
+      "grams": 8
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Scrub the mussels and pull off any beards. Discard any that are broken or that stay open when tapped. Slice the ginger, garlic and chilli. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Put the ginger, garlic, chilli, coconut milk and fish sauce in a wide lidded pot and bring it to a simmer.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the mussels, cover, and cook until they open. Stir in the lime juice and coriander and discard any that stayed shut.",
+      "heat": "medium hob",
+      "tip": "A mussel that does not open is not safe to eat. Bin it rather than forcing it."
+    }
+  ],
+  "image": {
+    "file": "mussel-ginger-coconut.webp",
+    "alt": "Mussels in ginger coconut broth served for dinner",
+    "credit": "Daderot via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green-lipped_mussels_in_coconut_milk,_with_buttered_bread_-_Picton,_New_Zealand.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 391,
+    "protein": 34.2,
+    "carbs": 42.9,
+    "fat": 9.2,
+    "fibre": 0.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

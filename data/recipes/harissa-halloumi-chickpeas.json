@@ -1,0 +1,96 @@
+{
+  "slug": "harissa-halloumi-chickpeas",
+  "title": "Harissa halloumi with chickpeas",
+  "summary": "Halloumi fried until golden, with harissa chickpeas and spinach. The chickpeas are the bulk, and the halloumi is the salty top.",
+  "cuisine": "Middle Eastern",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "halloumi",
+      "grams": 120,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 320,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 120
+    },
+    {
+      "nutritionId": "harissa",
+      "grams": 14
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the halloumi and drain the chickpeas. Chop the garlic."
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat half the oil and fry the halloumi until both sides are golden. Lift it out.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Add the rest of the oil, the garlic and harissa, then the chickpeas and salt, and warm them through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold in the spinach and lemon juice until the leaves wilt. Lay the halloumi on top.",
+      "heat": "low hob",
+      "tip": "Halloumi turns rubbery if it cools. Serve it as soon as the spinach wilts."
+    }
+  ],
+  "image": {
+    "file": "harissa-halloumi-chickpeas.webp",
+    "alt": "Harissa halloumi with chickpeas served for dinner",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_Fried_Halloumi_-_Sheppy%27s_2025-07-27.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 441,
+    "protein": 26.9,
+    "carbs": 29.7,
+    "fat": 23.9,
+    "fibre": 8.8
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free"
+  ]
+}

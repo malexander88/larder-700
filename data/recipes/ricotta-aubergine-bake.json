@@ -1,0 +1,106 @@
+{
+  "slug": "ricotta-aubergine-bake",
+  "title": "Ricotta and aubergine bake",
+  "summary": "Roasted aubergine layered with ricotta, egg and a light tomato sauce, finished with a little mozzarella. A tray bake that feeds two from one tin.",
+  "cuisine": "Italian",
+  "protein": "eggs",
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "aubergine",
+      "grams": 400,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "ricotta",
+      "grams": 150
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 100,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "passata",
+      "grams": 250
+    },
+    {
+      "nutritionId": "mozzarella-light",
+      "grams": 50,
+      "prepNote": "torn"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 2
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Cut the aubergine into chunks, toss with the oil and half the salt, and spread it in a roasting tin.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 18,
+      "instruction": "Roast the aubergine until it is soft and browned at the edges. Stir once so the pieces colour evenly.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Stir the ricotta with the egg, garlic, oregano and the rest of the salt. Pour the passata over the aubergine, then dollop the ricotta over the top.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 10,
+      "instruction": "Scatter the mozzarella over the tin and bake until the cheese has melted and the sauce is bubbling at the edges.",
+      "temperatureC": 200,
+      "tip": "Rest the tin for five minutes so the layers settle before you spoon it out."
+    }
+  ],
+  "image": {
+    "file": "ricotta-aubergine-bake.webp",
+    "alt": "Ricotta and aubergine bake served for dinner",
+    "credit": "Jennifer via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eggplant_rollatini.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 360,
+    "protein": 23.1,
+    "carbs": 19.8,
+    "fat": 20.9,
+    "fibre": 6.6
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "low-carb"
+  ]
+}

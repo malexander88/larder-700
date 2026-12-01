@@ -1,0 +1,109 @@
+{
+  "slug": "cauliflower-chickpea-tahini",
+  "title": "Cauliflower and chickpea tahini bake",
+  "summary": "Roasted cauliflower and chickpeas with cumin and paprika, dressed with lemon tahini and parsley. A tray that stands in for a roast.",
+  "cuisine": "Middle Eastern",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 26,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cauliflower",
+      "grams": 300,
+      "prepNote": "florets"
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 320,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "tahini",
+      "grams": 20
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 16
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Break the cauliflower into florets and drain the chickpeas. Stir the tahini with the lemon juice, garlic and enough water to make a sauce."
+    },
+    {
+      "minutes": 20,
+      "instruction": "Toss the cauliflower and chickpeas with the oil, cumin, paprika and salt. Roast until the cauliflower is browned and tender.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 4,
+      "instruction": "Taste and add a pinch more salt if the chickpeas are bland.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Spoon the tahini and parsley over the tin.",
+      "tip": "Chickpeas crisp at the edges if the tin is not crowded. Use a wide tin."
+    }
+  ],
+  "image": {
+    "file": "cauliflower-chickpea-tahini.webp",
+    "alt": "Cauliflower and chickpea tahini bake served for dinner",
+    "credit": "transcendancing via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_also_made_a_cos,_pea,_carrot_and_roasted_baby_cauliflower_salad_to_go_with_it,_with_a_quick_lemon_ish_French_ish_dressing._-mycookingadventures_-vegcookingadventures_(49836716318).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 348,
+    "protein": 17.6,
+    "carbs": 34.9,
+    "fat": 15.4,
+    "fibre": 11.2
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

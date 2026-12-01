@@ -1,0 +1,95 @@
+{
+  "slug": "salmon-watercress-potatoes",
+  "title": "Salmon with watercress potatoes",
+  "summary": "Baked salmon with new potatoes, peas and a handful of watercress, finished with lemon and dill. A spring plate that stays under a heavy sauce.",
+  "cuisine": "British",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 30,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "salmon-raw",
+      "grams": 240
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 280,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 80
+    },
+    {
+      "nutritionId": "watercress",
+      "grams": 30
+    },
+    {
+      "nutritionId": "lemon",
+      "grams": 30,
+      "prepNote": "cut into wedges"
+    },
+    {
+      "nutritionId": "dill",
+      "grams": 4,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Halve the potatoes and toss them with the oil and half the salt in a roasting tin."
+    },
+    {
+      "minutes": 18,
+      "instruction": "Roast the potatoes until they are tender and golden at the edges.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 10,
+      "instruction": "Push the potatoes aside, lay the salmon in the tin, season it, and add the peas. Roast until the salmon is just opaque.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Scatter the watercress and dill over the tin and serve with the lemon wedges.",
+      "tip": "Watercress wilts in the heat of the tin. It does not need its own cooking time."
+    }
+  ],
+  "image": {
+    "file": "salmon-watercress-potatoes.webp",
+    "alt": "Salmon with watercress potatoes served for dinner",
+    "credit": "CharmaineZoe's Marvelous Melange from England via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salmon_Steak_with_boiled_new_potatoes,_asparagus,_hollandaise_%26_dill_sauces_(15980836317).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 388,
+    "protein": 29.5,
+    "carbs": 27.4,
+    "fat": 17.8,
+    "fibre": 4.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

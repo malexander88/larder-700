@@ -1,0 +1,118 @@
+{
+  "slug": "prawn-bean-coconut",
+  "title": "Prawn and green bean coconut curry",
+  "summary": "Prawns and green beans in a thin coconut curry with lime, served with a small portion of basmati. The prawns go in at the end so they stay tender.",
+  "cuisine": "Indian",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 26,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 280
+    },
+    {
+      "nutritionId": "green-beans",
+      "grams": 180,
+      "prepNote": "trimmed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 160
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "curry-powder",
+      "grams": 4
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the onion, chop the garlic and grate the ginger. Trim the beans. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil, soften the onion, then fry the garlic, ginger and curry powder for a minute. Add the beans and a splash of water and cook until they are bright.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour in the coconut milk and salt, then the prawns. Simmer until the prawns are pink and the beans are tender. Finish with the lime juice.",
+      "heat": "medium hob",
+      "tip": "A thin sauce is the point. Do not boil the coconut milk hard or it will split."
+    }
+  ],
+  "image": {
+    "file": "prawn-bean-coconut.webp",
+    "alt": "Prawn and green bean coconut curry served for dinner",
+    "credit": "Prads2189 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prawn_Malai_Curry.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 411,
+    "protein": 30.4,
+    "carbs": 48.3,
+    "fat": 10.8,
+    "fibre": 4.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

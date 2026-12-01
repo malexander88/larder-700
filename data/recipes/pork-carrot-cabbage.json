@@ -1,0 +1,115 @@
+{
+  "slug": "pork-carrot-cabbage",
+  "title": "Pork fillet with cabbage and carrot",
+  "summary": "Pork fillet stir-fried with white cabbage, carrot, ginger and a little five-spice, with a small bowl of rice. The cabbage stays bright because the heat stays high.",
+  "cuisine": "Chinese",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 260,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 200,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 80,
+      "prepNote": "matchsticks"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 12,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 16
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "five-spice",
+      "grams": 1
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Slice the pork and season it with the five-spice and half the salt. Shred the cabbage and grate the ginger. Start the rice in the water with the rest of the salt, covered."
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat half the oil and sear the pork until it is just cooked. Lift it out.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Add the rest of the oil and fry the ginger and garlic, then the carrot and cabbage, until the cabbage softens but stays bright.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Return the pork, add the tamari and toss until the cabbage is glazed.",
+      "heat": "medium hob",
+      "tip": "Cabbage throws water. Keep the heat high so it fries rather than stews."
+    }
+  ],
+  "image": {
+    "file": "pork-carrot-cabbage.webp",
+    "alt": "Pork fillet with cabbage and carrot served for dinner",
+    "credit": "Silar via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:02021_0921_(3)_Grilled_pork_neck_fillet_steak_witt_red_cabbage.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 407,
+    "protein": 34.8,
+    "carbs": 46.3,
+    "fat": 9,
+    "fibre": 4.4
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

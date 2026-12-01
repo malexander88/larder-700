@@ -1,0 +1,115 @@
+{
+  "slug": "tofu-mangetout-five-spice",
+  "title": "Five-spice tofu with mangetout",
+  "summary": "Firm tofu dusted with five-spice and fried until golden, tossed with mangetout and mushrooms, served with rice. A stir-fry with a light tamari glaze.",
+  "cuisine": "Chinese",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 16,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 280,
+      "prepNote": "cubed and patted dry"
+    },
+    {
+      "nutritionId": "mangetout",
+      "grams": 120
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 140,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "five-spice",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 16
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 25,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cube the tofu and pat it dry. Slice the mushrooms, garlic and spring onion. Toss the tofu with the five-spice. Start the rice in the water with the salt, covered."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat half the oil and fry the tofu until the faces are golden. Lift it out.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the rest of the oil and fry the mushrooms and garlic until the mushrooms colour. Add the mangetout and toss for a minute.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Return the tofu, add the tamari and spring onion, and toss until everything is glazed.",
+      "heat": "medium hob",
+      "tip": "Wet tofu steams. Drying it on a plate first is what gives it a crust."
+    }
+  ],
+  "image": {
+    "file": "tofu-mangetout-five-spice.webp",
+    "alt": "Five-spice tofu with mangetout served for dinner",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crispy_Tofu_-_Stir_Fry_by_CK_2025-04-06.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 415,
+    "protein": 25.7,
+    "carbs": 45.3,
+    "fat": 14.5,
+    "fibre": 4
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

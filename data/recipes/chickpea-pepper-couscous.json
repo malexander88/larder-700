@@ -1,0 +1,107 @@
+{
+  "slug": "chickpea-pepper-couscous",
+  "title": "Chickpea and pepper couscous",
+  "summary": "Roasted red pepper and chickpeas folded through lemon couscous with parsley and cumin. A warm grain bowl that does not need a separate sauce.",
+  "cuisine": "Mediterranean",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 25,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 360,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 180,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "couscous-dry",
+      "grams": 90
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 12,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 16
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 50,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 140
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Slice the pepper and onion. Drain the chickpeas and chop the parsley."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Toss the pepper, onion and chickpeas with the oil, cumin and half the salt. Roast until the pepper softens and chars at the edges.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour boiling water over the couscous with the rest of the salt, cover, and leave it until the grains are tender. Fluff them with a fork."
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold the roasted vegetables, lemon juice and parsley through the couscous.",
+      "tip": "Couscous turns gluey if you stir it while it steams. Leave the lid on until the water is absorbed."
+    }
+  ],
+  "image": {
+    "file": "chickpea-pepper-couscous.webp",
+    "alt": "Chickpea and pepper couscous served for dinner",
+    "credit": "Stacy Spensley via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couscous_with_curried_chickpeas.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 452,
+    "protein": 20.4,
+    "carbs": 70.7,
+    "fat": 9.7,
+    "fibre": 12.9
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "kidney-spinach-rice",
+  "title": "Kidney bean and spinach rice",
+  "summary": "Kidney beans simmered with spinach, tomato and garam masala, served on basmati. A dal-style pot that uses tinned beans so it stays quick.",
+  "cuisine": "Indian",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 30,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "kidney-beans-canned",
+      "grams": 400,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 150
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 200
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 3
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 2
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Chop the onion and garlic and grate the ginger. Rinse the rice and the beans."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, until the water is absorbed. Leave it covered off the heat.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Heat the oil and soften the onion, then add the garlic, ginger, turmeric and garam masala and fry until they smell fragrant.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the tomatoes, beans and salt and simmer. Fold in the spinach until it wilts, then serve on the rice.",
+      "heat": "medium hob",
+      "tip": "Taste the beans before you add more salt. Tinned beans are already seasoned."
+    }
+  ],
+  "image": {
+    "file": "kidney-spinach-rice.webp",
+    "alt": "Kidney bean and spinach rice served for dinner",
+    "credit": "Sayanilive via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajma_Chawal_Rajma_Rice.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 486,
+    "protein": 25.1,
+    "carbs": 82.3,
+    "fat": 6.1,
+    "fibre": 16.2
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

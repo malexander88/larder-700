@@ -1,0 +1,98 @@
+{
+  "slug": "pea-dill-frittata",
+  "title": "Pea and dill frittata",
+  "summary": "A thick egg frittata with peas, new potatoes and dill, finished under a hot grill. Dinner from the fridge, cut into wedges.",
+  "cuisine": "British",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 220,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 100
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 400,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "dill",
+      "grams": 5,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the potatoes and the spring onion. Beat the eggs with the dill, pepper and half the salt."
+    },
+    {
+      "minutes": 10,
+      "instruction": "Heat the oil in an ovenproof frying pan and fry the potatoes with the rest of the salt until they are tender and golden.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the spring onion and peas and warm them through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour in the eggs and cook until the edge is set. Slide the pan under a hot grill until the top is just set.",
+      "heat": "low hob",
+      "tip": "A wet middle means it needs another minute under the grill, not more heat from below."
+    }
+  ],
+  "image": {
+    "file": "pea-dill-frittata.webp",
+    "alt": "Pea and dill frittata served for dinner",
+    "credit": "Amasuela - Luis Lafuente Agudín via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tortilla_de_patatas.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 375,
+    "protein": 20.9,
+    "carbs": 38,
+    "fat": 15.5,
+    "fibre": 6
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

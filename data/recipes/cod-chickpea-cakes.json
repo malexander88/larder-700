@@ -1,0 +1,102 @@
+{
+  "slug": "cod-chickpea-cakes",
+  "title": "Cod and chickpea cakes",
+  "summary": "Pan-fried cakes of cod, chickpeas and parsley, bound with a little egg and chickpea flour, with peas on the side. No breadcrumbs.",
+  "cuisine": "British",
+  "protein": "fish",
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 13,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cod-raw",
+      "grams": 280
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 160,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "chickpea-flour",
+      "grams": 30
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 50
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 12,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Chop the cod finely and mash half the chickpeas, leaving the rest whole. Mix the fish, chickpeas, flour, egg, parsley, lemon juice and salt into cakes."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat half the oil and fry the cakes until they are golden on both sides and the fish is cooked through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "In the same pan, add the rest of the oil and warm the peas with a splash of water until they are hot.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Serve the cakes with the peas while they are still crisp at the edge.",
+      "tip": "If the mix feels wet, chill the cakes for ten minutes before frying so they hold their shape."
+    }
+  ],
+  "image": {
+    "file": "cod-chickpea-cakes.webp",
+    "alt": "Cod and chickpea cakes served for dinner",
+    "credit": "cyclonebill from Copenhagen via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hjemmelavet_remoulade,_kartofler_med_ramsl%C3%B8g_og_fiskefrikadeller_med_asparges,_laks_og_rejer_(5734178372).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 375,
+    "protein": 40.3,
+    "carbs": 27.5,
+    "fat": 11.5,
+    "fibre": 7.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

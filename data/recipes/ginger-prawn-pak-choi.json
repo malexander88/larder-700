@@ -1,0 +1,114 @@
+{
+  "slug": "ginger-prawn-pak-choi",
+  "title": "Ginger prawns with pak choi",
+  "summary": "Prawns and pak choi stir-fried with ginger, tamari and rice vinegar, with a small bowl of basmati. The greens stay bright because they cook last.",
+  "cuisine": "Chinese",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 280
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 220,
+      "prepNote": "cut into quarters"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 16,
+      "prepNote": "matchsticks"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 16
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 8
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cut the pak choi into quarters and wash it. Slice the ginger, garlic and spring onion. Rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with the salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the sesame oil and fry the ginger and garlic for half a minute, then add the prawns and cook until they turn pink.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the pak choi, tamari and vinegar and toss until the stalks are tender and the leaves wilt. Scatter the spring onion over the rice and prawns.",
+      "heat": "high hob",
+      "tip": "Pak choi stalks need a minute longer than the leaves. Put the stalks in first if they are thick."
+    }
+  ],
+  "image": {
+    "file": "ginger-prawn-pak-choi.webp",
+    "alt": "Ginger prawns with pak choi served for dinner",
+    "credit": "jeffreyw via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shrimp_and_baby_bok_choy_(4971706019).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 324,
+    "protein": 30.2,
+    "carbs": 40.9,
+    "fat": 4.4,
+    "fibre": 2.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

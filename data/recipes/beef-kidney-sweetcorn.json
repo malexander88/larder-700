@@ -1,0 +1,111 @@
+{
+  "slug": "beef-kidney-sweetcorn",
+  "title": "Beef chilli with kidney beans and sweetcorn",
+  "summary": "Lean beef mince simmered with kidney beans, sweetcorn and tomatoes, with cumin and chilli. A bowl chilli, not a jacket potato filling.",
+  "cuisine": "Mexican",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 24,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-mince-5",
+      "grams": 260
+    },
+    {
+      "nutritionId": "kidney-beans-canned",
+      "grams": 240,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "sweetcorn-canned",
+      "grams": 120,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 220
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 3
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Chop the onion, garlic and coriander. Drain the beans and the sweetcorn."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil and brown the mince with the onion until the mince is no longer pink.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the garlic, cumin and chilli flakes and fry for a minute until they smell toasted.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Pour in the tomatoes, beans, sweetcorn and salt. Simmer until the sauce is thick, then stir through the coriander.",
+      "heat": "low hob",
+      "tip": "A thick chilli, not a soup. If it looks wet, simmer it uncovered for a few more minutes."
+    }
+  ],
+  "image": {
+    "file": "beef-kidney-sweetcorn.webp",
+    "alt": "Beef chilli with kidney beans and sweetcorn served for dinner",
+    "credit": "René Hourdry via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chili_con_carne_50_A.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 426,
+    "protein": 41.4,
+    "carbs": 36.9,
+    "fat": 12.5,
+    "fibre": 10.7
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

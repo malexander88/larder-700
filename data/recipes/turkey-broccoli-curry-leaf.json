@@ -1,0 +1,118 @@
+{
+  "slug": "turkey-broccoli-curry-leaf",
+  "title": "Turkey and broccoli with curry leaves",
+  "summary": "Turkey strips and broccoli in a thin coconut sauce with mustard seeds and curry leaves, served with a little basmati. The leaves go in hot so they crisp.",
+  "cuisine": "Indian",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 26,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-breast",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "broccoli",
+      "grams": 200,
+      "prepNote": "small florets"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 120
+    },
+    {
+      "nutritionId": "curry-leaves",
+      "grams": 6
+    },
+    {
+      "nutritionId": "mustard-seeds",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the turkey and cut the broccoli into small florets. Chop the garlic, grate the ginger and rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and fry the mustard seeds until they pop. Add the curry leaves, garlic and ginger for a few seconds, then the turkey, and cook until it turns white.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the broccoli, coconut milk and salt and simmer until the turkey is cooked and the broccoli is tender. Finish with the lime juice.",
+      "heat": "medium hob",
+      "tip": "Curry leaves spit when they hit the oil. Stand back for the first few seconds."
+    }
+  ],
+  "image": {
+    "file": "turkey-broccoli-curry-leaf.webp",
+    "alt": "Turkey and broccoli with curry leaves served for dinner",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey_Christmassaman_Curry_-_Leon_2023-12-04.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 435,
+    "protein": 41,
+    "carbs": 44.4,
+    "fat": 10.4,
+    "fibre": 3.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "turkey-courgette-orzo",
+  "title": "Turkey with courgette orzo",
+  "summary": "Turkey breast strips tossed with lemon, courgette and orzo. The pasta cooks in the same pan as the meat so the starch makes a light sauce.",
+  "cuisine": "Italian",
+  "protein": "turkey",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-breast",
+      "grams": 280,
+      "prepNote": "cut into strips"
+    },
+    {
+      "nutritionId": "orzo-dry",
+      "grams": 100
+    },
+    {
+      "nutritionId": "courgette",
+      "grams": 220,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "lemon",
+      "grams": 40,
+      "prepNote": "zested and juiced"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 350
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cut the turkey into strips and season with half the salt. Dice the courgette, chop the garlic and parsley, and zest the lemon."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and brown the turkey. Lift it onto a plate when it has coloured but is not quite cooked through.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Add the courgette and garlic, then the orzo and water. Simmer, stirring, until the orzo is tender and most of the water has gone.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Return the turkey, add the lemon zest and juice and the parsley, and cook for a couple of minutes until the turkey is cooked through.",
+      "heat": "medium hob",
+      "tip": "If the orzo catches, add a splash more water rather than more oil."
+    }
+  ],
+  "image": {
+    "file": "turkey-courgette-orzo.webp",
+    "alt": "Turkey with courgette orzo served for dinner",
+    "credit": "Karen and Brad Emerson via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Summer_food_(4771058897).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 389,
+    "protein": 41.5,
+    "carbs": 40.9,
+    "fat": 6.6,
+    "fibre": 3.4
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "beef-asparagus-rice",
+  "title": "Beef and asparagus rice",
+  "summary": "Steak strips with asparagus, ginger and tamari on a small bowl of rice. The asparagus is cut on the diagonal so it cooks as fast as the beef.",
+  "cuisine": "Japanese",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 260,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "asparagus",
+      "grams": 160,
+      "prepNote": "cut on the diagonal"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the steak and cut the asparagus on the diagonal. Grate the ginger and rinse the rice."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with the salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the oil and sear the steak. Lift it out while it is still a little pink.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fry the ginger, garlic and asparagus for a couple of minutes, return the steak, and add the tamari and spring onion.",
+      "heat": "high hob",
+      "tip": "Thick asparagus needs splitting lengthways or it stays raw in the middle."
+    }
+  ],
+  "image": {
+    "file": "beef-asparagus-rice.webp",
+    "alt": "Beef and asparagus rice served for dinner",
+    "credit": "Geoff Peters from Vancouver via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_asparagus_($6.25)_(3178589993).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 392,
+    "protein": 36.2,
+    "carbs": 39.3,
+    "fat": 9.9,
+    "fibre": 2.5
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

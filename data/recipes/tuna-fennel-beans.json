@@ -1,0 +1,107 @@
+{
+  "slug": "tuna-fennel-beans",
+  "title": "Tuna, fennel and white beans",
+  "summary": "A warm fennel and cannellini salad topped with tuna in spring water, lemon and parsley. No mayonnaise, and it comes together in one pan.",
+  "cuisine": "Italian",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 14,
+  "cookMinutes": 16,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tuna-water",
+      "grams": 180,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "fennel",
+      "grams": 200,
+      "prepNote": "thinly sliced"
+    },
+    {
+      "nutritionId": "cannellini-canned",
+      "grams": 240,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 220,
+      "prepNote": "boiled and halved"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 18
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 12,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 40,
+      "prepNote": "finely sliced"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 14,
+      "instruction": "Boil the potatoes until they are just tender, then drain and halve them. Slice the fennel and onion, chop the parsley, and drain the beans and tuna."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil in a wide pan and soften the fennel and onion with the salt until the fennel is tender but still has a bite.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the beans and turn them through the fennel until they are hot. Take the pan off the heat.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold in the tuna, lemon juice, parsley and pepper. Serve straight away so the tuna stays in large pieces.",
+      "tip": "The fennel fronds are worth scattering on at the end for a fresh finish."
+    }
+  ],
+  "image": {
+    "file": "tuna-fennel-beans.webp",
+    "alt": "Tuna, fennel and white beans served for dinner",
+    "credit": "JIP via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salad_with_beans_and_tuna.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 365,
+    "protein": 35.4,
+    "carbs": 42.4,
+    "fat": 6,
+    "fibre": 12.5
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

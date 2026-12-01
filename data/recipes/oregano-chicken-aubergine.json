@@ -1,0 +1,106 @@
+{
+  "slug": "oregano-chicken-aubergine",
+  "title": "Oregano chicken with aubergine and olives",
+  "summary": "Chicken thighs roasted with aubergine, olives, red onion and cherry tomatoes. One tin, and the tomatoes burst into a light juice.",
+  "cuisine": "Mediterranean",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 32,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-thigh-raw",
+      "grams": 300
+    },
+    {
+      "nutritionId": "aubergine",
+      "grams": 220,
+      "prepNote": "chunked"
+    },
+    {
+      "nutritionId": "olives",
+      "grams": 40
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 160
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "squashed"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 60,
+      "prepNote": "wedges"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Cut the aubergine into chunks and the onion into wedges. Toss them with the oil, oregano, garlic and half the salt.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 12,
+      "instruction": "Roast the aubergine until it is starting to soften. Season the chicken with the rest of the salt.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 18,
+      "instruction": "Nestle the chicken among the aubergine, add the olives and tomatoes, and roast until the chicken is cooked through.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 2,
+      "instruction": "Squeeze the lemon juice over the tin and rest it for a couple of minutes.",
+      "tip": "Check the thickest part of the thigh. The juices should run clear."
+    }
+  ],
+  "image": {
+    "file": "oregano-chicken-aubergine.webp",
+    "alt": "Oregano chicken with aubergine and olives served for dinner",
+    "credit": "Bapak Alex via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_and_pea_eggplant_Thai_curry.jpg",
+    "license": "CC BY 4.0"
+  },
+  "statedPerServing": {
+    "calories": 333,
+    "protein": 32.8,
+    "carbs": 13.1,
+    "fat": 16.6,
+    "fibre": 5.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+  ]
+}

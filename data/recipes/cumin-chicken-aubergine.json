@@ -1,0 +1,113 @@
+{
+  "slug": "cumin-chicken-aubergine",
+  "title": "Cumin chicken with aubergine",
+  "summary": "Chicken and aubergine fried with cumin, served with rice, lemon, mint and a spoon of yoghurt. The yoghurt goes on at the table so it stays cool.",
+  "cuisine": "Middle Eastern",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 280,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "aubergine",
+      "grams": 220,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 70
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 3
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Cube the chicken and the aubergine. Season the chicken with the cumin and half the salt. Chop the garlic and mint. Start the rice in the water with a pinch of salt, covered."
+    },
+    {
+      "minutes": 10,
+      "instruction": "Heat half the oil and brown the chicken. Lift it out.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Add the rest of the oil and fry the aubergine with the garlic and the rest of the salt until it is soft and golden.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Return the chicken, add the lemon juice, and cook until the chicken is cooked through. Serve with the yoghurt and mint on top.",
+      "heat": "medium hob",
+      "tip": "Salt the aubergine or it tastes flat. Yoghurt will not rescue an underseasoned tray."
+    }
+  ],
+  "image": {
+    "file": "cumin-chicken-aubergine.webp",
+    "alt": "Cumin chicken with aubergine served for dinner",
+    "credit": "Karen and Brad Emerson via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_tagine_(3328334581).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 401,
+    "protein": 40.9,
+    "carbs": 43.5,
+    "fat": 6.9,
+    "fibre": 3.6
+  },
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ]
+}

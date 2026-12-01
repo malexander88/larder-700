@@ -1,0 +1,115 @@
+{
+  "slug": "pork-mango-salad",
+  "title": "Pork and mango salad",
+  "summary": "Seared pork fillet with mango, little gem, mint, lime and fish sauce, with a small bowl of rice. The mango stays raw and the pork is cooked hot and fast.",
+  "cuisine": "Thai",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 13,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 260
+    },
+    {
+      "nutritionId": "mango",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "little-gem",
+      "grams": 80,
+      "prepNote": "torn"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 16
+    },
+    {
+      "nutritionId": "fish-sauce",
+      "grams": 8
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Slice the mango and the chilli and tear the gem. Pick the mint and coriander. Season the pork. Start the rice in the water with a pinch of salt, covered."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil and sear the pork on all sides until it is just cooked through. Rest it for a few minutes, then slice it.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the gem, mango, herbs and chilli with the lime juice and fish sauce."
+    },
+    {
+      "minutes": 2,
+      "instruction": "Lay the sliced pork over the mango salad and serve it while the meat is still warm.",
+      "tip": "Rest the pork or the juices run onto the board instead of staying in the meat."
+    }
+  ],
+  "image": {
+    "file": "pork-mango-salad.webp",
+    "alt": "Pork and mango salad served for dinner",
+    "credit": "JIP via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thai_salad_with_pork_skewer_at_Thai_Orchid_Villa_Kamppi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 382,
+    "protein": 33.3,
+    "carbs": 43.8,
+    "fat": 8.1,
+    "fibre": 2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

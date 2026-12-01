@@ -1,0 +1,113 @@
+{
+  "slug": "pork-cucumber-noodles",
+  "title": "Pork and cucumber noodles",
+  "summary": "Rice noodles with sliced pork fillet, cucumber, lime, fish sauce and chilli. A hot-and-cool bowl, with the cucumber left raw.",
+  "cuisine": "Thai",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 10,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 260,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 160,
+      "prepNote": "halved and sliced"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 100
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 16
+    },
+    {
+      "nutritionId": "fish-sauce",
+      "grams": 10
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "water",
+      "grams": 500
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the pork and the cucumber. Chop the garlic and coriander and slice the chilli. Soak the noodles in hot water until they are flexible, then drain."
+    },
+    {
+      "minutes": 5,
+      "instruction": "Heat the oil and fry the pork with the garlic and half the salt until the pork is just cooked.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Add the drained noodles, fish sauce and chilli and toss until the noodles are hot.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Take the pan off the heat, add the cucumber, lime juice and coriander, and toss once.",
+      "tip": "The cucumber should stay crisp. It is there for coolness, not to be cooked."
+    }
+  ],
+  "image": {
+    "file": "pork-cucumber-noodles.webp",
+    "alt": "Pork and cucumber noodles served for dinner",
+    "credit": "Daderot via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noodles_with_chopped_pork_in_fried_bean_sauce_and_shredded_cucumber_-_Massachusetts.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 385,
+    "protein": 32.9,
+    "carbs": 45.2,
+    "fat": 8,
+    "fibre": 1.2
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

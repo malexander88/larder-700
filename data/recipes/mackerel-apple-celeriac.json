@@ -1,0 +1,97 @@
+{
+  "slug": "mackerel-apple-celeriac",
+  "title": "Mackerel with apple and celeriac",
+  "summary": "Smoked mackerel flaked over pan-fried celeriac and apple, with lemon and dill. A cold-fish, hot-vegetable plate that does not need the oven.",
+  "cuisine": "British",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 18,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "mackerel",
+      "grams": 180,
+      "prepNote": "flaked"
+    },
+    {
+      "nutritionId": "apple",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "celeriac",
+      "grams": 200,
+      "prepNote": "peeled and diced"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 200,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "dill",
+      "grams": 5,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Boil the potatoes until tender. Peel and dice the celeriac, slice the apple, flake the mackerel and chop the dill."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Heat the oil and fry the celeriac with the salt, turning it, until it is golden and tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the apple and fry until it softens at the edges but keeps its shape.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Take the pan off the heat, fold through the lemon juice and dill, and lay the mackerel on top to warm.",
+      "tip": "Mackerel is oily. You do not need more than a teaspoon of oil in the pan."
+    }
+  ],
+  "image": {
+    "file": "mackerel-apple-celeriac.webp",
+    "alt": "Mackerel with apple and celeriac served for dinner",
+    "credit": "毒島みるく via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salty_grilled_mackerel_lunch_of_Yoshinoya.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 351,
+    "protein": 20.9,
+    "carbs": 28.4,
+    "fat": 17.1,
+    "fibre": 4.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free"
+  ]
+}

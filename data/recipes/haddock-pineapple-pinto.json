@@ -1,0 +1,118 @@
+{
+  "slug": "haddock-pineapple-pinto",
+  "title": "Haddock with pineapple and pinto beans",
+  "summary": "Baked haddock with a quick pineapple and red onion salsa, beside cumin pinto beans. The fruit stays raw so it stays sharp.",
+  "cuisine": "Mexican",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "haddock-raw",
+      "grams": 320
+    },
+    {
+      "nutritionId": "pineapple",
+      "grams": 100,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "pinto-beans",
+      "grams": 200,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 40,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 6,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 190°C fan. Dice the pineapple and chop the onion, chilli and coriander. Mix the pineapple with the onion, chilli, half the lime juice and half the coriander."
+    },
+    {
+      "minutes": 14,
+      "instruction": "Lay the haddock in a tin, rub it with half the oil and half the salt, and bake until it flakes. At the same time, cook the rice in the water with a pinch of salt, covered.",
+      "temperatureC": 190
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the rest of the oil and fry the cumin for a few seconds. Add the beans and the rest of the salt and heat them through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Spoon the beans beside the fish and top the fillets with the pineapple salsa and the rest of the lime and coriander.",
+      "tip": "Salt the salsa lightly. Pineapple tastes dull if it is oversalted."
+    }
+  ],
+  "image": {
+    "file": "haddock-pineapple-pinto.webp",
+    "alt": "Haddock with pineapple and pinto beans served for dinner",
+    "credit": "Fatimahope via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tandoori_Fish_tikka.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 439,
+    "protein": 41.3,
+    "carbs": 55.1,
+    "fat": 6,
+    "fibre": 7.7
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

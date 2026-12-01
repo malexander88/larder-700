@@ -1,0 +1,97 @@
+{
+  "slug": "pork-beetroot-potatoes",
+  "title": "Pork with beetroot and potatoes",
+  "summary": "Pork fillet roasted with beetroot, new potatoes and rosemary. The beetroot stains the tin, which is the point, and the pork stays in the middle so it does not dry out.",
+  "cuisine": "British",
+  "protein": "pork",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 300
+    },
+    {
+      "nutritionId": "beetroot",
+      "grams": 200,
+      "prepNote": "cut into wedges"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 260,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "rosemary",
+      "grams": 3
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "squashed"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "balsamic",
+      "grams": 8
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Cut the beetroot into wedges and halve the potatoes. Toss them with the oil, rosemary, garlic and half the salt.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 15,
+      "instruction": "Roast the vegetables until the potatoes are starting to brown. Season the pork with the rest of the salt.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 16,
+      "instruction": "Lay the pork on the vegetables and roast until it is just cooked through.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 4,
+      "instruction": "Rest the pork for a few minutes, slice it, and trickle the balsamic over the tin.",
+      "tip": "Wear gloves to cut raw beetroot if you do not want pink hands."
+    }
+  ],
+  "image": {
+    "file": "pork-beetroot-potatoes.webp",
+    "alt": "Pork with beetroot and potatoes served for dinner",
+    "credit": "MOs810 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krubki_Gorki_schab,_buraczki,_ziemniaczki_(pork_loin,_beetroot,_potatoes).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 353,
+    "protein": 37.4,
+    "carbs": 29.2,
+    "fat": 9.5,
+    "fibre": 4.1
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

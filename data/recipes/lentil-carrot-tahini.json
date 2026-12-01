@@ -1,0 +1,110 @@
+{
+  "slug": "lentil-carrot-tahini",
+  "title": "Lentils with carrot and tahini",
+  "summary": "Warm green lentils and carrot with a lemon-tahini dressing, parsley and red onion. A main bowl, not a side, with enough lentils to count as dinner.",
+  "cuisine": "Middle Eastern",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "green-lentils-canned",
+      "grams": 400,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 180,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "tahini",
+      "grams": 22
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 18
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 12,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 40,
+      "prepNote": "finely chopped"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Dice the carrot and finely chop the onion and parsley. Grate the garlic. Stir the tahini with the lemon juice, garlic and a splash of water until it is a sauce."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil and fry the carrot with the cumin and half the salt until it is tender and a little browned.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the lentils and the rest of the salt and warm them through.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Take the pan off the heat, fold in the onion and parsley, and spoon the tahini over the top.",
+      "tip": "Tahini seizes when it meets lemon. Loosen it with water, a teaspoon at a time."
+    }
+  ],
+  "image": {
+    "file": "lentil-carrot-tahini.webp",
+    "alt": "Lentils with carrot and tahini served for dinner",
+    "credit": "Lablascovegmenu from London via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lentil_salad_with_black_olives,_carrot,_tomatoand_red_pepper_(7520199672).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 370,
+    "protein": 20.5,
+    "carbs": 45.3,
+    "fat": 12,
+    "fibre": 13.8
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

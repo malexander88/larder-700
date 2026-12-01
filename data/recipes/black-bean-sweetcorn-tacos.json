@@ -1,0 +1,112 @@
+{
+  "slug": "black-bean-sweetcorn-tacos",
+  "title": "Black bean and sweetcorn tacos",
+  "summary": "Spiced black beans and sweetcorn piled into warm corn tortillas with avocado, lime and coriander. A vegetarian taco that still feels like dinner.",
+  "cuisine": "Mexican",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 15,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "black-beans-canned",
+      "grams": 360,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "sweetcorn-canned",
+      "grams": 140,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 90
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 120,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "avocado",
+      "grams": 70,
+      "prepNote": "sliced"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Dice the pepper and chop the coriander. Drain the beans and the sweetcorn. Warm a dry pan for the tortillas."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil and fry the pepper for a few minutes. Add the beans, sweetcorn, cumin, paprika and salt and warm them through, mashing a few beans so they hold together.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the lime juice and coriander. Taste and add a pinch more salt if the beans taste flat.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the tortillas for a few seconds each side and fill them with the beans and the avocado.",
+      "heat": "medium hob",
+      "tip": "Corn tortillas tear if they are cold. A few seconds in the pan makes them flexible."
+    }
+  ],
+  "image": {
+    "file": "black-bean-sweetcorn-tacos.webp",
+    "alt": "Black bean and sweetcorn tacos served for dinner",
+    "credit": "FakirNL via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_bean_corn_tacos_at_Down_The_Rabbit_Hole_2018.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 458,
+    "protein": 20.2,
+    "carbs": 64.3,
+    "fat": 13.3,
+    "fibre": 20.1
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

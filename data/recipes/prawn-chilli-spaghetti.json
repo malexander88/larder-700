@@ -1,0 +1,103 @@
+{
+  "slug": "prawn-chilli-spaghetti",
+  "title": "Chilli prawn spaghetti",
+  "summary": "Prawns tossed with chilli, garlic and lemon through wholewheat spaghetti. The pasta water loosens the sauce so it clings without cream.",
+  "cuisine": "Italian",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 17,
+  "equipment": [
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 260
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 120
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 12,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 12,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 900
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the garlic and chilli and chop the parsley. Bring a large pan of water to the boil and salt it."
+    },
+    {
+      "minutes": 10,
+      "instruction": "Cook the spaghetti until it is tender. Lift out a cup of the water before you drain it.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Meanwhile heat the oil and fry the garlic and chilli for a minute, then add the prawns and cook until they turn pink.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the drained spaghetti with the prawns, lemon juice, parsley and a splash of the pasta water.",
+      "heat": "medium hob",
+      "tip": "Prawns turn rubbery if they sit in the pan. Take them off the heat as soon as they are pink."
+    }
+  ],
+  "image": {
+    "file": "prawn-chilli-spaghetti.webp",
+    "alt": "Chilli prawn spaghetti served for dinner",
+    "credit": "PattayaPatrol via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DFC_4054_Garlic_chili_spaghetti_tossed_with_shrimp_fresh_parsley_and_vibrant_veggies_-_a_simple_savory_seafood_pasta_delight.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 351,
+    "protein": 30.8,
+    "carbs": 42.7,
+    "fat": 6.3,
+    "fibre": 5.8
+  },
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ]
+}

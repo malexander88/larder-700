@@ -1,0 +1,106 @@
+{
+  "slug": "sardine-fennel-bulgur",
+  "title": "Sardine and fennel bulgur",
+  "summary": "Bulgur with roasted fennel and cherry tomatoes, topped with sardines in spring water and parsley. The fish stays in the tin only long enough to warm.",
+  "cuisine": "Mediterranean",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 31,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "sardines",
+      "grams": 160,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "fennel",
+      "grams": 200,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "bulgur",
+      "grams": 90
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 120
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 40,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the oven to 200°C fan. Slice the fennel and onion and chop the parsley. Drain the sardines."
+    },
+    {
+      "minutes": 16,
+      "instruction": "Toss the fennel, onion and tomatoes with the oil and salt and roast until the fennel is tender.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 12,
+      "instruction": "Simmer the bulgur in the water, covered, until it is tender and the water has gone.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold the fennel and tomatoes through the bulgur with the lemon juice and parsley, and lay the sardines on top to warm in the residual heat.",
+      "tip": "Sardines are already cooked. They only need warming, or they turn dry."
+    }
+  ],
+  "image": {
+    "file": "sardine-fennel-bulgur.webp",
+    "alt": "Sardine and fennel bulgur served for dinner",
+    "credit": "E4024 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_sardines.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 388,
+    "protein": 27.6,
+    "carbs": 40,
+    "fat": 13,
+    "fibre": 7.8
+  },
+  "dietary": [
+    "dairy-free"
+  ]
+}

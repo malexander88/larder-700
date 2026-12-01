@@ -1,0 +1,113 @@
+{
+  "slug": "teriyaki-tofu-mangetout",
+  "title": "Teriyaki tofu with mangetout",
+  "summary": "Fried tofu and mangetout in a quick tamari and honey glaze with ginger, on rice. A homemade teriyaki that is mostly the tofu, not the sauce.",
+  "cuisine": "Japanese",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 300,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "mangetout",
+      "grams": 140
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 18
+    },
+    {
+      "nutritionId": "honey",
+      "grams": 10
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 4
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cube the tofu and pat it dry. Grate the ginger and rinse the rice. Stir the tamari, honey and ginger together."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with the salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 7,
+      "instruction": "Heat the oil and fry the tofu until golden. Add the garlic and mangetout for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Pour in the tamari mixture and toss until it glazes the tofu. Scatter the sesame seeds over the rice.",
+      "heat": "medium hob",
+      "tip": "Honey burns quickly. Have the mangetout already in the pan before you add the glaze."
+    }
+  ],
+  "image": {
+    "file": "teriyaki-tofu-mangetout.webp",
+    "alt": "Teriyaki tofu with mangetout served for dinner",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegan_teriyaki_rice_(M)_-_Goemon_Ramen_Bar_2025-04-14.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 426,
+    "protein": 26,
+    "carbs": 47.1,
+    "fat": 14.9,
+    "fibre": 3.4
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

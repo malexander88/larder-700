@@ -1,0 +1,115 @@
+{
+  "slug": "tofu-cucumber-peanut",
+  "title": "Tofu, cucumber and peanut rice",
+  "summary": "Crisp tofu with cucumber and a spoon of peanut sauce, on a small bowl of rice. The cucumber and herbs stay raw.",
+  "cuisine": "Thai",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 300,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 160,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "peanut-butter",
+      "grams": 24
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 16
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 10
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 210
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cube the tofu and pat it dry. Slice the cucumber and chop the chilli and coriander. Rinse the rice. Stir the peanut butter with the lime juice, tamari and a splash of water until it is a sauce."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with the salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil and fry the tofu until the faces are golden.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the tofu with the peanut sauce and serve it on the rice with the cucumber, chilli and coriander.",
+      "heat": "low hob",
+      "tip": "Peanut butter seizes if you heat it hard. Warm it only enough to loosen the sauce."
+    }
+  ],
+  "image": {
+    "file": "tofu-cucumber-peanut.webp",
+    "alt": "Tofu, cucumber and peanut rice served for dinner",
+    "credit": "Raunaround via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_tofu_skewer_with_spicy_peanut_sauce_2018.jpg",
+    "license": "CC BY 4.0"
+  },
+  "statedPerServing": {
+    "calories": 466,
+    "protein": 26.4,
+    "carbs": 43,
+    "fat": 20.9,
+    "fibre": 2.5
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

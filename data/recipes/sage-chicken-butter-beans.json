@@ -1,0 +1,105 @@
+{
+  "slug": "sage-chicken-butter-beans",
+  "title": "Sage chicken with butter beans",
+  "summary": "Chicken strips simmered with sage, lemon and butter beans, with spinach stirred in at the end. A white-bean supper rather than a tomato sauce.",
+  "cuisine": "Italian",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "cut into strips"
+    },
+    {
+      "nutritionId": "butter-beans",
+      "grams": 240,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 120
+    },
+    {
+      "nutritionId": "sage",
+      "grams": 4,
+      "prepNote": "leaves chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "stock-chicken-gf",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cut the chicken into strips and season it with half the salt. Slice the garlic, chop the sage and rinse the spinach."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil in a wide pan and brown the chicken on both sides. Lift it out so the pan can take the beans.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Soften the garlic and sage for a minute, then add the beans and stock. Simmer until the beans are hot and the stock has reduced a little.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Return the chicken and any juices, fold in the spinach and lemon juice, and cook until the leaves wilt and the chicken is cooked through.",
+      "heat": "low hob",
+      "tip": "The spinach only needs a minute. Longer and it turns grey."
+    }
+  ],
+  "image": {
+    "file": "sage-chicken-butter-beans.webp",
+    "alt": "Sage chicken with butter beans served for dinner",
+    "credit": "Judgefloro via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1455Saut%C3%A9ed_white_radish,_asparagus_beans_and_taro_with_chicken_in_lemon_grass_and_bilimbi_05.jpg",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 517,
+    "protein": 54,
+    "carbs": 34.6,
+    "fat": 17.9,
+    "fibre": 7.5
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

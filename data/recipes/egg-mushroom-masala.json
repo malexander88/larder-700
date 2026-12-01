@@ -1,0 +1,115 @@
+{
+  "slug": "egg-mushroom-masala",
+  "title": "Egg and mushroom masala",
+  "summary": "Eggs simmered in a tomato and mushroom masala with turmeric and coriander. A vegetarian curry that does not rely on paneer or cream.",
+  "cuisine": "Indian",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 180,
+      "prepNote": "quartered"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 180
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 3
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 2
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Boil the eggs for 8 minutes, cool them and peel them. Start the rice in the water with a pinch of salt. Chop the onion and garlic and quarter the mushrooms."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat the oil and soften the onion. Add the garlic, turmeric and garam masala and fry until fragrant.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the mushrooms and cook until they take on some colour, then pour in the tomatoes and salt and simmer until the sauce thickens.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Halve the eggs and sit them in the sauce to warm through. Scatter the coriander over the top.",
+      "heat": "low hob",
+      "tip": "Do not boil the eggs in the sauce or the yolks turn chalky."
+    }
+  ],
+  "image": {
+    "file": "egg-mushroom-masala.webp",
+    "alt": "Egg and mushroom masala served for dinner",
+    "credit": "https://onlybestrecipes.com/egg-curry-recipeegg-curry-recipe/ via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spicy_Anda_Curry.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 386,
+    "protein": 19.5,
+    "carbs": 43.2,
+    "fat": 15,
+    "fibre": 3.3
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

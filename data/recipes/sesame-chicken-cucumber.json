@@ -1,0 +1,108 @@
+{
+  "slug": "sesame-chicken-cucumber",
+  "title": "Sesame chicken with cucumber",
+  "summary": "Chicken strips with cucumber, sesame, tamari and rice vinegar, on a small bowl of rice. The cucumber is salted and left raw.",
+  "cuisine": "Japanese",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 150,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 8
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 16
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 10
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1.5
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the chicken and the cucumber. Toss the cucumber with a pinch of the salt and leave it to drain. Rinse the rice and grate the ginger."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and fry the chicken with the ginger until it is cooked through. Add the tamari and sesame seeds.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Squeeze the cucumber and toss it with the vinegar. Serve it beside the chicken and rice.",
+      "tip": "Salting the cucumber keeps the rice from going watery."
+    }
+  ],
+  "image": {
+    "file": "sesame-chicken-cucumber.webp",
+    "alt": "Sesame chicken with cucumber served for dinner",
+    "credit": "T.Tseng via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cold_Sesame_Noodles,_shredded_chicken,_pickled_cucumbers,_crispy_garlic,_crushed_peanuts,_scallions,_sesame_dressing,_chicken_broth,_yu_choy_(31967905702).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 384,
+    "protein": 40,
+    "carbs": 38.8,
+    "fat": 7.6,
+    "fibre": 1.4
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

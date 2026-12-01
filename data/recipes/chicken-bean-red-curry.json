@@ -1,0 +1,109 @@
+{
+  "slug": "chicken-bean-red-curry",
+  "title": "Chicken and green bean red curry",
+  "summary": "Chicken and green beans in a light red curry and coconut sauce, with basil and lime, and a small portion of rice. Not a thick takeaway curry.",
+  "cuisine": "Thai",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 24,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "green-beans",
+      "grams": 160,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "red-curry-paste",
+      "grams": 18
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 150
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 10,
+      "prepNote": "leaves"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "fish-sauce",
+      "grams": 8
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the chicken and halve the beans. Rinse the rice and pick the basil."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in the water with a pinch of salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fry the curry paste in a dry pan for a minute until it smells fragrant, then add the chicken and stir until it turns white.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the beans, coconut milk and fish sauce and simmer until the chicken is cooked and the beans are tender. Finish with the lime juice and basil.",
+      "heat": "medium hob",
+      "tip": "Basil goes in off the heat so it stays fragrant rather than stewed."
+    }
+  ],
+  "image": {
+    "file": "chicken-bean-red-curry.webp",
+    "alt": "Chicken and green bean red curry served for dinner",
+    "credit": "Guilhem Vellut from Paris via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_chicken_curry,_Aiyara_Thai_restaurant,_Paris_001.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 407,
+    "protein": 40.5,
+    "carbs": 42.5,
+    "fat": 8.3,
+    "fibre": 3.3
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "egg-spinach-donburi",
+  "title": "Egg and spinach donburi",
+  "summary": "Soft eggs and spinach simmered with tamari and ginger, spooned over rice. A donburi that uses the egg as the main protein.",
+  "cuisine": "Japanese",
+  "protein": "eggs",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 18,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 120
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 25,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 4
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 230
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Rinse the rice. Grate the ginger and slice the spring onion. Beat the eggs with half the tamari."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Cook the rice in 210 g of the water with the salt, covered, until the water is absorbed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Wilt the spinach in a small pan with the ginger and the rest of the water.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Pour the eggs over the spinach and stir gently until they are just set. Spoon them over the rice with the rest of the tamari, the spring onion and the sesame seeds.",
+      "heat": "low hob",
+      "tip": "Stop while the egg is still soft. It sets further on the hot rice."
+    }
+  ],
+  "image": {
+    "file": "egg-spinach-donburi.webp",
+    "alt": "Egg and spinach donburi served for dinner",
+    "credit": "Bibazi via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_bowl_with_sunny_side_egg.jpg",
+    "license": "CC BY 4.0"
+  },
+  "statedPerServing": {
+    "calories": 351,
+    "protein": 19.3,
+    "carbs": 42.4,
+    "fat": 11.5,
+    "fibre": 2.4
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

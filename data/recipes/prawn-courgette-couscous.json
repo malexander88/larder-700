@@ -1,0 +1,102 @@
+{
+  "slug": "prawn-courgette-couscous",
+  "title": "Prawn and courgette couscous",
+  "summary": "Prawns and courgette fried with garlic and lemon, folded through dill couscous. A light plate that cooks in the time the couscous steams.",
+  "cuisine": "Mediterranean",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 13,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 260
+    },
+    {
+      "nutritionId": "courgette",
+      "grams": 220,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "couscous-dry",
+      "grams": 90
+    },
+    {
+      "nutritionId": "lemon",
+      "grams": 30,
+      "prepNote": "zested and juiced"
+    },
+    {
+      "nutritionId": "dill",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 140
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Dice the courgette and chop the garlic and dill. Zest the lemon. Cover the couscous with boiling water and the salt and leave it, covered."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and fry the courgette until it colours. Add the garlic for the last minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Add the prawns and cook until they turn pink.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fluff the couscous and fold through the prawns, courgette, lemon zest and juice, and dill.",
+      "tip": "Dill turns grassy if it fries. Add it off the heat."
+    }
+  ],
+  "image": {
+    "file": "prawn-courgette-couscous.webp",
+    "alt": "Prawn and courgette couscous served for dinner",
+    "credit": "cyclonebill via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Gnocchi_med_rejer,_squash_og_tomat.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 325,
+    "protein": 29.7,
+    "carbs": 38.3,
+    "fat": 6.1,
+    "fibre": 3.9
+  },
+  "dietary": [
+    "dairy-free"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "squid-edamame-soba",
+  "title": "Squid and edamame soba",
+  "summary": "Buckwheat noodles with quick-cooked squid, edamame, ginger and tamari. The squid is in the pan for barely a minute so it stays tender.",
+  "cuisine": "Japanese",
+  "protein": "seafood",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 10,
+  "equipment": [
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "squid",
+      "grams": 260,
+      "prepNote": "tubes sliced into rings"
+    },
+    {
+      "nutritionId": "edamame",
+      "grams": 100
+    },
+    {
+      "nutritionId": "buckwheat-noodles",
+      "grams": 90
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 25,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 8
+    },
+    {
+      "nutritionId": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the squid into rings and pat it dry. Grate the ginger and slice the spring onion. Bring a pan of water to the boil."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Cook the noodles until tender, adding the edamame for the last two minutes. Drain.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Heat the sesame oil and fry the ginger for a few seconds, then the squid, just until the rings turn opaque.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Toss the noodles, edamame, squid, tamari, lime juice and spring onion together.",
+      "heat": "medium hob",
+      "tip": "Squid curls and toughens if it fries for more than a minute. Have the noodles ready first."
+    }
+  ],
+  "image": {
+    "file": "squid-edamame-soba.webp",
+    "alt": "Squid and edamame soba served for dinner",
+    "credit": "Ralff Nestor Nacor via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stir_Fried_Squid_(Taiwan).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 357,
+    "protein": 32.7,
+    "carbs": 37.8,
+    "fat": 8.3,
+    "fibre": 4.7
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

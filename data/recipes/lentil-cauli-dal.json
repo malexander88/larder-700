@@ -1,0 +1,117 @@
+{
+  "slug": "lentil-cauli-dal",
+  "title": "Cauliflower and lentil dal",
+  "summary": "Red lentils and cauliflower cooked with mustard seeds, turmeric and a little coconut milk. A dry-leaning dal, thick enough to eat from a bowl.",
+  "cuisine": "Indian",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 30,
+  "equipment": [
+    {
+      "name": "Lidded saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "red-lentils-dry",
+      "grams": 150,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "cauliflower",
+      "grams": 220,
+      "prepNote": "small florets"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 80,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 80
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "mustard-seeds",
+      "grams": 2
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 2
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 600
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Rinse the lentils. Chop the onion, garlic and ginger and cut the carrot and cauliflower."
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the oil and fry the mustard seeds until they pop. Add the onion, garlic and ginger and soften them.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 18,
+      "instruction": "Add the lentils, carrot, turmeric, salt and water. Simmer until the lentils are collapsing.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Stir in the cauliflower and coconut milk and cook until the florets are tender and the dal is thick.",
+      "heat": "medium hob",
+      "tip": "Red lentils thicken as they stand. Loosen with a splash of water if the pot looks stiff."
+    }
+  ],
+  "image": {
+    "file": "lentil-cauli-dal.webp",
+    "alt": "Cauliflower and lentil dal served for dinner",
+    "credit": "Chiring chandan via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_kind_of_Assamese_veg_thali_with_moog_dal,_Red_dal,_Black_dal_with_elephant_apple,_alloo_sabji,_banana_blosom_sabji,,_couliflower_sabjipumpkin_sabji,_mixed_saag_sabji,_aloo_pitika_..raw_banana_fry_and_cucumbrer_slices.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 389,
+    "protein": 23,
+    "carbs": 55.1,
+    "fat": 8.5,
+    "fibre": 12
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ]
+}

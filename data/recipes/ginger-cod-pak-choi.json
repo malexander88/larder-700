@@ -1,0 +1,106 @@
+{
+  "slug": "ginger-cod-pak-choi",
+  "title": "Ginger cod with pak choi",
+  "summary": "Cod fillets steamed over pak choi with ginger, spring onion, tamari and a splash of vinegar. A light supper that does not need a heavy sauce.",
+  "cuisine": "Chinese",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cod-raw",
+      "grams": 320
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 160,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 14,
+      "prepNote": "matchsticks"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Halve the pak choi and wash it. Cut the ginger into matchsticks and shred the spring onion. Season the cod. Start the rice in the water with the salt, covered."
+    },
+    {
+      "minutes": 4,
+      "instruction": "Heat the sesame oil in a wide lidded pan and wilt the pak choi with a splash of water.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Lay the cod on the greens, scatter the ginger over it, cover, and steam until the fish flakes.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Pour the tamari and vinegar around the fish and cover for a minute. Scatter the spring onion over the top.",
+      "heat": "low hob",
+      "tip": "The fish is done when it turns opaque and breaks into flakes. It dries out if you leave it."
+    }
+  ],
+  "image": {
+    "file": "ginger-cod-pak-choi.webp",
+    "alt": "Ginger cod with pak choi served for dinner",
+    "credit": "Pingbaoseimhuo via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_food_dinner_streamed_fish_July-2012.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 332,
+    "protein": 34.3,
+    "carbs": 38.4,
+    "fat": 4.6,
+    "fibre": 1.8
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

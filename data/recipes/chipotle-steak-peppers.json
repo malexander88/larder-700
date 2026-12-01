@@ -1,0 +1,112 @@
+{
+  "slug": "chipotle-steak-peppers",
+  "title": "Chipotle steak with peppers",
+  "summary": "Strips of frying steak with peppers, onion and chipotle, piled onto little gem. A fajita-style plate without the rice or the wrap.",
+  "cuisine": "Mexican",
+  "protein": "beef",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 17,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 280,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 140,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "yellow-pepper",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 70
+    },
+    {
+      "nutritionId": "chipotle-paste",
+      "grams": 12
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "little-gem",
+      "grams": 60,
+      "prepNote": "leaves separated"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the steak, peppers and onion. Season the steak with half the salt. Separate the gem leaves and chop the coriander."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat half the oil until it is very hot and sear the steak in a single layer. Lift it out while it is still a little pink.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the rest of the oil and fry the peppers and onion until they soften and char at the edges. Stir in the chipotle and the rest of the salt.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Return the steak and any juices, add the lime juice and coriander, and spoon the mixture into the gem leaves.",
+      "heat": "medium hob",
+      "tip": "Crowding the steak steams it. Cook it in two batches if the pan is small."
+    }
+  ],
+  "image": {
+    "file": "chipotle-steak-peppers.webp",
+    "alt": "Chipotle steak with peppers served for dinner",
+    "credit": "Michael Rivera via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunch_steak_fajita,_El_Cazador.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 369,
+    "protein": 36.2,
+    "carbs": 27.7,
+    "fat": 12.5,
+    "fibre": 5.7
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

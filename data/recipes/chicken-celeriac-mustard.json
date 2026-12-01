@@ -1,0 +1,103 @@
+{
+  "slug": "chicken-celeriac-mustard",
+  "title": "Mustard chicken with celeriac",
+  "summary": "Chicken breast with celeriac, kale and a spoon of Dijon, finished with parsley. A one-pan supper that uses mustard instead of cream.",
+  "cuisine": "British",
+  "protein": "chicken",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 23,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "celeriac",
+      "grams": 280,
+      "prepNote": "peeled and diced"
+    },
+    {
+      "nutritionId": "kale",
+      "grams": 80,
+      "prepNote": "stems stripped"
+    },
+    {
+      "nutritionId": "dijon-gf",
+      "grams": 14
+    },
+    {
+      "nutritionId": "stock-chicken-gf",
+      "grams": 160
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "chopped"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Peel and dice the celeriac, strip the kale, and slice the chicken. Season the chicken with half the salt."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil and brown the chicken. Lift it out.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Fry the celeriac and garlic with the rest of the salt until the celeriac is starting to soften. Add the stock and mustard and simmer until the celeriac is tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Return the chicken, add the kale, and cook until the chicken is cooked through and the kale wilts. Stir in the parsley.",
+      "heat": "medium hob",
+      "tip": "Celeriac browns better if you do not stir it for the first few minutes."
+    }
+  ],
+  "image": {
+    "file": "chicken-celeriac-mustard.webp",
+    "alt": "Mustard chicken with celeriac served for dinner",
+    "credit": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2020-02-24_Dijon_Chicken,_Cream_of_Mushroom,_Nutmeg,_Spinach_Sauce,_Bay_Scented_Smashed_Roast_Potatoes,_Trimingham.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 453,
+    "protein": 46.5,
+    "carbs": 27.4,
+    "fat": 17.3,
+    "fibre": 4.5
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ]
+}

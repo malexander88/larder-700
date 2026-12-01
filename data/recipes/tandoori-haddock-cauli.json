@@ -1,0 +1,107 @@
+{
+  "slug": "tandoori-haddock-cauli",
+  "title": "Tandoori haddock with cauliflower",
+  "summary": "Haddock fillets rubbed with tandoori spices and yoghurt, roasted on a tin of cauliflower. A dry curry heat rather than a sauce.",
+  "cuisine": "Indian",
+  "protein": "fish",
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 28,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "haddock-raw",
+      "grams": 320
+    },
+    {
+      "nutritionId": "cauliflower",
+      "grams": 280,
+      "prepNote": "broken into florets"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 60
+    },
+    {
+      "nutritionId": "tandoori-masala",
+      "grams": 8
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Heat the oven to 200°C fan. Stir the yoghurt with the tandoori masala, garlic, lemon juice and half the salt. Cut the cauliflower into florets."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Toss the cauliflower with the oil and the rest of the salt and roast it. At the same time, cook the rice in the water with a pinch of salt, covered, until the water is absorbed.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 4,
+      "instruction": "Lay the haddock on the cauliflower and spread the yoghurt mixture over the fish.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 12,
+      "instruction": "Roast until the fish flakes and the cauliflower is tender, with browned edges.",
+      "temperatureC": 200,
+      "tip": "If the yoghurt browns too fast, move the tin down a shelf for the last few minutes."
+    }
+  ],
+  "image": {
+    "file": "tandoori-haddock-cauli.webp",
+    "alt": "Tandoori haddock with cauliflower served for dinner",
+    "credit": "Tinu alby via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tandoori_fish.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 378,
+    "protein": 40.6,
+    "carbs": 40.6,
+    "fat": 6,
+    "fibre": 3.7
+  },
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ]
+}
