@@ -95,9 +95,11 @@
   "image": {
     "file": "prawn-herb-bulgur.webp",
     "alt": "Prawn and herb bulgur, plated for dinner",
-    "credit": "HaJunkiyada via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Shrimp_with_mushrooms_and_herbs.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Vitalii Kyktov on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1765100778328-e9866d490568?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8c2hyaW1wJTIwZ3JhaW4lMjBzYWxhZHxlbnwwfDB8fHwxNzk2MTI5MzEwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@i_am_vitality?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 433,

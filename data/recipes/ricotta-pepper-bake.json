@@ -103,9 +103,11 @@
   "image": {
     "file": "ricotta-pepper-bake.webp",
     "alt": "Ricotta and spinach stuffed peppers, plated for dinner",
-    "credit": "Alpha from Melbourne via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spinach_and_ricotta_cannelloni.jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Eliezer Sanchez on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1689012117967-433df843aa7a?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8YmFrZWQlMjBzdHVmZmVkJTIwYmVsbCUyMHBlcHBlcnN8ZW58MHwwfHx8MTc5NjEzMzA1Nnww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@e_sanchezparedes?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 421,

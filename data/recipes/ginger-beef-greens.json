@@ -95,9 +95,11 @@
   "image": {
     "file": "ginger-beef-greens.webp",
     "alt": "Ginger beef with greens, plated for dinner",
-    "credit": "FotoosVanRobin via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_Rendang_with_Nasi_Kuning_and_Green_Beans.jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by You Le on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1767429012942-b707f5a8b704?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8Z2luZ2VyJTIwYmVlZiUyMHN0aXIlMjBmcnl8ZW58MHwwfHx8MTc5NjEyOTI4Nnww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@le_y0u?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 455,

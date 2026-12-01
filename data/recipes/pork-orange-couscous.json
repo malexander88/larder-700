@@ -95,9 +95,11 @@
   "image": {
     "file": "pork-orange-couscous.webp",
     "alt": "Pork and orange couscous, plated for dinner",
-    "credit": "Dan Costin via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_several_ways,_with_pain_d%27epices,_rutnip,_orange_@_Alinea_(8604258407).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Mourad HARKAT on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1739217744880-472f59559cc5?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8cG9yayUyMGNvdXNjb3VzfGVufDB8MHx8fDE3OTYxMjkzMDR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@artist_mourad?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 425,

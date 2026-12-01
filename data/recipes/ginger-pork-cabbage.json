@@ -91,9 +91,11 @@
   "image": {
     "file": "ginger-pork-cabbage.webp",
     "alt": "Ginger pork with cabbage, plated for dinner",
-    "credit": "avlxyz via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sticky_Pork_Steak_with_Soy_and_Ginger_Sauce_-_Satsuki_AUD16.jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Kouji Tsuru on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1794825908413-d1bdbd20f564?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8cG9yayUyMGNhYmJhZ2UlMjBzdGlyJTIwZnJ5fGVufDB8MHx8fDE3OTYxMjkyODd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@pafuxu?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 437,

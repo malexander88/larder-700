@@ -101,9 +101,11 @@
   "image": {
     "file": "mustard-pork-parsnip.webp",
     "alt": "Mustard pork with parsnip and kale, plated for dinner",
-    "credit": "Daderot via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rillettes,_pork,_with_mustard_on_crisp_bread_-_Massachusetts.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Yuriy Vertikov on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1746390286019-770f26a98f28?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8cm9hc3QlMjBwb3JrJTIwdmVnZXRhYmxlc3xlbnwwfDB8fHwxNzk2MTI5Mjk3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@noa69?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 440,

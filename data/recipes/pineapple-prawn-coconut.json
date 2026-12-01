@@ -102,9 +102,11 @@
   "image": {
     "file": "pineapple-prawn-coconut.webp",
     "alt": "Pineapple prawn coconut curry, plated for dinner",
-    "credit": "Yvette Tan via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pininyahang_hipon_(shrimp_in_a_pineapple_and_coconut_milk_sauce)_-_Philippines.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by CHUTTERSNAP on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1574653853117-0274131c2175?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8c2hyaW1wJTIwY29jb251dCUyMGN1cnJ5fGVufDB8MHx8fDE3OTYxMjkzMDB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@chuttersnap?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 430,

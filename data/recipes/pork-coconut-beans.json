@@ -104,9 +104,11 @@
   "image": {
     "file": "pork-coconut-beans.webp",
     "alt": "Pork and coconut green beans, plated for dinner",
-    "credit": "TurquoiseGoose via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Curry_with_Crispy_Pulled_Pork_-_Eem.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by B R A Y D E N on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1707056924965-2c687206af67?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8N3x8cG9yayUyMGNvY29udXQlMjBjdXJyeXxlbnwwfDB8fHwxNzk2MTI5MzA0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@brayhavior?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 419,

@@ -105,9 +105,11 @@
   "image": {
     "file": "falafel-bowl-salad.webp",
     "alt": "Baked falafel salad bowl, plated for dinner",
-    "credit": "A Healthier Michigan from Detroit via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_Falafel_(37624379346).jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Zoshua Colah on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1788619996569-ecdac125ee35?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8ZmFsYWZlbCUyMHNhbGFkJTIwYm93bHxlbnwwfDB8fHwxNzk2MTI5Mjg1fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@zoshuacolah?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 448,

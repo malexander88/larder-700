@@ -88,9 +88,11 @@
   "image": {
     "file": "sardine-lemon-spaghetti.webp",
     "alt": "Sardine and lemon spaghetti, plated for dinner",
-    "credit": "stu_spivack Camera location 41° 29′ 02.4″ N via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_sardines_with_preserved_lemon.jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Danijela Prijovic on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1598866594230-a7c12756260f?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8c2FyZGluZSUyMHNwYWdoZXR0aXxlbnwwfDB8fHwxNzk2MTMyOTc3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@dacakockica?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 432,

@@ -88,9 +88,11 @@
   "image": {
     "file": "crab-lemon-spaghetti.webp",
     "alt": "Crab and lemon spaghetti, plated for dinner",
-    "credit": "John Robert McPherson via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uca_perplexa_Lemon-clawed_fiddler_crab_in_mangroves_Currumbin_Creek_estuary_Palm_Beach_IMGP1566a.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Imad 786 on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1693820206774-d4a769355142?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8Y3JhYiUyMHBhc3RhJTIwbGVtb258ZW58MHwwfHx8MTc5NjEyOTI4M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@imad8321?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 438,

@@ -104,9 +104,11 @@
   "image": {
     "file": "pineapple-pork-rice.webp",
     "alt": "Pineapple pork fried rice, plated for dinner",
-    "credit": "Obsidian Soul via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_hamonado_(pork_in_a_sweet_pineapple_and_tomato_sauce)_-_Philippines.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Femoree on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1604329756574-bda1f2cada6f?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8cGluZWFwcGxlJTIwcG9yayUyMGZyaWVkJTIwcmljZXxlbnwwfDB8fHwxNzk2MTI5MzAwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@femoree?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 425,

@@ -92,9 +92,11 @@
   "image": {
     "file": "pork-avocado-rice.webp",
     "alt": "Pork and avocado rice, plated for dinner",
-    "credit": "Ewan Munro from London via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_and_avocado_bun_with_burnt_end_mash_-_Pitt_Cue_Co.,_Soho,_London.jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Rebecca Clarke on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1697685153869-9f6b363e8902?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8cG9yayUyMHJpY2UlMjBib3dsJTIwYXZvY2Fkb3xlbnwwfDB8fHwxNzk2MTI5MzAyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@rebeccaclarke?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 450,

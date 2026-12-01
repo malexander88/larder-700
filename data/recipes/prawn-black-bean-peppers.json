@@ -96,9 +96,11 @@
   "image": {
     "file": "prawn-black-bean-peppers.webp",
     "alt": "Prawn black bean peppers, plated for dinner",
-    "credit": "Puikstekend via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Risotto_with_shrimps,_black_beans_and_cauliflower.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Advocator SY on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1632660345494-9cc2607f89c2?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTB8fHNocmltcCUyMGJsYWNrJTIwYmVhbiUyMHBlcHBlcnN8ZW58MHwwfHx8MTc5NjEyOTMwOHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@advocator_sy?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 437,

@@ -95,9 +95,11 @@
   "image": {
     "file": "pork-cabbage-miso.webp",
     "alt": "Pork and cabbage miso soup, plated for dinner",
-    "credit": "naotakem via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_and_cabbage_stir_fry_with_daikon_miso_soup_and_brown_rice_%E5%9B%9E%E9%8D%8B%E8%82%89%E3%82%82%E3%81%A9%E3%81%8D%E3%81%A8%E5%A4%A7%E6%A0%B9%E3%81%AE%E5%91%B3%E5%99%8C%E6%B1%81%E3%80%81%E7%8E%84%E7%B1%B3.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Charles Chen on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1788141641162-c34366e7302e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8cG9yayUyMGNhYmJhZ2UlMjBzb3VwfGVufDB8MHx8fDE3OTYxMjkzMDN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@color0911?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 412,

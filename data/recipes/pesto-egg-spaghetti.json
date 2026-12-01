@@ -84,9 +84,11 @@
   "image": {
     "file": "pesto-egg-spaghetti.webp",
     "alt": "Pesto eggs with spaghetti, plated for dinner",
-    "credit": "Luca Nebuloni from Milan via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Croutons_with_scrambled_eggs,_pesto_and_pine_nuts_(8142671827).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Michal Pokorný on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1662654973051-da71c1d24f3d?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8cGVzdG8lMjBzcGFnaGV0dGklMjBlZ2d8ZW58MHwwfHx8MTc5NjEyOTI5OXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@pokornymichal?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 401,

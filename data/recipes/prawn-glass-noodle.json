@@ -91,9 +91,11 @@
   "image": {
     "file": "prawn-glass-noodle.webp",
     "alt": "Prawn and vegetable noodles, plated for dinner",
-    "credit": "Peachyeung316 via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnamese_Shrimp_and_Vegetable_noodle_soup.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Raymond Okoro on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1742646803135-062f43c4e4ee?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8c2hyaW1wJTIwZ2xhc3MlMjBub29kbGVzfGVufDB8MHx8fDE3OTYxMjkzMDl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@raymondokoro?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 437,

@@ -91,9 +91,11 @@
   "image": {
     "file": "pork-pepper-skewers.webp",
     "alt": "Pork and pepper pan skewers, plated for dinner",
-    "credit": "Ceeseven via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_Rack_Rice_in_Black_Pepper_Sauce.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Felicia Buitenwerf on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1561626423-a51b45aef0a1?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8cG9yayUyMHNrZXdlcnMlMjBwZXBwZXJzfGVufDB8MHx8fDE3OTYxMjkzMDV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@iamfelicia?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 439,

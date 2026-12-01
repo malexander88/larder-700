@@ -108,9 +108,11 @@
   "image": {
     "file": "miso-aubergine-tofu.webp",
     "alt": "Miso aubergine and tofu rice bowl, plated for dinner",
-    "credit": "naotakem via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eggplant_and_ground_pork_in_spicy_sauce,_stewed_pumpkins,_miso_soup_with_tofu,_brown_rice_%E9%BA%BB%E5%A9%86%E8%8C%84%E5%AD%90%E3%80%81%E3%82%AB%E3%83%9C%E3%83%81%E3%83%A3%E3%81%AE%E7%85%AE%E4%BB%98%E3%81%91%E3%80%81%E8%B1%86%E8%85%90%E3%81%A8%E3%83%AF%E3%82%AB%E3%83%A1%E3%81%AE%E5%91%B3%E5%99%8C%E6%B1%81%E3%80%81%E7%8E%84%E7%B1%B3.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Jason Leung on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1779738193253-3a271577f723?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8bWlzbyUyMGVnZ3BsYW50JTIwdG9mdXxlbnwwfDB8fHwxNzk2MTI5MjkyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@ninjason?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 476,

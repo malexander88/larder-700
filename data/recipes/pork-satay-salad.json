@@ -89,9 +89,11 @@
   "image": {
     "file": "pork-satay-salad.webp",
     "alt": "Pork satay salad, plated for dinner",
-    "credit": "Feureau via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_satay_being_grilled.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Azzedine Rouichi on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1789202908454-2bc8fb04f46d?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8cG9yayUyMHNhdGF5JTIwc2FsYWR8ZW58MHwwfHx8MTc5NjEyOTMwNnww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@rouichi?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 450,

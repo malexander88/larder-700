@@ -82,9 +82,11 @@
   "image": {
     "file": "beef-pesto-potatoes.webp",
     "alt": "Beef with pesto potatoes, plated for dinner",
-    "credit": "Daderot via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_beef_with_Worcestershire_sauce_and_pesto,_corn_and_baked_potatoes_with_butter_-_Massachusetts.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Paras Kapoor on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1720701247887-cab418baa6d6?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8YmVlZiUyMHN0ZWFrJTIwcG90YXRvZXN8ZW58MHwwfHx8MTc5NjEyOTI4MXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@kapoorparas28?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 424,

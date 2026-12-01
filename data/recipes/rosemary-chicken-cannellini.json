@@ -94,9 +94,11 @@
   "image": {
     "file": "rosemary-chicken-cannellini.webp",
     "alt": "Rosemary chicken and cannellini, plated for dinner",
-    "credit": "TreblRebl at English Wikipedia via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosemary_chicken.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Elena Leya on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1670398564097-0762e1b30b3a?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8cm9hc3QlMjBjaGlja2VuJTIwYmVhbnN8ZW58MHwwfHx8MTc5NjEzMjk3NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@foodistika?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 437,

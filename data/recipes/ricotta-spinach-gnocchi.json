@@ -91,9 +91,11 @@
   "image": {
     "file": "ricotta-spinach-gnocchi.webp",
     "alt": "Ricotta and spinach gnocchi bake, plated for dinner",
-    "credit": "Vegan Feast Catering via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_Ricotta_Spinach_Tortellini_with_Garlic_and_Olive_Tomato_Sauce_(3978558867).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Gina's Auckland on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1724116382275-b923bebe77e8?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8c3BpbmFjaCUyMGdub2NjaGklMjBiYWtlfGVufDB8MHx8fDE3OTYxMzI5NzN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@ginasauckland?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 448,

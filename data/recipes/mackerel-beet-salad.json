@@ -83,9 +83,11 @@
   "image": {
     "file": "mackerel-beet-salad.webp",
     "alt": "Mackerel and beetroot salad, plated for dinner",
-    "credit": "CharmaineZoe's Marvelous Melange from England via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peppered_mackerel_with_new_potatoes_in_hollandaise_sauce,_bacon,_vine_tomatoes,_asparagus_and_beetroot_%26_red_pepper_salad_(15991621069).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by amin ramezani on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1670237735381-ac5c7fa72c51?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8bWFja2VyZWwlMjBzYWxhZCUyMHBsYXRlfGVufDB8MHx8fDE3OTYxMjkyODl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@aminrmzni?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 435,
