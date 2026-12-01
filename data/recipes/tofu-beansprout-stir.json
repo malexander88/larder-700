@@ -97,9 +97,11 @@
   "image": {
     "file": "tofu-beansprout-stir.webp",
     "alt": "Tofu and beansprout stir-fry, plated for dinner",
-    "credit": "Alpha from Melbourne via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_Serunding,_Tofu_and_Tempeh_Curry,_Stir-fried_beansprouts_-_Nelayan_Indonesian_Cafe_AUD8.70_(3224618418).jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Jarden Bellamkonda on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1794930521702-5c97c30210e5?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8dG9mdSUyMHN0aXIlMjBmcnl8ZW58MHwwfHx8MTc5NjEzNzA0NXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@jardenbell?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 449,

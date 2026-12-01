@@ -98,9 +98,11 @@
   "image": {
     "file": "haddock-ratatouille.webp",
     "alt": "Haddock on ratatouille",
-    "credit": "Marcus Guimarães via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ratatouille.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Jason Leung on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1693940747465-423ec720f3e6?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8ZmlzaCUyMHJhdGF0b3VpbGxlfGVufDB8MHx8fDE3OTYxNDA4MDJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@ninjason?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 481,

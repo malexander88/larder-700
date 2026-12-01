@@ -93,9 +93,11 @@
   "image": {
     "file": "soy-cod-mushrooms.webp",
     "alt": "Soy baked cod with mushrooms, plated for dinner",
-    "credit": "jeffreyw via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_wings_with_a_soy-honey_glaze_(10890372824).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Jay on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1733554080207-754bfedf4864?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8YmFrZWQlMjBjb2QlMjBtdXNocm9vbXN8ZW58MHwwfHx8MTc5NjEzNzA0MHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@ja024?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 457,

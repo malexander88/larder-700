@@ -84,9 +84,11 @@
   "image": {
     "file": "sardine-white-bean-salad.webp",
     "alt": "Sardine and white bean salad, plated for dinner",
-    "credit": "Kavana V Nayak via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Sardine_(Escualosa_thoracata).jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Jacob Stone on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1654216548994-eefcba14db5c?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8c2FyZGluZSUyMGJlYW4lMjBzYWxhZHxlbnwwfDB8fHwxNzk2MTM3MDM3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@thejacobstone?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 433,

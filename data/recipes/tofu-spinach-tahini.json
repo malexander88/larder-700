@@ -89,9 +89,11 @@
   "image": {
     "file": "tofu-spinach-tahini.webp",
     "alt": "Tofu spinach with tahini, plated for dinner",
-    "credit": "BrokenSphere via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_with_spinach_and_mushrooms.JPG",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Louis Hansel on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1553701284-bd7dcf2c4d4e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8dG9mdSUyMHNwaW5hY2glMjBib3dsfGVufDB8MHx8fDE3OTYxNDA3MTV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@louishansel?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 437,

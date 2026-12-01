@@ -93,9 +93,11 @@
   "image": {
     "file": "asparagus-potato-frittata.webp",
     "alt": "An asparagus frittata",
-    "credit": "User:Developedbud via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:This_is_frittata_with_sliced_asparagus,_goats_cheese_and_parsley_2014-05-25_21-54.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Tracy Morgan on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1721460195314-b18fa6e64a10?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8YXNwYXJhZ3VzJTIwZnJpdHRhdGF8ZW58MHwwfHx8MTc5NjE0MDcyMnww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@thespeltkitchen?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 408,

@@ -94,9 +94,11 @@
   "image": {
     "file": "halloumi-beet-salad.webp",
     "alt": "Grilled halloumi with tomato, cucumber and olives on a plate",
-    "credit": "Elyaqim Mosheh Adam אליקים משה אדם via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_halloumi,_%CE%A0%CE%BB%CE%AC%CE%BA%CE%B1,_31st_Ave.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Marshalok Brend on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1795704435715-2f28f72223f0?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8Z3JpbGxlZCUyMGhhbGxvdW1pfGVufDB8MHx8fDE3OTYxNDA4MTJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@marshalok2026?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 546,

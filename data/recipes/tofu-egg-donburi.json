@@ -97,9 +97,11 @@
   "image": {
     "file": "tofu-egg-donburi.webp",
     "alt": "Tofu and egg donburi, plated for dinner",
-    "credit": "Judgefloro via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1103Monggo_guisado_with_shrimps,_tofu_and_egg_noodles_thick_string_06.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Vincent Yap on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1788927793307-35a742bff33a?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8dG9mdSUyMGVnZyUyMHJpY2UlMjBib3dsfGVufDB8MHx8fDE3OTYxMzcwNDd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@chonky_films?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 521,

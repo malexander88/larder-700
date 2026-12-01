@@ -85,9 +85,11 @@
   "image": {
     "file": "tofu-cabbage-noodles.webp",
     "alt": "Tofu and cabbage rice noodles, plated for dinner",
-    "credit": "NeoBatfreak via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Napa_Cabbage_%26_Tofu_soup_(%E7%99%BD%E8%8F%9C%E8%B1%86%E8%85%90%E6%B9%AF).jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Kouji Tsuru on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1794825908000-147e37798e50?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8dG9mdSUyMG5vb2RsZXMlMjBjYWJiYWdlfGVufDB8MHx8fDE3OTYxMzcwNDV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@pafuxu?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 427,

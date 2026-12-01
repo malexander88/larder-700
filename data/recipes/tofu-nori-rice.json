@@ -84,9 +84,11 @@
   "image": {
     "file": "tofu-nori-rice.webp",
     "alt": "Tofu and nori rice, plated for dinner",
-    "credit": "Khanh Ha via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_tofu,_rice_noodle_with_shrimp_paste.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Lee Milo on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1768203631965-d0b2c030bae9?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8dG9mdSUyMHJpY2UlMjBzZWF3ZWVkfGVufDB8MHx8fDE3OTYxMzcwNTF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@miloleetw?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 434,

@@ -90,9 +90,11 @@
   "image": {
     "file": "tofu-chickpea-tahini.webp",
     "alt": "Tofu chickpea tahini bowl, plated for dinner",
-    "credit": "Theinga Ye Thway via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_Chickpea_Tofu.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Charlotte Karlsen on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1542354254-d856f94968ea?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8OHx8dG9mdSUyMGNoaWNrcGVhJTIwYm93bHxlbnwwfDB8fHwxNzk2MTM3MDQ2fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@charlottemsk?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 437,

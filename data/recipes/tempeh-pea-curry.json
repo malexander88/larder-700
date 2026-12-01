@@ -103,9 +103,11 @@
   "image": {
     "file": "tempeh-pea-curry.webp",
     "alt": "Tempeh and pea curry, plated for dinner",
-    "credit": "Bryn Pinzgauer via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempeh_curry_-_25239135542.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Kalindu Waranga on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1764314108477-f026172e32a9?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8dGVtcGVoJTIwY3Vycnl8ZW58MHwwfHx8MTc5NjEzNzA0M3ww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@kalindu0waranga?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 445,

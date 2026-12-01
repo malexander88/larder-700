@@ -93,9 +93,11 @@
   "image": {
     "file": "tuna-olive-orzo.webp",
     "alt": "Tuna and olive orzo, plated for dinner",
-    "credit": "Rusty Clark ~ 100K Photos from merritt usland FLA via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuna_and_Olive_Pizza_(9674876578).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Jas Rolyn on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1695742434600-e0f59629d2bb?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8dHVuYSUyMHBhc3RhfGVufDB8MHx8fDE3OTYxNDA3MTd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@jasrolyn?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 433,

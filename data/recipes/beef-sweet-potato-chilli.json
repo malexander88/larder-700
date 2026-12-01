@@ -93,9 +93,11 @@
   "image": {
     "file": "beef-sweet-potato-chilli.webp",
     "alt": "Beef and sweet potato chilli",
-    "credit": "Acabashi via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilli_beef_and_rice_at_Highgate_Cricket_Club,_Haringey,_angle_variant_1.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Caroline Attwood on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1519624213695-6819a985fb0b?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8YmVlZiUyMHN3ZWV0JTIwcG90YXRvJTIwY2hpbGl8ZW58MHwwfHx8MTc5NjE0MDcyNHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@_carolineattwood?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 441,

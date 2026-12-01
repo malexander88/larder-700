@@ -96,9 +96,11 @@
   "image": {
     "file": "turkey-pepper-rice.webp",
     "alt": "Turkey and pepper rice, plated for dinner",
-    "credit": "Wiki leylek via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stuffed_peppers_with_rice.jpg",
-    "license": "CC BY 4.0"
+    "credit": "Photo by Gennady Zakharin on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1730924960594-aadb590302ff?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8dHVya2V5JTIwcmljZSUyMHBlcHBlcnN8ZW58MHwwfHx8MTc5NjE0MDcyMXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@gennady107?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 412,

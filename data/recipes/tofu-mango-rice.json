@@ -94,9 +94,11 @@
   "image": {
     "file": "tofu-mango-rice.webp",
     "alt": "Tofu and mango rice, plated for dinner",
-    "credit": "Heidi De Vries via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takeout_pad_see_ew_with_tofu_%2B_mango_sticky_rice_from_Champa_Garden_have_pretty_much_sustained_me_during_pandemic.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Xavier Chng on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8dG9mdSUyMHJpY2UlMjBib3dsfGVufDB8MHx8fDE3OTYxMzcwNDl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@cohesionsingapore?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 408,

@@ -90,9 +90,11 @@
   "image": {
     "file": "chilli-squid-tomatoes.webp",
     "alt": "Chilli squid with cherry tomatoes",
-    "credit": "Daderot via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_calamari_with_sauces_-_Massachusetts.jpg",
-    "license": "CC0 1.0"
+    "credit": "Photo by Tobias Nii Kwatei Quartey on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1571642704982-a7ee39dff84c?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8Y2hpbGklMjBzcXVpZHxlbnwwfDB8fHwxNzk2MTQwNzI0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@kingtobie?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 454,

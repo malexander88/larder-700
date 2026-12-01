@@ -103,9 +103,11 @@
   "image": {
     "file": "tofu-pea-curry.webp",
     "alt": "Tofu and pea curry, plated for dinner",
-    "credit": "Lablascovegmenu from London via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noodles_with_tofu_and_green_curry_-_Fideos_chinos_con_tofu_y_curry_verde_(6801500611).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by rawkkim on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1760228865341-675704c22a5b?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8dG9mdSUyMHBlYSUyMGN1cnJ5fGVufDB8MHx8fDE3OTYxNDA3MTN8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@rawkkim?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 446,

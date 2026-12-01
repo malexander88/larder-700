@@ -99,9 +99,11 @@
   "image": {
     "file": "cod-ginger-broccoli.webp",
     "alt": "Ginger soy cod with broccoli",
-    "credit": "Geoffreyrabbit via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steamed_fish_with_soy_sauce.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Kostiantyn Vierkieiev on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1656389863341-1dfd38ee6edc?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8ZmlzaCUyMGJyb2Njb2xpJTIwZGlubmVyfGVufDB8MHx8fDE3OTYxNDA3Nzd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@kostiantynvierkieiev?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 474,

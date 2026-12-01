@@ -87,9 +87,11 @@
   "image": {
     "file": "cod-pesto-butter-beans.webp",
     "alt": "Cod with pesto and butter beans",
-    "credit": "A Healthier Michigan from Detroit via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campfire_Cooking_Pesto_Salmon_and_Veggies_Foil_Pack_(35500279344).jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Fatema Enayath on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1559753491-c7db50a61c74?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NXx8Y29kJTIwcGVzdG8lMjBiZWFuc3xlbnwwfDB8fHwxNzk2MTQwNzI3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@f_en_h?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 437,

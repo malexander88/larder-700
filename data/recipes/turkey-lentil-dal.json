@@ -88,9 +88,11 @@
   "image": {
     "file": "turkey-lentil-dal.webp",
     "alt": "Turkey and spinach lentil pot, plated for dinner",
-    "credit": "E4024 via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spinach_dish_from_Turkey.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Joanna Stołowicz on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1714062105513-bd49385e1835?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8bGVudGlsJTIwY3VycnklMjBib3dsfGVufDB8MHx8fDE3OTYxNDA3MTl8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@joanna_stolowicz?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 418,
