@@ -87,9 +87,11 @@
   "image": {
     "file": "beef-celeriac-mash.webp",
     "alt": "Beef with celeriac mash served for dinner",
-    "credit": "Robert Loescher via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salisbury_steak_with_mushrooms_and_mashed_potatoes.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Orkun Orcan on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1676300185292-e23bb3db50fa?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8c3RlYWslMjBtYXNoZWQlMjBwb3RhdG9lcyUyMHBsYXRlfGVufDF8MHx8fDE3OTYxNzAzOTd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@orkunorcan?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 403,

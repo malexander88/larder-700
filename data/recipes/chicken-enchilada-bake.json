@@ -100,9 +100,11 @@
   "image": {
     "file": "chicken-enchilada-bake.webp",
     "alt": "Chicken enchilada bake",
-    "credit": "Prayitno / Thank you for (12 millions +) view from Los Angeles via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Enchilada_(15891630965).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Aleksandra Gencheva on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1674135529596-cb1f707d231d?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8Y2hpY2tlbiUyMGVuY2hpbGFkYSUyMGNhc3Nlcm9sZXxlbnwxfDB8fHwxNzk2MTY2ODEyfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@inmykitchen_bg?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 431,

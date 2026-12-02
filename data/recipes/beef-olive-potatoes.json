@@ -84,9 +84,11 @@
   "image": {
     "file": "beef-olive-potatoes.webp",
     "alt": "Beef stew with potatoes",
-    "credit": "Andrea Nguyen via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claypot_beef_stew_with_potatoes_and_mushrooms.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Jametlene Reskp on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1645563838635-5dcb448d1065?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8YmVlZiUyMHN0ZXclMjBwb3RhdG9lcyUyMG9saXZlc3xlbnwxfDB8fHwxNzk2MTcwMzk4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@reskp?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 422,

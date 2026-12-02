@@ -109,9 +109,11 @@
   "image": {
     "file": "beef-yoghurt-stroganoff.webp",
     "alt": "Beef stroganoff with mushrooms in a creamy sauce",
-    "credit": "Pittaya Sroilong via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_Stroganoff-01.jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Correen on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1644592219048-5c070fd3c91c?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8YmVlZiUyMHN0cm9nYW5vZmYlMjBwbGF0ZXxlbnwxfDB8fHwxNzk2MTcwNDAwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@correenwa03?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 467,

@@ -131,9 +131,11 @@
   "image": {
     "file": "chicken-shawarma-bowl.webp",
     "alt": "Spiced chicken shawarma with salad and flatbread",
-    "credit": "User:CrunchySkies via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Shwarama_plate.jpeg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by mohanad karawanchy on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1670165088604-5a39f5c1be51?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8Y2hpY2tlbiUyMHNoYXdhcm1hJTIwcmljZSUyMGJvd2x8ZW58MXwwfHx8MTc5NjE2MzE0NHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@flash_studio?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 553,

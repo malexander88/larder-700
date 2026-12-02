@@ -100,9 +100,11 @@
   "image": {
     "file": "beef-coconut-greens.webp",
     "alt": "Beef and coconut greens served for dinner",
-    "credit": "Takeaway via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_beef_curry_Chiang_Mai.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Luna Wang on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1657812454225-96604351a83a?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8YmVlZiUyMGN1cnJ5JTIwZ3JlZW5zJTIwcmljZXxlbnwxfDB8fHwxNzk2MTcwMzk4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@lunawangjl?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 420,

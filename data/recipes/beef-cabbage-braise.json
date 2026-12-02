@@ -95,9 +95,11 @@
   "image": {
     "file": "beef-cabbage-braise.webp",
     "alt": "Beef and cabbage braise",
-    "credit": "Willis Lam via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andronico%27s_Corned_Beef_and_Cabbage_w_potato_and_cabbage_(39056595210).jpg",
-    "license": "CC BY-SA 2.0"
+    "credit": "Photo by Charles Chen on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1788141485442-f0d4ce4dca2e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8YmVlZiUyMGFuZCUyMGNhYmJhZ2UlMjBzdGV3fGVufDF8MHx8fDE3OTYxNjY4MDJ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@color0911?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 442,

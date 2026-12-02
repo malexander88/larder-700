@@ -97,9 +97,11 @@
   "image": {
     "file": "beef-cottage-pie.webp",
     "alt": "Cottage pie with minced beef, mashed potato and peas",
-    "credit": "Simon Speed via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ShepherdsPieAndPeas.JPG",
-    "license": "CC0"
+    "credit": "Photo by The Fry Family Food Co. on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1696935257293-9ec4f03074a1?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8Y290dGFnZSUyMHBpZSUyMG1pbmNlZCUyMGJlZWYlMjBtYXNoZWQlMjBwb3RhdG98ZW58MXwwfHx8MTc5NjE1OTUwNXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@fryfamilyfoodco?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 447,

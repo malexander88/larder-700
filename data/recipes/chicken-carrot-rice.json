@@ -86,9 +86,11 @@
   "image": {
     "file": "chicken-carrot-rice.webp",
     "alt": "Chicken fried rice",
-    "credit": "Vee Satayamas from Bangkok via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_chicken_(17234644521).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Christopher Alvarenga on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGZyaWVkJTIwcmljZXxlbnwxfDB8fHwxNzk2MTcwNDA0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@krizphoto?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 429,
