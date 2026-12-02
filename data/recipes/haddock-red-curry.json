@@ -91,9 +91,11 @@
   "image": {
     "file": "haddock-red-curry.webp",
     "alt": "Haddock red curry served for dinner",
-    "credit": "Mathew Jibin via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spicy_Red_Fish_Curry.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Lampos Aritonang on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1626508035297-0cd27c397d67?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8cmVkJTIwZmlzaCUyMGN1cnJ5fGVufDF8MHx8fDE3OTYxNzcxNzF8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@lamposaritonang?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 446,
