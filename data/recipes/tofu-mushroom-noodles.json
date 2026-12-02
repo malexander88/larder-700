@@ -94,11 +94,9 @@
   "image": {
     "file": "tofu-mushroom-noodles.webp",
     "alt": "Tofu and mushroom noodles, plated for dinner",
-    "credit": "Photo by Charles Chen on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1727867183185-487c545c92c9?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8dG9mdSUyMG11c2hyb29tJTIwbm9vZGxlc3xlbnwwfDB8fHwxNzk2MTM3MDUwfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@color0911?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Ella Olsson from Stockholm, Sweden via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Easy_vegan_pho_(48839662497).jpg",
+    "license": "CC BY 2.0"
   },
   "statedPerServing": {
     "calories": 457,

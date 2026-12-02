@@ -89,11 +89,9 @@
   "image": {
     "file": "tuna-bean-salsa.webp",
     "alt": "Tuna black bean salsa bowl, plated for dinner",
-    "credit": "Photo by You Le on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1670816978291-a5cf23d87968?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8dHVuYSUyMGJlYW4lMjBib3dsfGVufDB8MHx8fDE3OTYxNDA3MTZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@le_y0u?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Daderot via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuna_in_kimchi_sauce,_green_olives,_and_black_beans_on_sticky_rice,_with_black_pepper_-_Massachusetts.jpg",
+    "license": "CC0"
   },
   "statedPerServing": {
     "calories": 443,
