@@ -79,11 +79,9 @@
   "image": {
     "file": "pea-dill-frittata.webp",
     "alt": "Pea and dill frittata served for dinner",
-    "credit": "Photo by Carlos Perales on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1607877200978-3cab430e00cd?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8N3x8cGVhJTIwaGVyYiUyMGZyaXR0YXRhfGVufDF8MHx8fDE3OTYxNTY0MDd8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@karloswayne?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Entheta via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omelett1b.JPG",
+    "license": "CC BY-SA 3.0"
   },
   "statedPerServing": {
     "calories": 375,
