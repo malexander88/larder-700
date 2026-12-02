@@ -112,11 +112,9 @@
   "image": {
     "file": "teriyaki-salmon-bowl.webp",
     "alt": "Teriyaki salmon rice bowl, plated for dinner",
-    "credit": "Photo by Jonathan Majam on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1771384552858-feb0574f958d?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8dGVyaXlha2klMjBzYWxtb24lMjByaWNlfGVufDB8MHx8fDE3OTYxMzcwNDR8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@jon__kelvin?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "o.tacke via Flickr",
+    "sourceUrl": "https://www.flickr.com/photos/89882948@N05/51588195066",
+    "license": "CC0 1.0"
   },
   "statedPerServing": {
     "calories": 546,

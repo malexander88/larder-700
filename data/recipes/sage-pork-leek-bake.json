@@ -89,11 +89,9 @@
   "image": {
     "file": "sage-pork-leek-bake.webp",
     "alt": "Sage pork baked with leeks, plated for dinner",
-    "credit": "Photo by Gennady Zakharin on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1741560591088-505db91cd105?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8cG9yayUyMGxlZWslMjBiYWtlfGVufDF8MHx8fDE3OTYxMTY0ODV8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@gennady107?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Benreis via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lauchbraten_Drei_Linden_Tröbersdorf.jpg",
+    "license": "CC BY 3.0"
   },
   "statedPerServing": {
     "calories": 434,
