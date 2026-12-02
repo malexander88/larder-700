@@ -97,11 +97,9 @@
   "image": {
     "file": "lentil-cauli-dal.webp",
     "alt": "Cauliflower and lentil dal served for dinner",
-    "credit": "Photo by Kashish Lamba on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1676976196632-d0f4be7af574?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8Y2F1bGlmbG93ZXIlMjBsZW50aWwlMjBkYWx8ZW58MXwwfHx8MTc5NjE1NjQwNXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@drunkenchimp?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "AnsLibFan via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Bihari_Meal_with_Tomato_Chokha,_Karela_Chokha,_Dal,_Rice_and_Aloo_Gobhi_Bhujia.jpg",
+    "license": "CC BY-SA 4.0"
   },
   "statedPerServing": {
     "calories": 389,

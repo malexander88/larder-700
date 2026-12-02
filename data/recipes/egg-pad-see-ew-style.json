@@ -86,11 +86,9 @@
   "image": {
     "file": "egg-pad-see-ew-style.webp",
     "alt": "Egg and greens noodle stir-fry, plated for dinner",
-    "credit": "Photo by Orijit Chatterjee on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1585032226651-759b368d7246?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8c3RpciUyMGZyaWVkJTIwbm9vZGxlc3xlbnwwfDB8fHwxNzk2MTIwMTk4fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@orijit57?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Ser Amantio di Nicolao via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_pad_see_ew_at_Rice_and_Noodles_Thai_Restaurant,_Franconia.jpg",
+    "license": "CC0"
   },
   "statedPerServing": {
     "calories": 434,

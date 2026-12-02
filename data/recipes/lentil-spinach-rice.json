@@ -103,11 +103,9 @@
   "image": {
     "file": "lentil-spinach-rice.webp",
     "alt": "Spinach dal with brown-style rice, plated for dinner",
-    "credit": "Photo by Zoshua Colah on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1788603092417-a01e665e0ab2?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8ZGFsJTIwcmljZSUyMHNwaW5hY2h8ZW58MHwwfHx8MTc5NjEyOTI4OXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@zoshuacolah?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Ammasai24 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sai_Bhaji_Bhuga_chawar.jpg",
+    "license": "CC BY-SA 4.0"
   },
   "statedPerServing": {
     "calories": 440,

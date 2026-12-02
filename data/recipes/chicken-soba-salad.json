@@ -83,11 +83,9 @@
   "image": {
     "file": "chicken-soba-salad.webp",
     "alt": "Chicken soba salad, plated for dinner",
-    "credit": "Photo by Gina's Auckland on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1724116380714-adc7dc28eeff?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHNvYmElMjBzYWxhZHxlbnwxfDB8fHwxNzk2MTIwMTU3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@ginasauckland?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Alpha from Melbourne, Australia via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_-_Buto_syoga_yaki,_Cold_Buckwheat_Noodle_Salad_with_Soy_Dressing,_Chicken_Katsu_-_Izakaya_Hachibeh_AUD12_(4010627757).jpg",
+    "license": "CC BY-SA 2.0"
   },
   "statedPerServing": {
     "calories": 450,

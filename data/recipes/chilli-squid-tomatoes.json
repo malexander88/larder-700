@@ -90,11 +90,9 @@
   "image": {
     "file": "chilli-squid-tomatoes.webp",
     "alt": "Chilli squid with cherry tomatoes",
-    "credit": "Photo by Tobias Nii Kwatei Quartey on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1571642704982-a7ee39dff84c?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8Y2hpbGklMjBzcXVpZHxlbnwwfDB8fHwxNzk2MTQwNzI0fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@kingtobie?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Alpha from Melbourne, Australia via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meng_Hui's_Baked_squid_stuffed_with_rice_and_pinenuts_in_tomato_sauce_(2448208587).jpg",
+    "license": "CC BY-SA 2.0"
   },
   "statedPerServing": {
     "calories": 454,

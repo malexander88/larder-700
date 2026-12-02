@@ -92,9 +92,11 @@
   "image": {
     "file": "beef-pepper-kofta.webp",
     "alt": "Beef pepper kofta served for dinner",
-    "credit": "Ser Amantio di Nicolao via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_kofta_kebab_at_the_Folklife_Festival.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by Towfiqu barbhuiya on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1726947147359-65de4d245979?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8QmVlZiUyMHBlcHBlciUyMGtvZnRhfGVufDF8MHx8fDE3OTYxNzUxNjZ8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@towfiqu999999?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 439,

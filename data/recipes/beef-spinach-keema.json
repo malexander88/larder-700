@@ -102,11 +102,9 @@
   "image": {
     "file": "beef-spinach-keema.webp",
     "alt": "Beef and spinach keema, plated for dinner",
-    "credit": "Photo by Vishnu Vk on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1559203244-78de52adba0e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8aW5kaWFuJTIwbWluY2VkJTIwY3Vycnl8ZW58MXwwfHx8MTc5NjExMjMwNXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@iamtechvk?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "David Pursehouse from Kawasaki, Japan via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potato_&_spinach_with_keema_&_rice_(3303119035).jpg",
+    "license": "CC BY 2.0"
   },
   "statedPerServing": {
     "calories": 448,

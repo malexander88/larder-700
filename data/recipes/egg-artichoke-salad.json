@@ -88,11 +88,9 @@
   "image": {
     "file": "egg-artichoke-salad.webp",
     "alt": "Egg and artichoke salad, plated for dinner",
-    "credit": "Photo by Egidijus Bielskis on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1593898710828-935576df601d?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8ZWdnJTIwYXJ0aWNob2tlJTIwc2FsYWR8ZW58MXwwfHx8MTc5NjEyMDE2MHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@wizardwork?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "Ceci est un travail réalisé par les élèves de l'école primaire Riadh Zonef Mannouba au sein du concours WikiChallenge Ec via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ecole_primaire_Riadh_Zonef_Mannouba_WikiChallenge_2022_11.jpg",
+    "license": "CC BY-SA 4.0"
   },
   "statedPerServing": {
     "calories": 417,

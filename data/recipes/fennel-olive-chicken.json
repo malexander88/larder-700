@@ -95,11 +95,9 @@
   "image": {
     "file": "fennel-olive-chicken.webp",
     "alt": "Fennel and olive chicken bake, plated for dinner",
-    "credit": "Photo by Hybrid Storytellers on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1629236250234-70328e9d76b7?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Nnx8Y2hpY2tlbiUyMGZlbm5lbCUyMG9saXZlc3xlbnwxfDB8fHwxNzk2MTE2NDgzfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@hybridstorytellers?utm_source=low_cal_dinners&utm_medium=referral"
+    "credit": "jeffreyw via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroccan_Chicken_with_Olives_and_Preserved_Lemon_(14572930969).jpg",
+    "license": "CC BY 2.0"
   },
   "statedPerServing": {
     "calories": 445,
