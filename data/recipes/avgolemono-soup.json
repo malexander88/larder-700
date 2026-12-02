@@ -1,0 +1,114 @@
+{
+  "slug": "avgolemono-soup",
+  "title": "Avgolemono chicken soup",
+  "summary": "A Greek chicken and orzo soup sharpened with egg and lemon, thickened in the pot rather than with cream.",
+  "cuisine": "Mediterranean",
+  "protein": "chicken",
+  "dietary": [
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 280,
+      "prepNote": "cut into strips"
+    },
+    {
+      "nutritionId": "orzo-dry",
+      "grams": 80
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 100,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 40
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "stock-chicken-gf",
+      "grams": 10
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 650
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soften the onion in the oil with a pinch of salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the chicken, stock cube and water. Simmer until the chicken is just cooked, then lift it out and cut it into pieces.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Return the broth to a boil, rain in the orzo and cook until the pasta is tender. Turn the heat right down.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Beat the eggs with the lemon juice. Slowly whisk in a ladle of hot broth, then pour that back into the pan off the heat, stirring, until the soup turns silky. Add the chicken, parsley and pepper.",
+      "tip": "If the soup boils after the egg goes in, it will curdle. Keep it below a simmer.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "avgolemono-soup.webp",
+    "alt": "A bowl of creamy avgolemono soup with lemon and herbs",
+    "credit": "robin.norwood via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avgolemono_soup.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 419,
+    "protein": 44.4,
+    "carbs": 34.5,
+    "fat": 11.4,
+    "fibre": 2.1
+  }
+}

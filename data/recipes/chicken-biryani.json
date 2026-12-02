@@ -1,0 +1,127 @@
+{
+  "slug": "chicken-biryani",
+  "title": "Chicken biryani",
+  "summary": "Chicken and rice cooked together with yoghurt, peas and warm spice, a one-pot biryani rather than a banquet version.",
+  "cuisine": "Indian",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-thigh-raw",
+      "grams": 300,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 120,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 70
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 110,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 70
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 2
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cinnamon",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 230
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Mix the chicken with the yoghurt, garlic, ginger, turmeric, garam masala and a pinch of salt. Leave it while you start the onion.",
+      "tip": "Even ten minutes in the yoghurt changes the texture of the meat."
+    },
+    {
+      "minutes": 10,
+      "instruction": "Fry the onion in the oil with the cinnamon until it is properly brown.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the chicken and its marinade and cook until the outside has lost its raw colour.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 16,
+      "instruction": "Stir in the rice, peas and water. Cover tightly and cook on a low heat until the rice has absorbed the liquid and the chicken is cooked through. Rest for two minutes and finish with coriander.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "chicken-biryani.webp",
+    "alt": "Chicken biryani with rice, egg and herbs",
+    "credit": "G4GTi via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/41634028@N07/54156361187",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 541,
+    "protein": 41.3,
+    "carbs": 60.4,
+    "fat": 14.8,
+    "fibre": 4
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "egyptian-koshari",
+  "title": "Egyptian koshari",
+  "summary": "Rice, lentils, chickpeas and a little broken pasta under a spiced tomato sauce, with crisp onions on top.",
+  "cuisine": "Middle Eastern",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "dairy-free"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Two saucepans"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "green-lentils-canned",
+      "grams": 200,
+      "prepNote": "drained"
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 160,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 50,
+      "prepNote": "broken into short pieces"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 280
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 160,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 14
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Simmer the rice in the water with a pinch of salt, covered, until just tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "In a second pan, boil the broken pasta until tender, then drain it.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Fry the onion in the oil until deep brown and crisp at the edges. Lift half of it out. Add garlic, cumin and chilli to the pan, then the tomatoes, and simmer to a thick sauce.",
+      "tip": "The onions need colour. Pale onions will not taste of koshari.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fold the rice, pasta, lentils and chickpeas together. Spoon over the tomato sauce and the reserved onions.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "egyptian-koshari.webp",
+    "alt": "A plate of koshari with tomato sauce and chickpeas",
+    "credit": "Basma via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 570,
+    "protein": 24,
+    "carbs": 94.1,
+    "fat": 11,
+    "fibre": 14.1
+  }
+}

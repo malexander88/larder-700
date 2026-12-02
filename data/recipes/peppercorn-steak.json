@@ -1,0 +1,106 @@
+{
+  "slug": "peppercorn-steak",
+  "title": "Peppercorn steak with roast potatoes",
+  "summary": "Pan-fried steak with a yoghurt and peppercorn sauce, beside potatoes roasted in a hot fan oven.",
+  "cuisine": "British",
+  "protein": "beef",
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-steak",
+      "grams": 280,
+      "prepNote": "two thin steaks"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 460,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 70
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 2,
+      "prepNote": "crushed"
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 12
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 4,
+      "prepNote": "crushed"
+    },
+    {
+      "nutritionId": "watercress",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the fan oven to 200°C. Toss the potatoes with half the oil and a pinch of salt in the tin.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 22,
+      "instruction": "Roast the potatoes, turning them once, until they are brown and tender.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 8,
+      "instruction": "Season the steaks with salt and half the pepper. Sear them in the rest of the oil, then set them aside. Fry the mushrooms and garlic in the same pan.",
+      "tip": "Take the steak off a minute before you think it is done; it keeps cooking while you make the sauce.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Take the pan off the heat, stir in the yoghurt and the remaining pepper, and loosen it with a spoon of water if it is stiff. Slice the steak and serve with the potatoes, mushrooms and watercress.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "peppercorn-steak.webp",
+    "alt": "Peppercorn steak with potatoes on a plate",
+    "credit": "jeffreyw via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peppercorn_steak_(14507481790).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 445,
+    "protein": 42.1,
+    "carbs": 38.7,
+    "fat": 13.4,
+    "fibre": 4.5
+  }
+}

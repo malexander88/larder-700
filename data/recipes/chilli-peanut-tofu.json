@@ -1,0 +1,131 @@
+{
+  "slug": "chilli-peanut-tofu",
+  "title": "Chilli peanut tofu",
+  "summary": "Firm tofu seared and tossed with peanuts, pepper and a chilli vinegar glaze.",
+  "cuisine": "Chinese",
+  "protein": "tofu",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 15,
+  "equipment": [
+    {
+      "name": "Large frying pan or wok"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Saucepan",
+      "notes": "for the rice or noodles"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 320,
+      "prepNote": "cubed and patted dry"
+    },
+    {
+      "nutritionId": "peanuts",
+      "grams": 20
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 120,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 16
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 12
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 24,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 6,
+      "prepNote": "torn"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 230
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice, then simmer it in the water with a pinch of salt, covered, until the grains are tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Sear the tofu in half the oil until the faces are golden. Lift it out.",
+      "tip": "Leave the cubes alone until they release from the pan. Moving them early tears the crust.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Fry the pepper, garlic, ginger and chilli in the rest of the oil.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Return the tofu with the peanuts, tamari, vinegar and spring onion. Toss, then finish with basil and serve over the rice.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "chilli-peanut-tofu.webp",
+    "alt": "Crisp tofu in a chilli sauce",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crispy_Tofu_-_Stir_Fry_by_CK_2025-04-06.jpg",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 497,
+    "protein": 28.3,
+    "carbs": 49.4,
+    "fat": 20.6,
+    "fibre": 3.9
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "honey-roast-pork",
+  "title": "Honey roast pork with pak choi",
+  "summary": "Pork fillet roasted in a honey, tamari and five-spice glaze, with pak choi and rice.",
+  "cuisine": "Chinese",
+  "protein": "pork",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 37,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Saucepan"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 340,
+      "prepNote": "left in two pieces"
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 220,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "honey",
+      "grams": 16
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 20
+    },
+    {
+      "nutritionId": "five-spice",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 10
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 4
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the fan oven to 190°C. Mix the honey, tamari, five-spice, garlic, ginger and vinegar.",
+      "temperatureC": 190
+    },
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice, then simmer it in the water with a pinch of salt, covered, until the grains are tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 20,
+      "instruction": "Put the pork in the tin, brush with half the glaze and roast until cooked through, brushing once more halfway.",
+      "tip": "Pork fillet is lean. Pull it at just cooked and let it rest so it stays juicy.",
+      "temperatureC": 190
+    },
+    {
+      "minutes": 5,
+      "instruction": "Stir-fry the pak choi in the sesame oil with a pinch of salt and a spoon of the remaining glaze. Slice the pork and serve with the greens and rice.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "honey-roast-pork.webp",
+    "alt": "Char siu pork with rice and greens",
+    "credit": "Ceeseven via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_Belly_Char_Siu_with_Rice.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 470,
+    "protein": 44.6,
+    "carbs": 53.2,
+    "fat": 8.6,
+    "fibre": 2
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "prawn-tom-yum",
+  "title": "Prawn tom yum noodle soup",
+  "summary": "A hot and sour prawn soup with mushrooms, tomato and rice noodles, sharpened with lime and fish sauce.",
+  "cuisine": "Thai",
+  "protein": "seafood",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 16,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 340,
+      "prepNote": "peeled"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 140
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 140,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 120,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 25
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 12,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "fish-sauce",
+      "grams": 16
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 650
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soak the rice noodles in boiling water until they bend, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Simmer the water, stock cube, ginger, chilli and mushrooms.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the prawns and tomatoes and cook until the prawns are pink.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Take the pan off the heat. Stir in the fish sauce, lime juice and coriander. Divide the noodles between bowls and ladle the soup over.",
+      "tip": "Lime and fish sauce go in off the heat so they stay sharp.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "prawn-tom-yum.webp",
+    "alt": "A bowl of tom yum soup with prawns",
+    "credit": "Unknown via rawpixel",
+    "sourceUrl": "https://www.rawpixel.com/image/5905843/photo-image-background-public-domain-food",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 428,
+    "protein": 36.3,
+    "carbs": 65.9,
+    "fat": 2.3,
+    "fibre": 2.6
+  }
+}

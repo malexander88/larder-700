@@ -1,0 +1,119 @@
+{
+  "slug": "ginger-tofu-broth",
+  "title": "Crisp tofu in ginger broth",
+  "summary": "Tofu fried until the edges crisp, then sat in a light ginger and tamari broth with pak choi.",
+  "cuisine": "Japanese",
+  "protein": "tofu",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 320,
+      "prepNote": "cubed and patted dry"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 90
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 200,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 14,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 18
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 10
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "cornflour",
+      "grams": 10
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 650
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Pat the tofu dry and dust it with the cornflour.",
+      "tip": "The drier the tofu, the better the crust."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Fry the tofu in the sesame oil until the edges are golden. Lift it out.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Simmer the water, stock cube, ginger, tamari and vinegar, then add the rice noodles and cook until they are tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the pak choi and cook until the stems are tender. Return the tofu and spring onion and serve in deep bowls.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "ginger-tofu-broth.webp",
+    "alt": "Agedashi tofu in a light broth",
+    "credit": "LingLass via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agedashi_Tofu.jpg",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 443,
+    "protein": 25.7,
+    "carbs": 49,
+    "fat": 16,
+    "fibre": 2.8
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "herb-beef-stew",
+  "title": "Beef and kidney bean herb stew",
+  "summary": "Stewing beef simmered with kidney beans, spinach and a heavy handful of parsley, in the spirit of a herb khoresh.",
+  "cuisine": "Middle Eastern",
+  "protein": "beef",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 42,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-stewing-lean",
+      "grams": 360,
+      "prepNote": "cut into cubes"
+    },
+    {
+      "nutritionId": "kidney-beans-canned",
+      "grams": 220,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 120,
+      "prepNote": "roughly chopped"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 20,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 20
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 350
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Season the beef and brown it in the oil. Lift it out and soften the onion in the same pan with the turmeric.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Return the beef, add the water and a pinch of salt, cover, and bring to a simmer.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 30,
+      "instruction": "Cook until the beef is tender. Stir in the beans and parsley and simmer for a few minutes more.",
+      "tip": "If the pan looks dry, add a splash of water. The stew should be spoonable, not a paste.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fold in the spinach and lime juice and cook until the leaves wilt. Grind over the pepper and serve.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "herb-beef-stew.webp",
+    "alt": "A bowl of herb and bean beef stew",
+    "credit": "Amin Majidi via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghormeh_Sabzi.JPG",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 433,
+    "protein": 51.8,
+    "carbs": 24.9,
+    "fat": 14,
+    "fibre": 9.4
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "garlic-prawn-potatoes",
+  "title": "Garlic prawns with lemon potatoes",
+  "summary": "Prawns cooked quickly with garlic and chilli, beside boiled new potatoes and a lemon dressing.",
+  "cuisine": "Mediterranean",
+  "protein": "seafood",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 14,
+  "cookMinutes": 10,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 380,
+      "prepNote": "peeled"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 520,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 14,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 20
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 16
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "rocket",
+      "grams": 30
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 14,
+      "instruction": "Boil the potatoes in salted water until tender, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the hot potatoes with a teaspoon of the oil, half the lemon juice and a pinch of salt."
+    },
+    {
+      "minutes": 5,
+      "instruction": "Warm the rest of the oil and fry the garlic and chilli until the garlic is pale gold. Add the prawns and cook until they turn pink.",
+      "tip": "Garlic burns and turns bitter in seconds. Have the prawns ready before the garlic goes in.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Add the remaining lemon juice and parsley. Serve the prawns over the potatoes with the rocket alongside.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "garlic-prawn-potatoes.webp",
+    "alt": "Garlic prawns cooking in olive oil",
+    "credit": "Juan Emilio Prades Bel via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gambas_al_ajillo,_2024.jpg",
+    "license": "CC BY 4.0"
+  },
+  "statedPerServing": {
+    "calories": 413,
+    "protein": 38.6,
+    "carbs": 43.3,
+    "fat": 9.5,
+    "fibre": 4.5
+  }
+}

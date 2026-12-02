@@ -1,0 +1,127 @@
+{
+  "slug": "beef-massaman",
+  "title": "Beef massaman curry",
+  "summary": "A mild beef and potato curry with coconut, cinnamon and a few peanuts, cooked until the beef is soft.",
+  "cuisine": "Thai",
+  "protein": "beef",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 42,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-stewing-lean",
+      "grams": 280,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 280,
+      "prepNote": "chunked"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 90,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 180
+    },
+    {
+      "nutritionId": "peanuts",
+      "grams": 16
+    },
+    {
+      "nutritionId": "cinnamon",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Brown the beef in the oil and set it aside. Soften the onion in the same pan.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the ginger, cumin, turmeric and cinnamon.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 35,
+      "instruction": "Return the beef with the coconut milk, tamari, water and salt. Cover and simmer until the beef is nearly tender, then add the potatoes and cook until both are soft.",
+      "tip": "Stewing beef needs the long simmer. Boiling it hard makes it tight.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the peanuts and lime juice and serve.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "beef-massaman.webp",
+    "alt": "Beef massaman curry served with rice",
+    "credit": "Vee Satayamas via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_Massaman_curry_with_brown_rice.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 452,
+    "protein": 37.8,
+    "carbs": 29.7,
+    "fat": 20.2,
+    "fibre": 4.2
+  }
+}

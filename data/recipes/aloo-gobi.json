@@ -1,0 +1,131 @@
+{
+  "slug": "aloo-gobi",
+  "title": "Aloo gobi with chickpeas",
+  "summary": "Cauliflower and potato dry-fried with tomato and turmeric, with chickpeas so the curry stands as a dinner.",
+  "cuisine": "Indian",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 30,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cauliflower",
+      "grams": 360,
+      "prepNote": "small florets"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 400,
+      "prepNote": "cut into small chunks"
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 240,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 60
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 160
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 2
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "garam-masala",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Cut the cauliflower and potatoes into small even pieces. Slice the onion.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Warm the oil and fry the onion, then the garlic, ginger, turmeric and cumin, until the spices smell toasted.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 16,
+      "instruction": "Add the potatoes, cauliflower, tomatoes and salt. Cover and cook, stirring now and then, until both vegetables are tender.",
+      "tip": "If the pan dries, add a splash of water rather than more oil.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the chickpeas, peas and garam masala and heat through. Finish with coriander.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "aloo-gobi.webp",
+    "alt": "Aloo gobi with cauliflower and potato in a bowl",
+    "credit": "TabassumJawed via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Sabzi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 443,
+    "protein": 20.7,
+    "carbs": 69.2,
+    "fat": 9.4,
+    "fibre": 15.4
+  }
+}

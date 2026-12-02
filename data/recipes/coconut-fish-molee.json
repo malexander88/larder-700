@@ -1,0 +1,129 @@
+{
+  "slug": "coconut-fish-molee",
+  "title": "Coconut fish molee",
+  "summary": "A Keralan-style fish molee: cod poached in lightly spiced coconut milk with ginger and curry leaves.",
+  "cuisine": "Indian",
+  "protein": "fish",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 20,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cod-raw",
+      "grams": 340,
+      "prepNote": "cut into large pieces"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 200
+    },
+    {
+      "nutritionId": "green-pepper",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 12,
+      "prepNote": "cut into matchsticks"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "curry-leaves",
+      "grams": 1
+    },
+    {
+      "nutritionId": "mustard-seeds",
+      "grams": 1
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Simmer the rice in the water, covered, with a pinch of salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Warm the oil and fry the mustard seeds until they pop. Add the onion, ginger, garlic, curry leaves and turmeric.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Add the pepper and coconut milk and bring to a gentle simmer. Season with salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Lay in the cod and poach until it flakes. Finish with lime juice and serve over the rice.",
+      "tip": "Do not stir hard once the fish is in or it will fall apart.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "coconut-fish-molee.webp",
+    "alt": "Fish in a pale coconut curry",
+    "credit": "Paulbertthomas via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_Moilee.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 444,
+    "protein": 36.5,
+    "carbs": 49.1,
+    "fat": 11.4,
+    "fibre": 2.7
+  }
+}

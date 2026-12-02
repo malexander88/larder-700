@@ -1,0 +1,117 @@
+{
+  "slug": "lemon-chicken-capers",
+  "title": "Lemon chicken with capers",
+  "summary": "Thin chicken steaks in a lemon and caper pan sauce, with potatoes and green beans on the side.",
+  "cuisine": "Italian",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 14,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 340,
+      "prepNote": "cut into thin steaks"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 520,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "green-beans",
+      "grams": 180,
+      "prepNote": "trimmed"
+    },
+    {
+      "nutritionId": "capers",
+      "grams": 20,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 25
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 60
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 14,
+      "instruction": "Boil the potatoes in salted water until tender. Add the beans for the last four minutes, then drain both.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Season the chicken and sear it in the oil until just cooked through. Set it aside.",
+      "tip": "Chicken breast dries out if it is left to boil in the sauce, so brown it first and return it only to warm.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "In the same pan, soften the garlic, then add the capers, lemon juice and water. Let it bubble for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Return the chicken and its juices, scatter with parsley and pepper, and serve with the potatoes and beans.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "lemon-chicken-capers.webp",
+    "alt": "Chicken piccata with lemon and capers",
+    "credit": "Infrogmation of New Orleans via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_piccata_made_with_fresh_lemons_and_jarred_capers.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 444,
+    "protein": 46.5,
+    "carbs": 46.1,
+    "fat": 8.1,
+    "fibre": 7.2
+  }
+}

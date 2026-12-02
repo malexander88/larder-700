@@ -1,0 +1,119 @@
+{
+  "slug": "huevos-rancheros",
+  "title": "Huevos rancheros",
+  "summary": "Eggs cooked in a cumin tomato sauce, with black beans and warm corn tortillas.",
+  "cuisine": "Mexican",
+  "protein": "eggs",
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 18,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 110
+    },
+    {
+      "nutritionId": "black-beans-canned",
+      "grams": 220,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 250
+    },
+    {
+      "nutritionId": "red-onion",
+      "grams": 70,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soften the onion and garlic in the oil. Add the cumin and chilli.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Pour in the tomatoes and salt and simmer until the sauce thickens a little.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Make four gaps in the sauce and crack in the eggs. Cover and cook until the whites are set.",
+      "tip": "Spoon a little sauce over the whites if they are slow to set. Leave the yolks soft.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Warm the tortillas in a dry pan. Stir the beans through the edge of the sauce, or heat them alongside, and finish with coriander and lime.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "huevos-rancheros.webp",
+    "alt": "Huevos rancheros with egg, beans and salsa",
+    "credit": "Ruth and Dave via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/95142644@N00/51714368848",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 465,
+    "protein": 26.4,
+    "carbs": 52.1,
+    "fat": 16.8,
+    "fibre": 12.4
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "cod-green-curry",
+  "title": "Cod and aubergine green curry",
+  "summary": "Cod and aubergine in a coconut green curry, with rice. The paste is used by the spoon, not the jar.",
+  "cuisine": "Thai",
+  "protein": "fish",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cod-raw",
+      "grams": 320,
+      "prepNote": "cut into large pieces"
+    },
+    {
+      "nutritionId": "aubergine",
+      "grams": 200,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "green-curry-paste",
+      "grams": 18
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 180
+    },
+    {
+      "nutritionId": "mangetout",
+      "grams": 80
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 6,
+      "prepNote": "torn"
+    },
+    {
+      "nutritionId": "fish-sauce",
+      "grams": 10
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 240
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Simmer the rice in 220g of the water, covered.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Fry the curry paste in the oil for a minute, then add the aubergine and a splash of water and cook until it starts to soften.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour in the coconut milk and fish sauce and simmer.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 7,
+      "instruction": "Lay in the cod and mangetout and poach until the fish flakes. Finish with lime juice and basil and serve with the rice.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "cod-green-curry.webp",
+    "alt": "A bowl of green curry with aubergine",
+    "credit": "pelican via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/85936780@N00/8077053160",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 441,
+    "protein": 36.1,
+    "carbs": 48.2,
+    "fat": 11.6,
+    "fibre": 4.4
+  }
+}

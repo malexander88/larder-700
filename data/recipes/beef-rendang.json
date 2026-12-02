@@ -1,0 +1,133 @@
+{
+  "slug": "beef-rendang",
+  "title": "Coconut beef rendang",
+  "summary": "Beef simmered in spiced coconut milk until the sauce reduces and clings, with cabbage stirred in at the end.",
+  "cuisine": "Thai",
+  "protein": "beef",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 44,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-stewing-lean",
+      "grams": 300,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 200
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 160,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 90,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "coriander-ground",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cinnamon",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cayenne",
+      "grams": 1
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 320
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Brown the beef in the oil. Add the onion and cook until it softens.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the garlic, ginger, cumin, coriander, cinnamon and cayenne.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 35,
+      "instruction": "Add the coconut milk, 80g of the water and the salt. Cover and simmer until the beef is tender and the sauce has thickened. For the last twelve minutes, simmer the rice in the remaining water in a second pan.",
+      "tip": "Take the lid off for the last ten minutes if the sauce is still thin.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Stir in the cabbage and lime juice and cook until the cabbage wilts.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "beef-rendang.webp",
+    "alt": "A plate of dry beef rendang",
+    "credit": "Miansari66 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_Rendang..JPG",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 543,
+    "protein": 40.1,
+    "carbs": 55.7,
+    "fat": 17.8,
+    "fibre": 4.3
+  }
+}

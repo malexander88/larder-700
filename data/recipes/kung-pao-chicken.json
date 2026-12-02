@@ -1,0 +1,128 @@
+{
+  "slug": "kung-pao-chicken",
+  "title": "Kung pao chicken",
+  "summary": "Chicken stir-fried with peanuts, pepper and a sharp vinegar sauce, with rice. Chilli is present, not a handful of dried peppers.",
+  "cuisine": "Chinese",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 16,
+  "equipment": [
+    {
+      "name": "Large frying pan or wok"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Saucepan",
+      "notes": "for the rice or noodles"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "cut into cubes"
+    },
+    {
+      "nutritionId": "peanuts",
+      "grams": 22
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 130,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 40,
+      "prepNote": "cut into lengths"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 18
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 14
+    },
+    {
+      "nutritionId": "cornflour",
+      "grams": 5
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 260
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Simmer the rice in the water, covered, with a pinch of salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Toss the chicken with the cornflour and half the tamari. Mix the rest of the tamari with the vinegar and chilli.",
+      "tip": "The cornflour gives the sauce something to cling to."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Stir-fry the chicken in the sesame oil until it is just cooked. Add the pepper, garlic and ginger.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Pour in the sauce and peanuts and toss until the sauce glosses the chicken. Add the spring onion and serve over the rice.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "kung-pao-chicken.webp",
+    "alt": "Kung pao chicken with peanuts and rice",
+    "credit": "France1978 via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/51764518@N02/52631002852",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 492,
+    "protein": 43.7,
+    "carbs": 53.6,
+    "fat": 11.2,
+    "fibre": 3.5
+  }
+}

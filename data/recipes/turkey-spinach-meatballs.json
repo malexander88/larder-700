@@ -1,0 +1,123 @@
+{
+  "slug": "turkey-spinach-meatballs",
+  "title": "Turkey and spinach meatballs",
+  "summary": "Turkey mince meatballs with spinach, simmered in tomato and served on soft polenta.",
+  "cuisine": "Italian",
+  "protein": "turkey",
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 32,
+  "equipment": [
+    {
+      "name": "Frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Mixing bowl"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 300
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 50,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "passata",
+      "grams": 320
+    },
+    {
+      "nutritionId": "polenta",
+      "grams": 80
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "parmesan",
+      "grams": 16,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "basil",
+      "grams": 6,
+      "prepNote": "torn"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 1
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 400
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Mix the mince with the spinach, egg, onion, garlic, oregano and a pinch of salt. Roll into ten meatballs.",
+      "tip": "Wet hands stop the mixture sticking. Keep the balls loose so they stay tender."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Brown the meatballs in the oil, turning until they have colour on two sides. They will finish in the sauce.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 14,
+      "instruction": "Pour in the passata, cover, and simmer until the meatballs are cooked through. Stir in the basil and Parmesan.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Meanwhile whisk the polenta into the boiling water with a pinch of salt and cook, stirring, until it is thick. Spoon the meatballs and sauce over the polenta.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "turkey-spinach-meatballs.webp",
+    "alt": "Turkey meatballs in tomato sauce with pasta",
+    "credit": "sarahstierch via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/7633518@N08/52002115711",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 481,
+    "protein": 48.5,
+    "carbs": 43.3,
+    "fat": 12.7,
+    "fibre": 4.5
+  }
+}

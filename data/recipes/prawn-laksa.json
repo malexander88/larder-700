@@ -1,0 +1,121 @@
+{
+  "slug": "prawn-laksa",
+  "title": "Prawn and noodle laksa",
+  "summary": "Rice noodles and prawns in a coconut broth warmed with curry paste, with beansprouts and lime.",
+  "cuisine": "Thai",
+  "protein": "seafood",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 16,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 280,
+      "prepNote": "peeled"
+    },
+    {
+      "nutritionId": "rice-noodles-dry",
+      "grams": 130
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 200
+    },
+    {
+      "nutritionId": "red-curry-paste",
+      "grams": 16
+    },
+    {
+      "nutritionId": "beansprouts",
+      "grams": 80
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "fish-sauce",
+      "grams": 12
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 4
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 350
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soak the noodles in boiling water until tender, then drain.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Fry the curry paste in the oil for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Add the coconut milk, water, stock cube and pepper and simmer.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the prawns and cook until pink. Stir in the fish sauce and lime juice. Serve over the noodles with beansprouts and coriander.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "prawn-laksa.webp",
+    "alt": "A bowl of laksa with prawns",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_Cakes_with_Singapore_Laksa_Ramen_Soup_&_Grilled_Pork_Dumplings_-_Noodles_Soup,_Brighton.jpg",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 469,
+    "protein": 30.9,
+    "carbs": 62.2,
+    "fat": 10.9,
+    "fibre": 2.7
+  }
+}

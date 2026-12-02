@@ -1,0 +1,118 @@
+{
+  "slug": "salt-pepper-squid",
+  "title": "Salt and pepper squid",
+  "summary": "Squid dusted with cornflour and fried with chilli and spring onion, with a sharp lettuce salad.",
+  "cuisine": "Chinese",
+  "protein": "seafood",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 12,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "squid",
+      "grams": 340,
+      "prepNote": "patted dry"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "cornflour",
+      "grams": 18
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 40,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "little-gem",
+      "grams": 90,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 240
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice and simmer it in the water with a pinch of salt, covered. Pat the squid very dry and toss it with the cornflour, pepper and chilli.",
+      "tip": "Wet squid steams. Dry it properly or the coating will not crisp.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Toss the lettuce and cucumber with the lime juice."
+    },
+    {
+      "minutes": 6,
+      "instruction": "Heat the oil until it shimmers and fry the squid in two batches until the coating is pale gold.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Throw in the spring onion for the last few seconds. Serve the squid at once with the salad.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "salt-pepper-squid.webp",
+    "alt": "Plates of salt and pepper squid",
+    "credit": "MBC Foods from Australia via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MBC_Foods_Salt_&_Pepper_Yorke_Peninsula_Squid_(46228153022).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 433,
+    "protein": 32.6,
+    "carbs": 57.7,
+    "fat": 7.9,
+    "fibre": 2
+  }
+}

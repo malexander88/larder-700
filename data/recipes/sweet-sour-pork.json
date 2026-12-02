@@ -1,0 +1,124 @@
+{
+  "slug": "sweet-sour-pork",
+  "title": "Sweet and sour pork",
+  "summary": "Pork fillet with pineapple and pepper in a light vinegar and tomato sauce, not a deep-fried batter.",
+  "cuisine": "Chinese",
+  "protein": "pork",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 15,
+  "equipment": [
+    {
+      "name": "Large frying pan or wok"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Saucepan",
+      "notes": "for the rice or noodles"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 300,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "pineapple",
+      "grams": 150,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 120,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 20
+    },
+    {
+      "nutritionId": "tomato-puree",
+      "grams": 16
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 12
+    },
+    {
+      "nutritionId": "cornflour",
+      "grams": 6
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 280
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Simmer the rice in 220g of the water, covered.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir the vinegar, tomato purée, tamari, cornflour and the remaining water into a smooth sauce.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Stir-fry the pork in the sesame oil until just cooked. Add the onion, pepper and ginger.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Pour in the sauce and pineapple and simmer until the sauce turns glossy. Serve over the rice.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "sweet-sour-pork.webp",
+    "alt": "Sweet and sour pork in a glossy sauce",
+    "credit": "chooyutshing via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/25802865@N08/52735524715",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 479,
+    "protein": 39.3,
+    "carbs": 60.4,
+    "fat": 8.8,
+    "fibre": 3.8
+  }
+}

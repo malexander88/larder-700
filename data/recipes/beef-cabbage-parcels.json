@@ -1,0 +1,115 @@
+{
+  "slug": "beef-cabbage-parcels",
+  "title": "Beef mince cabbage parcels",
+  "summary": "Blanched cabbage leaves wrapped around beef mince and rice, braised in tomato until the parcels are tender.",
+  "cuisine": "British",
+  "protein": "beef",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 10,
+  "cookMinutes": 44,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "beef-mince-5",
+      "grams": 280
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 320,
+      "prepNote": "whole leaves separated"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 70,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 90,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 300
+    },
+    {
+      "nutritionId": "paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 10,
+      "instruction": "Cut the core out of the cabbage and peel off eight large leaves. Blanch them in boiling water for two minutes, then drain. Rinse the rice.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Brown the mince in the oil with the onion, paprika and a pinch of salt, breaking it up as it cooks. Stir in the raw rice and parsley.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Spoon the mince onto the leaves, fold in the sides and roll them up. Stir the tomatoes, stock cube and water together in the pan.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 28,
+      "instruction": "Pack the parcels into the sauce, cover, and simmer until the rice inside is tender and the leaves are silky.",
+      "tip": "Turn the parcels once so the tops do not dry out.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "beef-cabbage-parcels.webp",
+    "alt": "Cabbage rolls in tomato sauce on a plate",
+    "credit": "France1978 via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/51764518@N02/51581308594",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 435,
+    "protein": 36.8,
+    "carbs": 44.8,
+    "fat": 12.1,
+    "fibre": 6.7
+  }
+}

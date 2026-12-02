@@ -1,0 +1,115 @@
+{
+  "slug": "coronation-chicken",
+  "title": "Coronation chicken with rice",
+  "summary": "Poached chicken folded through a mango and yoghurt dressing, with rice so the salad is a full dinner rather than a side.",
+  "cuisine": "British",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 5,
+  "cookMinutes": 26,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "cut into thick strips"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 120,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "yoghurt-greek-0",
+      "grams": 110
+    },
+    {
+      "nutritionId": "mango",
+      "grams": 90,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "curry-powder",
+      "grams": 3
+    },
+    {
+      "nutritionId": "little-gem",
+      "grams": 100,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 280
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 5,
+      "instruction": "Rinse the rice. Stir the curry powder into the yoghurt with the lime juice, half the mango and a pinch of salt.",
+      "tip": "A small pan of yoghurt will split if it boils, so take it off the heat as soon as the spice smells fragrant.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Put the rice in a saucepan with the water and a pinch of salt. Bring to a simmer, cover, and cook until the grains are tender and the water has gone.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "In the same pan or a second one, cover the chicken with fresh water, add a pinch of salt, and simmer gently until the strips are cooked through with no pink in the middle.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Drain the chicken, cut it into bite-sized pieces and fold it through the yoghurt with the lettuce, spring onion, coriander and remaining mango. Serve with the rice."
+    }
+  ],
+  "image": {
+    "file": "coronation-chicken.webp",
+    "alt": "Coronation chicken salad on a plate",
+    "credit": "James F. Carter via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coronation_Chicken.jpg",
+    "license": "CC BY-SA 2.5"
+  },
+  "statedPerServing": {
+    "calories": 446,
+    "protein": 46.2,
+    "carbs": 57.7,
+    "fat": 3.2,
+    "fibre": 2.5
+  }
+}

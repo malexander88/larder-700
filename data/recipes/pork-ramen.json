@@ -1,0 +1,119 @@
+{
+  "slug": "pork-ramen",
+  "title": "Pork ramen with egg",
+  "summary": "A weeknight ramen: pork, pak choi and buckwheat noodles in a ginger broth, with a soft egg.",
+  "cuisine": "Japanese",
+  "protein": "pork",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 15,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 260,
+      "prepNote": "sliced thinly"
+    },
+    {
+      "nutritionId": "buckwheat-noodles",
+      "grams": 110
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 100
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 180,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 18
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Lower the eggs into simmering water and cook for seven minutes for a soft yolk. Cool them and peel.",
+      "tip": "Seven minutes from a simmer gives a set white and a jammy yolk.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "In a saucepan, simmer the water, stock cube, ginger, tamari and chilli.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Add the noodles. When they are nearly tender, add the pak choi and the pork and cook until the pork is just done.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Halve the eggs. Ladle the noodles and broth into bowls and top with egg, spring onion and a few drops of sesame oil.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "pork-ramen.webp",
+    "alt": "A bowl of shoyu ramen with pork and egg",
+    "credit": "Guilhem Vellut via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 468,
+    "protein": 44.4,
+    "carbs": 40.1,
+    "fat": 14.3,
+    "fibre": 3.7
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "pork-chow-mein",
+  "title": "Pork chow mein",
+  "summary": "Pork fillet tossed with buckwheat noodles, cabbage and beansprouts in a tamari dressing.",
+  "cuisine": "Chinese",
+  "protein": "pork",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 14,
+  "equipment": [
+    {
+      "name": "Large frying pan or wok"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Saucepan",
+      "notes": "for the rice or noodles"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-fillet-raw",
+      "grams": 280,
+      "prepNote": "sliced thinly"
+    },
+    {
+      "nutritionId": "buckwheat-noodles",
+      "grams": 110
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 140,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "beansprouts",
+      "grams": 100
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 60,
+      "prepNote": "cut into matchsticks"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 20
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Boil the noodles until tender, then drain and toss with a few drops of the oil so they do not stick.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Stir-fry the pork in the rest of the oil until it loses its pink colour. Set it aside.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Fry the cabbage, carrot, garlic and ginger until the cabbage wilts.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Return the pork and noodles with the beansprouts, tamari and spring onion. Toss until everything is hot and coated.",
+      "heat": "high hob"
+    }
+  ],
+  "image": {
+    "file": "pork-chow-mein.webp",
+    "alt": "A bowl of pork chow mein",
+    "credit": "Kim Siever via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/57873306@N00/51968282710",
+    "license": "CC0 1.0"
+  },
+  "statedPerServing": {
+    "calories": 436,
+    "protein": 41.5,
+    "carbs": 46.5,
+    "fat": 9.3,
+    "fibre": 6.2
+  }
+}

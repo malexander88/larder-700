@@ -1,0 +1,125 @@
+{
+  "slug": "chicken-katsu-curry",
+  "title": "Chicken katsu curry",
+  "summary": "Cornflour-crusted chicken with a mild vegetable curry sauce and rice.",
+  "cuisine": "Japanese",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Large frying pan or wok"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Saucepan",
+      "notes": "for the rice or noodles"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-breast-raw",
+      "grams": 300,
+      "prepNote": "sliced into steaks and patted dry"
+    },
+    {
+      "nutritionId": "cornflour",
+      "grams": 16
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 200,
+      "prepNote": "small chunks"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "curry-powder",
+      "grams": 4
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 50
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 10
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 12
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 420
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Simmer the rice in 220g of the water, covered.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Soften the onion in a teaspoon of oil. Add garlic, curry powder, potato, carrot, tamari, salt and the remaining water. Simmer until the potato is tender, then stir in the peas.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Dust the chicken with cornflour and salt. Fry it in the rest of the oil until both sides are crisp.",
+      "tip": "A thin coat of cornflour crisps. A thick coat turns gummy.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Slice the chicken and serve it beside the rice with the curry sauce spooned over.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "chicken-katsu-curry.webp",
+    "alt": "Chicken katsu curry with rice",
+    "credit": "Alpha from Melbourne, Australia via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curry-Katsu_with_rice_and_salad_-_Momotaro_AUD12_(3470404498).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 552,
+    "protein": 43.4,
+    "carbs": 73.8,
+    "fat": 9.1,
+    "fibre": 5.4
+  }
+}

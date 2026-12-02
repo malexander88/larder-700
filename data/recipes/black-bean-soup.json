@@ -1,0 +1,124 @@
+{
+  "slug": "black-bean-soup",
+  "title": "Black bean soup with avocado",
+  "summary": "A thick cumin-scented black bean soup, finished with lime and a little avocado.",
+  "cuisine": "Mexican",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 6,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "black-beans-canned",
+      "grams": 400,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "avocado",
+      "grams": 70,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 100
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 350
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Soften the onion and garlic in the oil with a pinch of salt, without letting them brown.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the cumin and smoked paprika and cook them for a minute until they smell warm.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Add the beans, stock cube, water and salt. Simmer, then mash about half the beans so the soup turns thick.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the lime juice and coriander. Warm the tortillas in a dry pan and serve the soup with avocado and a tortilla.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "black-bean-soup.webp",
+    "alt": "A bowl of black bean soup topped with cheese",
+    "credit": "The Marmot via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/38142119@N00/52622693392",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 448,
+    "protein": 20.7,
+    "carbs": 61.8,
+    "fat": 13,
+    "fibre": 19.6
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "lentil-harira",
+  "title": "Chickpea and lentil harira",
+  "summary": "A Moroccan-style soup of red lentils and chickpeas, scented with cinnamon and finished with lemon and coriander.",
+  "cuisine": "Middle Eastern",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 27,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "red-lentils-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 200,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 50,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 250
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "celery",
+      "grams": 70,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 15,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cinnamon",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 20
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Soften the onion and celery in the oil with a pinch of salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the cumin, turmeric and cinnamon and cook until they smell warm.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 18,
+      "instruction": "Add the lentils, rice, tomatoes, stock cube and water. Simmer until the lentils have collapsed and the rice is tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Stir in the chickpeas, lemon juice and coriander. Simmer for a few minutes and taste for salt before serving.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "lentil-harira.webp",
+    "alt": "A bowl of harira with lentils and tomato",
+    "credit": "Miansari66 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harira..JPG",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 466,
+    "protein": 24.5,
+    "carbs": 73.5,
+    "fat": 8.2,
+    "fibre": 12.6
+  }
+}

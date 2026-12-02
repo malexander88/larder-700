@@ -1,0 +1,114 @@
+{
+  "slug": "leek-potato-soup",
+  "title": "Leek and potato soup with poached eggs",
+  "summary": "A quiet leek and potato soup finished with a poached egg in each bowl, so it eats like a dinner rather than a starter.",
+  "cuisine": "British",
+  "protein": "eggs",
+  "dietary": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 25,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "leek",
+      "grams": 220,
+      "prepNote": "sliced and rinsed"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 520,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 60,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 160
+    },
+    {
+      "nutritionId": "milk-semi",
+      "grams": 200
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 450
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice and rinse the leeks, and cut the potatoes into small chunks. Soften the onion and leek in the oil with a pinch of salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 16,
+      "instruction": "Add the potatoes, stock cube and water. Cover and simmer until the potatoes are falling apart at the edges.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the milk, parsley and pepper. Mash a few potatoes into the broth so it turns silky, and keep it at a bare simmer.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Crack the eggs into the gently simmering soup, cover, and poach until the whites are set. Ladle an egg into each bowl.",
+      "tip": "A simmer, not a boil, keeps the whites in one piece.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "leek-potato-soup.webp",
+    "alt": "Leek and potato soup in a pot",
+    "credit": "elizaraxi via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/65186679@N07/8077627917",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 428,
+    "protein": 21.2,
+    "carbs": 52.5,
+    "fat": 14.8,
+    "fibre": 6.9
+  }
+}

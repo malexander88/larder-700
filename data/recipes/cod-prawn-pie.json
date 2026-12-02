@@ -1,0 +1,109 @@
+{
+  "slug": "cod-prawn-pie",
+  "title": "Cod and prawn fish pie",
+  "summary": "Flaked cod and prawns in a thin parsley sauce, under a lid of crushed new potatoes rather than a buttery mash.",
+  "cuisine": "British",
+  "protein": "fish",
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 34,
+  "equipment": [
+    {
+      "name": "Baking dish"
+    },
+    {
+      "name": "Two saucepans"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cod-raw",
+      "grams": 300,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 140,
+      "prepNote": "peeled"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 520,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "milk-semi",
+      "grams": 180
+    },
+    {
+      "nutritionId": "cornflour",
+      "grams": 8
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 12,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the fan oven to 190°C. Boil the potatoes in salted water until tender, then drain and crush them with the oil and a pinch of salt.",
+      "tip": "Crush rather than mash so the topping stays in pieces and browns at the edges.",
+      "temperatureC": 190
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the milk in a saucepan. Shake the cornflour with a spoon of cold water, stir it in, and simmer until the sauce thickens. Add parsley, lemon juice, pepper and salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fold the cod and prawns through the sauce and pour it into the dish. The fish will finish cooking in the oven.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 22,
+      "instruction": "Spread the crushed potatoes over the filling and bake until the cod flakes and the prawns are pink.",
+      "temperatureC": 190
+    }
+  ],
+  "image": {
+    "file": "cod-prawn-pie.webp",
+    "alt": "A baked fish pie with a mashed potato topping",
+    "credit": "Conall from Downpatrick, Northern Ireland via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simple_fish_pie_-_Flickr_-_conall...jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 448,
+    "protein": 47.5,
+    "carbs": 48.1,
+    "fat": 7.4,
+    "fibre": 4.2
+  }
+}

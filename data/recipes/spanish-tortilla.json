@@ -1,0 +1,100 @@
+{
+  "slug": "spanish-tortilla",
+  "title": "Spanish potato tortilla",
+  "summary": "A thick potato and onion omelette, cooked slowly in olive oil and flipped, with parsley and a sharp salad of tomatoes.",
+  "cuisine": "Mediterranean",
+  "protein": "eggs",
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 28,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 280,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 420,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 140,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 140,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 16
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 6,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the potatoes and onion thinly. Beat the eggs with a pinch of salt and the parsley.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 16,
+      "instruction": "Warm the oil and cook the potatoes and onion gently, turning, until the potato is tender but not crisp.",
+      "tip": "Low and slow keeps the potato creamy. You are not making chips.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Drain off any obvious oil, mix the vegetables into the eggs, and return them to the pan. Cook until the underside is set and the top is still slightly soft.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Slide the tortilla onto a plate, invert it back into the pan and cook the other side. Rest for a minute and serve in wedges with the tomatoes.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "spanish-tortilla.webp",
+    "alt": "A Spanish potato tortilla cut open",
+    "credit": "Tamorlan via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tortilla_de_Patatas_(Corte_transversal).jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 459,
+    "protein": 23.3,
+    "carbs": 41.1,
+    "fat": 22.4,
+    "fibre": 5.3
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "chickpea-tabbouleh",
+  "title": "Chickpea tabbouleh",
+  "summary": "Parsley-heavy tabbouleh with chickpeas and a little bulgur, dressed with lemon. Herbs are the bulk of the bowl, not a garnish.",
+  "cuisine": "Mediterranean",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 18,
+  "equipment": [
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Kettle"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "bulgur",
+      "grams": 110
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 260,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 40,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 12,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 200,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 140,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 40,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 30
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 14
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 140
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Put the bulgur in a bowl, pour over boiling water and a pinch of salt, cover, and leave it to swell.",
+      "tip": "Use just enough water to cover. Too much and the grains go soggy."
+    },
+    {
+      "minutes": 10,
+      "instruction": "Chop the parsley, mint, tomatoes, cucumber and spring onion. Drain the chickpeas."
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fluff the bulgur with a fork. It should be tender and dry."
+    },
+    {
+      "minutes": 4,
+      "instruction": "Toss the bulgur with the chickpeas, herbs, vegetables, lemon juice and oil. Taste for salt and lemon before you serve it."
+    }
+  ],
+  "image": {
+    "file": "chickpea-tabbouleh.webp",
+    "alt": "A bowl of bulgur tabbouleh with chickpeas and tomato",
+    "credit": "pablo em via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/156111741@N07/53623210430",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 445,
+    "protein": 18.5,
+    "carbs": 67.2,
+    "fat": 11.4,
+    "fibre": 13.1
+  }
+}

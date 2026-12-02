@@ -1,0 +1,122 @@
+{
+  "slug": "masala-scrambled-eggs",
+  "title": "Masala scrambled eggs",
+  "summary": "Eggs scrambled with onion, pepper and tomato, the way a Parsi akoori is cooked: soft curds, not a dry omelette.",
+  "cuisine": "Indian",
+  "protein": "eggs",
+  "dietary": [
+    "vegetarian",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 4,
+  "cookMinutes": 13,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "egg-whole",
+      "grams": 280,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "green-pepper",
+      "grams": 90,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "cherry-tomatoes",
+      "grams": 140,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "pitta-wholemeal",
+      "grams": 130,
+      "prepNote": "warmed"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 4,
+      "instruction": "Beat the eggs with the turmeric and a pinch of salt. Dice the onion, pepper and tomatoes.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Soften the onion, pepper, ginger and chilli in the oil. Add the cumin and tomatoes and cook until the tomatoes slump.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Pour in the eggs and stir gently until they are just set, with the curds still soft.",
+      "tip": "Take the pan off the heat while the eggs still look slightly underdone. They finish as you plate them.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold through the coriander. Warm the pittas and serve the eggs with them.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "masala-scrambled-eggs.webp",
+    "alt": "Masala scrambled eggs in a pan",
+    "credit": "Vmalvjay via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mutta_Thoran(Scrambled_Egg_with_Spicy_Coconut_Masala)_01.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 453,
+    "protein": 25.2,
+    "carbs": 43.5,
+    "fat": 19.7,
+    "fibre": 6.6
+  }
+}

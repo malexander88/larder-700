@@ -1,0 +1,121 @@
+{
+  "slug": "prawn-cabbage-pancake",
+  "title": "Prawn and cabbage pancake",
+  "summary": "A thick savoury pancake in the spirit of okonomiyaki: cabbage, prawn and gram flour, cooked in a frying pan.",
+  "cuisine": "Japanese",
+  "protein": "seafood",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 16,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Mixing bowl"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "prawns-raw",
+      "grams": 220,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 240,
+      "prepNote": "very finely shredded"
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 160,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "chickpea-flour",
+      "grams": 55
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 40,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 3
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice and simmer it in the water with a pinch of salt, covered. Shred the cabbage very finely and chop the prawns. Mix the gram flour with the eggs, ginger, half the tamari and a pinch of salt, then fold in the cabbage, prawns and spring onion.",
+      "tip": "The batter should look like more cabbage than batter.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Heat half the oil in a frying pan and spread in half the mixture. Cook until the underside is brown and the top is setting.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Turn the pancake and cook the other side. Repeat with the remaining mixture and oil.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Brush with the rest of the tamari and scatter the sesame seeds. Cut into wedges.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "prawn-cabbage-pancake.webp",
+    "alt": "Okonomiyaki cooking in a pan with sauce",
+    "credit": "pelican via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/85936780@N00/51878733020",
+    "license": "CC BY-SA 2.0"
+  },
+  "statedPerServing": {
+    "calories": 514,
+    "protein": 40.6,
+    "carbs": 53.3,
+    "fat": 15.4,
+    "fibre": 6.9
+  }
+}

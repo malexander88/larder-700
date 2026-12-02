@@ -1,0 +1,121 @@
+{
+  "slug": "pork-dan-dan",
+  "title": "Pork dan dan noodles",
+  "summary": "Buckwheat noodles with a chilli pork topping and a spoon of tahini sauce, a lighter reading of dan dan.",
+  "cuisine": "Chinese",
+  "protein": "pork",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 15,
+  "equipment": [
+    {
+      "name": "Large frying pan or wok"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Saucepan",
+      "notes": "for the rice or noodles"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "pork-mince-5",
+      "grams": 240
+    },
+    {
+      "nutritionId": "buckwheat-noodles",
+      "grams": 120
+    },
+    {
+      "nutritionId": "tahini",
+      "grams": 16
+    },
+    {
+      "nutritionId": "pak-choi",
+      "grams": 150,
+      "prepNote": "halved"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 2
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 16
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 10
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 80
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Boil the noodles, adding the pak choi for the last minute. Drain and keep a cup of the cooking water.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir the tahini with the tamari, vinegar and water until it is a pourable sauce."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Fry the mince in the sesame oil with the garlic, ginger and chilli, breaking it up, until it is browned and cooked through.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the noodles with the sauce, spoon over the pork, and finish with spring onion. Loosen with cooking water if the noodles look dry.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "pork-dan-dan.webp",
+    "alt": "Dan dan noodles with a minced topping",
+    "credit": "Thank You (23 Millions+) views via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/34128007@N04/51391796708",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 458,
+    "protein": 36.3,
+    "carbs": 44,
+    "fat": 15.2,
+    "fibre": 4.3
+  }
+}

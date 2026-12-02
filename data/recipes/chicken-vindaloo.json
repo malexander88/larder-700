@@ -1,0 +1,127 @@
+{
+  "slug": "chicken-vindaloo",
+  "title": "Chicken vindaloo",
+  "summary": "Chicken thigh in a sharp, hot vinegar and paprika sauce, with rice to balance the heat.",
+  "cuisine": "Indian",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 36,
+  "equipment": [
+    {
+      "name": "Frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-thigh-raw",
+      "grams": 320,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 180
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 12,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 22
+    },
+    {
+      "nutritionId": "cayenne",
+      "grams": 1
+    },
+    {
+      "nutritionId": "paprika",
+      "grams": 3
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 260
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Stir the vinegar, cayenne, paprika, cumin, turmeric, garlic, ginger and salt into a paste and coat the chicken.",
+      "tip": "The vinegar is the point of vindaloo. Do not leave it out to make the sauce milder; use less cayenne instead."
+    },
+    {
+      "minutes": 12,
+      "instruction": "Simmer the rice in the water, covered, until tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Brown the onion in the oil, add the chicken and paste, and cook until the meat is sealed.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 16,
+      "instruction": "Pour in the tomatoes, cover, and simmer until the chicken is cooked through and the sauce has thickened. Serve with the rice.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "chicken-vindaloo.webp",
+    "alt": "Chicken vindaloo in a spicy sauce",
+    "credit": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my per via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuřecí_vindalú.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 505,
+    "protein": 38.7,
+    "carbs": 54.4,
+    "fat": 14.7,
+    "fibre": 3
+  }
+}

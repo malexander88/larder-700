@@ -1,0 +1,132 @@
+{
+  "slug": "turkey-kidney-chilli",
+  "title": "Turkey and kidney bean chilli",
+  "summary": "Turkey mince chilli with kidney beans and pepper, spiced with cumin and smoked paprika rather than a ready sauce.",
+  "cuisine": "Mexican",
+  "protein": "turkey",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 19,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "turkey-mince-raw",
+      "grams": 280
+    },
+    {
+      "nutritionId": "kidney-beans-canned",
+      "grams": 240,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 120,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 280
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "smoked-paprika",
+      "grams": 2
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 90,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 10
+    },
+    {
+      "nutritionId": "water",
+      "grams": 200
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Soften the onion and pepper in the oil with a pinch of salt. In a second pan, simmer the rice in the water, covered, until tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Add the mince and garlic and cook, breaking the mince up, until it is browned.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Stir in the cumin, paprika and chilli, then the tomatoes and salt. Simmer until the sauce looks thick.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Add the beans and heat through. Finish with lime juice and coriander.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "turkey-kidney-chilli.webp",
+    "alt": "A bowl of turkey chilli with beans",
+    "credit": "Sharon Chen from Austin, United States via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:One-Pot_Turkey_Chili_Mac-4_(32506162505).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 551,
+    "protein": 49.8,
+    "carbs": 68.6,
+    "fat": 8.5,
+    "fibre": 11.3
+  }
+}

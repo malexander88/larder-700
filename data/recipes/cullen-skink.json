@@ -1,0 +1,111 @@
+{
+  "slug": "cullen-skink",
+  "title": "Cullen skink",
+  "summary": "A smoked-haddock style chowder from the Moray Firth, made here with fresh haddock, potatoes and milk so it stays a light dinner.",
+  "cuisine": "British",
+  "protein": "fish",
+  "dietary": [
+    "gluten-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 25,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "haddock-raw",
+      "grams": 340,
+      "prepNote": "skinned and cut into pieces"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 460,
+      "prepNote": "scrubbed and cut into chunks"
+    },
+    {
+      "nutritionId": "leek",
+      "grams": 160,
+      "prepNote": "sliced and rinsed"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "milk-semi",
+      "grams": 320
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 150
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Slice the leek and onion and cut the potatoes into even chunks. Warm the oil in a saucepan and cook the onion and leek with a pinch of salt until soft but not coloured.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 14,
+      "instruction": "Add the potatoes, milk and water. Cover and simmer until a knife slips into the largest piece of potato.",
+      "tip": "Keep the milk at a murmur so it does not catch on the base.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Season the haddock and lay it on the potatoes. Cover again and cook until the fish turns opaque and flakes when pressed.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Break the haddock into large flakes, stir in the parsley and pepper, and taste the broth. Ladle into warm bowls with the potatoes left in generous pieces.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "cullen-skink.webp",
+    "alt": "A bowl of creamy cullen skink",
+    "credit": "Metukkalihis via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cullen_Skink.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "statedPerServing": {
+    "calories": 450,
+    "protein": 44.4,
+    "carbs": 49.4,
+    "fat": 8.4,
+    "fibre": 6
+  }
+}

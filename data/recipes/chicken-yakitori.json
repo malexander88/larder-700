@@ -1,0 +1,119 @@
+{
+  "slug": "chicken-yakitori",
+  "title": "Chicken yakitori with rice",
+  "summary": "Chicken thigh glazed with tamari and mirin, grilled in a pan, with cucumber and rice.",
+  "cuisine": "Japanese",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 16,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-thigh-raw",
+      "grams": 320,
+      "prepNote": "cut into bite-sized pieces"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 22
+    },
+    {
+      "nutritionId": "mirin",
+      "grams": 18
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 40,
+      "prepNote": "cut into lengths"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 10
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 3
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 4
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice, then simmer it in the water with a pinch of salt, covered, until the grains are tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Simmer the tamari, mirin and ginger for a minute until slightly sticky. Toss the cucumber with the vinegar and a pinch of salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 10,
+      "instruction": "Sear the chicken in the sesame oil until cooked through, then pour in the glaze and toss until it coats the pieces.",
+      "tip": "The glaze burns quickly. Once it goes in, keep the chicken moving.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 2,
+      "instruction": "Add the spring onion, scatter the sesame seeds, and serve with the rice and cucumber."
+    }
+  ],
+  "image": {
+    "file": "chicken-yakitori.webp",
+    "alt": "Chicken yakitori skewers on a plate",
+    "credit": "G4GTi via flickr",
+    "sourceUrl": "https://www.flickr.com/photos/41634028@N07/54254911752",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 470,
+    "protein": 38.3,
+    "carbs": 50.4,
+    "fat": 12.7,
+    "fibre": 1.5
+  }
+}

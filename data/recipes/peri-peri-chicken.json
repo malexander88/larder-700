@@ -1,0 +1,114 @@
+{
+  "slug": "peri-peri-chicken",
+  "title": "Peri peri chicken with peppers",
+  "summary": "Chicken thighs roasted with a hot lemon and paprika paste, with peppers and rice to take the edge off the chilli.",
+  "cuisine": "Mediterranean",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 37,
+  "equipment": [
+    {
+      "name": "Roasting tin"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Mixing bowl"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-thigh-raw",
+      "grams": 320,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "red-pepper",
+      "grams": 180,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 25
+    },
+    {
+      "nutritionId": "paprika",
+      "grams": 3
+    },
+    {
+      "nutritionId": "cayenne",
+      "grams": 1
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 10
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 260
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the fan oven to 200°C. Mix the lemon juice, paprika, cayenne, garlic, oil and salt into a paste and toss it with the chicken and peppers.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 12,
+      "instruction": "Put the rice on to simmer in the water with a pinch of salt, covered, until tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 22,
+      "instruction": "Spread the chicken and peppers in the tin and roast until the chicken is cooked through and the peppers have softened.",
+      "tip": "The paste should look dry at the edges and the chicken juices should run clear.",
+      "temperatureC": 200
+    },
+    {
+      "minutes": 3,
+      "instruction": "Rest the tin for a couple of minutes, scatter with coriander, and serve with the rice."
+    }
+  ],
+  "image": {
+    "file": "peri-peri-chicken.webp",
+    "alt": "A roast peri peri chicken",
+    "credit": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-02-03_Chicken_Piri-Piri,_Albufeira.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 494,
+    "protein": 37.7,
+    "carbs": 51,
+    "fat": 15.4,
+    "fibre": 3
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "salmon-poke",
+  "title": "Salmon poke bowl",
+  "summary": "Rice topped with salmon, edamame, avocado and cucumber, dressed with tamari and vinegar.",
+  "cuisine": "Japanese",
+  "protein": "fish",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 12,
+  "equipment": [
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "salmon-raw",
+      "grams": 220,
+      "prepNote": "cut into cubes"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 110,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "edamame",
+      "grams": 80
+    },
+    {
+      "nutritionId": "avocado",
+      "grams": 50,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 80,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 12
+    },
+    {
+      "nutritionId": "sesame-seeds",
+      "grams": 3
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 20,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "nori",
+      "grams": 4,
+      "prepNote": "snipped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice, then simmer it in the water with a pinch of salt, covered, until the grains are tender. Cook the edamame in the same pan for the last three minutes if you like them hot, or thaw them in the residual heat.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Cut the salmon, cucumber and avocado. Stir the tamari and vinegar together."
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold half the dressing through the warm rice."
+    },
+    {
+      "minutes": 3,
+      "instruction": "Spoon the rice into bowls and top with salmon, edamame, avocado, cucumber, spring onion, nori and sesame seeds. Spoon over the rest of the dressing.",
+      "tip": "Use salmon the same day you buy it, and keep it cold until it goes on the rice."
+    }
+  ],
+  "image": {
+    "file": "salmon-poke.webp",
+    "alt": "A salmon poke bowl with rice and vegetables",
+    "credit": "Mojmir Churavy via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poke_Bowl_Losos_Zlaty_Klas_2025.jpg",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 508,
+    "protein": 32.6,
+    "carbs": 49,
+    "fat": 20.2,
+    "fibre": 4.9
+  }
+}

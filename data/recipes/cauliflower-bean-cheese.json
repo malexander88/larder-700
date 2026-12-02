@@ -1,0 +1,109 @@
+{
+  "slug": "cauliflower-bean-cheese",
+  "title": "Cauliflower cheese with butter beans",
+  "summary": "A pan of cauliflower baked under a mustard cheese sauce, with butter beans stirred through so the dish carries its own protein.",
+  "cuisine": "British",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 32,
+  "equipment": [
+    {
+      "name": "Ovenproof frying pan or baking dish"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cauliflower",
+      "grams": 450,
+      "prepNote": "cut into florets"
+    },
+    {
+      "nutritionId": "butter-beans",
+      "grams": 320,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "milk-semi",
+      "grams": 320
+    },
+    {
+      "nutritionId": "parmesan",
+      "grams": 30,
+      "prepNote": "finely grated"
+    },
+    {
+      "nutritionId": "cornflour",
+      "grams": 12
+    },
+    {
+      "nutritionId": "dijon-gf",
+      "grams": 6
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 70,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 12
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Heat the fan oven to 190°C. Cut the cauliflower into even florets and chop the onion.",
+      "temperatureC": 190
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm the oil in a pan and soften the onion. Stir in the cornflour, then add the milk a little at a time, whisking until the sauce thickens.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Take the sauce off the heat. Stir in the mustard, most of the Parmesan, the beans, pepper and salt. Fold through the cauliflower.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 18,
+      "instruction": "Tip everything into the dish, scatter over the remaining Parmesan and bake until the florets are tender and the top is bubbling.",
+      "tip": "If the cauliflower is still firm, give it another five minutes; the sauce should be loose enough to spoon.",
+      "temperatureC": 190
+    }
+  ],
+  "image": {
+    "file": "cauliflower-bean-cheese.webp",
+    "alt": "Baked cauliflower in a cheese sauce",
+    "credit": "Peachyeung316 via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baked_Cauliflower_with_special_cheese_sauce.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 434,
+    "protein": 28.1,
+    "carbs": 46.6,
+    "fat": 15,
+    "fibre": 13.3
+  }
+}

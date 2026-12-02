@@ -1,0 +1,124 @@
+{
+  "slug": "butternut-chickpea-tagine",
+  "title": "Butternut and chickpea tagine",
+  "summary": "Squash and chickpeas simmered with tomato, cumin and cinnamon until the squash slumps into the sauce.",
+  "cuisine": "Middle Eastern",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 27,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "butternut",
+      "grams": 420,
+      "prepNote": "peeled and cubed"
+    },
+    {
+      "nutritionId": "chickpeas-canned",
+      "grams": 360,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 250
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 90,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "cinnamon",
+      "grams": 1
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 14
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 12
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 100
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Peel and cube the squash. Soften the onion in the oil with a pinch of salt.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the garlic, cumin, cinnamon and turmeric and cook for a minute.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 18,
+      "instruction": "Add the squash, tomatoes and water. Cover and simmer until the squash is tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Stir in the chickpeas and lemon juice and warm through. Scatter with coriander and serve.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "butternut-chickpea-tagine.webp",
+    "alt": "A vegetable tagine with squash and peppers",
+    "credit": "Turajski via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_Tagine.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 421,
+    "protein": 17.6,
+    "carbs": 60.6,
+    "fat": 12.1,
+    "fibre": 14.7
+  }
+}

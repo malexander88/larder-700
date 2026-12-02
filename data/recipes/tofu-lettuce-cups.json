@@ -1,0 +1,136 @@
+{
+  "slug": "tofu-lettuce-cups",
+  "title": "Tofu lettuce cups with peanuts",
+  "summary": "Crumbed tofu cooked with ginger and chilli, spooned into lettuce with cucumber, mint and peanuts.",
+  "cuisine": "Thai",
+  "protein": "tofu",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 12,
+  "equipment": [
+    {
+      "name": "Large frying pan"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 320,
+      "prepNote": "crumbled and patted dry"
+    },
+    {
+      "nutritionId": "little-gem",
+      "grams": 140,
+      "prepNote": "leaves separated"
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 80,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "peanuts",
+      "grams": 28,
+      "prepNote": "roughly chopped"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 80,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 60,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "mint",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "coriander-leaf",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 180
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 20
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "chilli-fresh",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice and simmer it in the water with a pinch of salt, covered. Crumble the tofu and pat it dry, and separate the lettuce leaves.",
+      "tip": "Dry tofu browns. Wet tofu steams and tastes bland.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Fry the ginger and chilli in the oil, then add the tofu and cook until the crumbs take on some colour.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Stir in the tamari and half the lime juice.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Toss the cucumber, carrot, mint and coriander with the rest of the lime. Spoon the tofu into the lettuce leaves and scatter with peanuts."
+    }
+  ],
+  "image": {
+    "file": "tofu-lettuce-cups.webp",
+    "alt": "Lettuce cups filled with a savoury mix and peanuts",
+    "credit": "Vegan Feast Catering via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lettuce_Wraps_(4104199873).jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 482,
+    "protein": 29.2,
+    "carbs": 42.8,
+    "fat": 21.6,
+    "fibre": 4.7
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "tempeh-rendang",
+  "title": "Coconut tempeh rendang",
+  "summary": "Tempeh simmered in coconut milk with warm spice until the sauce turns thick and coats the pieces.",
+  "cuisine": "Indian",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "moderate",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 28,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tempeh",
+      "grams": 240,
+      "prepNote": "cubed"
+    },
+    {
+      "nutritionId": "coconut-milk-light",
+      "grams": 200
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 90,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "turmeric",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 2
+    },
+    {
+      "nutritionId": "cinnamon",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cayenne",
+      "grams": 1
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 80
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 100,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "water",
+      "grams": 220
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice, then simmer it in the water with a pinch of salt, covered, until the grains are tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Brown the tempeh in the oil and set it aside.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Soften the onion, then add garlic, ginger, turmeric, cumin, cinnamon and cayenne.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 14,
+      "instruction": "Pour in the coconut milk and salt, return the tempeh, and simmer until the sauce is thick. Stir in the spinach and lime juice and serve with the rice.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "tempeh-rendang.webp",
+    "alt": "Fried tempeh served in a bowl",
+    "credit": "Encik Tekateki via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_Tempeh_in_Negeri_Sembilan.jpg",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 570,
+    "protein": 29.6,
+    "carbs": 59.9,
+    "fat": 23.5,
+    "fibre": 9.1
+  }
+}

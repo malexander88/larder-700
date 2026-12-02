@@ -1,0 +1,126 @@
+{
+  "slug": "cannellini-minestrone",
+  "title": "Cannellini minestrone",
+  "summary": "A short-pasta minestrone loaded with cannellini, courgette and tomato. The beans do the work of the meat.",
+  "cuisine": "Italian",
+  "protein": "legumes",
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 22,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cannellini-canned",
+      "grams": 260,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 110,
+      "prepNote": "broken into short lengths"
+    },
+    {
+      "nutritionId": "courgette",
+      "grams": 160,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 80,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "celery",
+      "grams": 60,
+      "prepNote": "diced"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 250
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 10,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 500
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Dice the onion, carrot, celery and courgette. Warm the oil and cook the onion, carrot and celery with a pinch of salt until they soften.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Stir in the garlic, tomatoes, stock cube and water. Bring the soup to a simmer.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Add the pasta and courgette and cook until the pasta is tender, stirring so it does not settle.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir in the beans and parsley and warm them through. Taste for salt and serve with a spoon of the broth over each bowl.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "cannellini-minestrone.webp",
+    "alt": "A bowl of minestrone with beans and vegetables",
+    "credit": "HaJunkiyada via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_minestrone_soup.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "statedPerServing": {
+    "calories": 442,
+    "protein": 21.2,
+    "carbs": 73.1,
+    "fat": 7.2,
+    "fibre": 17
+  }
+}

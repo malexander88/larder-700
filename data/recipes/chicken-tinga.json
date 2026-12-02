@@ -1,0 +1,119 @@
+{
+  "slug": "chicken-tinga",
+  "title": "Chipotle chicken tinga",
+  "summary": "Chicken simmered in tomato and chipotle until it shreds, served with lettuce and a squeeze of lime.",
+  "cuisine": "Mexican",
+  "protein": "chicken",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 8,
+  "cookMinutes": 28,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "chicken-thigh-raw",
+      "grams": 320,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "chipotle-paste",
+      "grams": 16
+    },
+    {
+      "nutritionId": "chopped-tomatoes",
+      "grams": 240
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 100,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 6,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cumin-ground",
+      "grams": 1
+    },
+    {
+      "nutritionId": "oregano",
+      "grams": 1
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "little-gem",
+      "grams": 100,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "lime-juice",
+      "grams": 15
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "corn-tortilla",
+      "grams": 80
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Soften the onion in the oil. Add the garlic, cumin and oregano.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Stir in the tomatoes, chipotle paste and salt, then the chicken.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 18,
+      "instruction": "Cover and simmer until the chicken shreds easily with a spoon. Break it up into the sauce.",
+      "tip": "Thigh meat shreds once it is properly tender. If it resists, give it a few more minutes.",
+      "heat": "low hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Warm the tortillas. Serve the chicken with lettuce, lime and the tortillas.",
+      "heat": "low hob"
+    }
+  ],
+  "image": {
+    "file": "chicken-tinga.webp",
+    "alt": "Chicken tinga served in soft tortillas",
+    "credit": "Infrogmation of New Orleans via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Pavo_Real_Lunch_Chicken_Tinga_Tacos.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 407,
+    "protein": 37,
+    "carbs": 30,
+    "fat": 15.3,
+    "fibre": 5.2
+  }
+}

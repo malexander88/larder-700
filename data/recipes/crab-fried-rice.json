@@ -1,0 +1,112 @@
+{
+  "slug": "crab-fried-rice",
+  "title": "Crab fried rice",
+  "summary": "Cold-style rice, cooked fresh and then fried with crab, egg and peas so the grains stay separate.",
+  "cuisine": "Chinese",
+  "protein": "seafood",
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 10,
+  "equipment": [
+    {
+      "name": "Large frying pan or wok"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Saucepan",
+      "notes": "for the rice or noodles"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "crab",
+      "grams": 180,
+      "prepNote": "picked over"
+    },
+    {
+      "nutritionId": "basmati-dry",
+      "grams": 130,
+      "prepNote": "rinsed"
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 100,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 70
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 40,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 6,
+      "prepNote": "grated"
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 14
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 250
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Rinse the rice, then simmer it in the water with a pinch of salt, covered, until the grains are tender. Spread it on a plate for a few minutes so the surface steam dries.",
+      "tip": "Fresh rice can clump. Drying it briefly is the difference between fried rice and porridge.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Scramble the egg in a teaspoon of the oil and set it aside.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fry the ginger and peas in the rest of the oil, then add the rice and tamari and toss until the grains are hot.",
+      "heat": "high hob"
+    },
+    {
+      "minutes": 3,
+      "instruction": "Fold through the crab, egg and spring onion just until the crab is warm.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "crab-fried-rice.webp",
+    "alt": "Seafood fried rice with crab on a platter",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crab_Roe_Sauce_Seafood_Fried_Rice_-_Aberdeen_Seafood_2025-09-08.jpg",
+    "license": "CC0"
+  },
+  "statedPerServing": {
+    "calories": 445,
+    "protein": 30.3,
+    "carbs": 57.3,
+    "fat": 10.4,
+    "fibre": 2.9
+  }
+}

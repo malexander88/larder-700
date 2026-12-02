@@ -1,0 +1,103 @@
+{
+  "slug": "bubble-squeak-eggs",
+  "title": "Bubble and squeak with fried eggs",
+  "summary": "Yesterday's vegetables, cooked from scratch: cabbage and potato fried until the edges catch, with an egg on each plate.",
+  "cuisine": "British",
+  "protein": "eggs",
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "difficulty": "easy",
+  "servings": 2,
+  "prepMinutes": 12,
+  "cookMinutes": 21,
+  "equipment": [
+    {
+      "name": "Large frying pan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 480,
+      "prepNote": "boiled and crushed"
+    },
+    {
+      "nutritionId": "white-cabbage",
+      "grams": 220,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 200
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 14
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "parsley",
+      "grams": 6,
+      "prepNote": "chopped"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Boil the potatoes in salted water until tender. Drain them and crush lightly with a fork so some pieces remain whole.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Warm half the oil in a frying pan and soften the onion. Add the cabbage and cook until it wilts and starts to colour.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 8,
+      "instruction": "Fold in the potatoes, press the mixture into the pan and leave it until a golden crust forms underneath. Break it up and press again.",
+      "tip": "Patience is the crust. If you stir too soon it steams instead of frying.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 5,
+      "instruction": "Push the hash aside, add the rest of the oil and fry the eggs to your liking. Serve the hash with an egg, parsley and pepper on each plate.",
+      "heat": "medium hob"
+    }
+  ],
+  "image": {
+    "file": "bubble-squeak-eggs.webp",
+    "alt": "Bubble and squeak topped with a poached egg",
+    "credit": "WordRidden via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubble_and_squeak_with_poached_egg.jpg",
+    "license": "CC BY 2.0"
+  },
+  "statedPerServing": {
+    "calories": 415,
+    "protein": 19.4,
+    "carbs": 45.4,
+    "fat": 17.4,
+    "fibre": 7.2
+  }
+}
