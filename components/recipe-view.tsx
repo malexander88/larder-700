@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react"
 import Link from "next/link"
 import { ArrowLeft, Check, Minus, Plus } from "lucide-react"
 import { DishImage } from "@/components/dish-image"
+import { dishFileFromImage } from "@/lib/image-revision"
 import { CookMode } from "@/components/cook-mode"
 import { FavouriteButton } from "@/components/favourite-button"
 import { shouldUseHistoryBack } from "@/lib/navigation"
@@ -117,7 +118,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
           <ArrowLeft className="size-5" strokeWidth={1.5} />
         </button>
         <DishImage
-          file={recipe.image.hotlink ?? recipe.image.file}
+          file={dishFileFromImage(recipe.image)}
           alt={recipe.image.alt}
           priority
           className="aspect-[4/5] w-full object-cover sm:aspect-[16/9] sm:max-h-[36rem]"

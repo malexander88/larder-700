@@ -4,6 +4,7 @@ import { useEffect, useState } from "react"
 import Image from "next/image"
 import { Capacitor } from "@capacitor/core"
 import { Directory, Filesystem } from "@capacitor/filesystem"
+import { isStaleImageCache, resolveImageFile, type ResolvedImageFile } from "@/lib/image-revision"
 import { bundledUrl, remoteUrl } from "@/lib/site"
 
 function bytesToBase64(bytes: Uint8Array) {
@@ -15,22 +16,44 @@ function bytesToBase64(bytes: Uint8Array) {
   return btoa(binary)
 }
 
-async function nativeImage(file: string): Promise<string | null> {
-  const path = `images/${file}`
+async function dropStale(resolved: ResolvedImageFile) {
+  if (!resolved.revision) return
   try {
-    await Filesystem.stat({ path, directory: Directory.Data })
-    const uri = await Filesystem.getUri({ path, directory: Directory.Data })
-    return Capacitor.convertFileSrc(uri.uri)
+    const listed = await Filesystem.readdir({ path: "images", directory: Directory.Data })
+    await Promise.all(
+      listed.files
+        .map((entry) => entry.name)
+        .filter((name) => isStaleImageCache(name, resolved.slug, resolved.cacheName))
+        .map((name) => Filesystem.deleteFile({ path: `images/${name}`, directory: Directory.Data }).catch(() => undefined)),
+    )
   } catch {
-    // Not cached yet.
+    // The cache directory does not exist until the first photo is saved.
+  }
+}
+
+async function nativeImage(file: string): Promise<string | null> {
+  const resolved = resolveImageFile(file)
+  // Legacy files are images/<slug>.webp. A replaced photo keeps that name, so only a
+  // revisioned filename is safe to reuse.
+  if (resolved.revision) {
+    try {
+      await Filesystem.stat({ path: resolved.cachePath, directory: Directory.Data })
+      await dropStale(resolved)
+      const uri = await Filesystem.getUri({ path: resolved.cachePath, directory: Directory.Data })
+      return Capacitor.convertFileSrc(uri.uri)
+    } catch {
+      // Not cached yet.
+    }
   }
   try {
-    const response = await fetch(remoteUrl(`/images/recipes/${file}`))
+    const response = await fetch(remoteUrl(`/images/recipes/${resolved.requestFile}`), { cache: "no-cache" })
     if (!response.ok) return null
     const bytes = new Uint8Array(await response.arrayBuffer())
+    if (!resolved.revision) return remoteUrl(`/images/recipes/${resolved.requestFile}`)
     await Filesystem.mkdir({ path: "images", directory: Directory.Data, recursive: true }).catch(() => undefined)
-    await Filesystem.writeFile({ path, directory: Directory.Data, data: bytesToBase64(bytes) })
-    const uri = await Filesystem.getUri({ path, directory: Directory.Data })
+    await Filesystem.writeFile({ path: resolved.cachePath, directory: Directory.Data, data: bytesToBase64(bytes) })
+    await dropStale(resolved)
+    const uri = await Filesystem.getUri({ path: resolved.cachePath, directory: Directory.Data })
     return Capacitor.convertFileSrc(uri.uri)
   } catch {
     return null
@@ -42,18 +65,26 @@ export function DishImage({
   alt,
   className,
   priority = false,
+  nativeCache = true,
 }: {
   file: string
   alt: string
   className?: string
   priority?: boolean
+  /** Skip the on-device file cache. The surprise reel uses this so the spin stays on the compositor. */
+  nativeCache?: boolean
 }) {
   const remote = /^https?:\/\//.test(file)
-  const local = remote ? file : bundledUrl(`/images/recipes/${file}`)
+  const local = remote ? file : bundledUrl(`/images/recipes/${resolveImageFile(file).requestFile}`)
   const [src, setSrc] = useState(local)
+  const [currentFile, setCurrentFile] = useState(file)
+  if (file !== currentFile) {
+    setCurrentFile(file)
+    setSrc(local)
+  }
 
   useEffect(() => {
-    if (remote || !Capacitor.isNativePlatform()) return
+    if (!nativeCache || remote || !Capacitor.isNativePlatform()) return
     let cancel = false
     nativeImage(file).then((cached) => {
       if (!cancel && cached) setSrc(cached)
@@ -61,12 +92,13 @@ export function DishImage({
     return () => {
       cancel = true
     }
-  }, [file, remote])
+  }, [file, remote, nativeCache])
 
-  if (src.startsWith("http") || src.startsWith("capacitor") || src.startsWith("https://localhost")) {
-    // Native file and remote URLs are already sized WebPs. next/image cannot load capacitor://.
+  if (src.startsWith("http") || src.startsWith("capacitor") || src.startsWith("https://localhost") || src.includes("?")) {
+    // Remote, capacitor:// and versioned (?v=) URLs are already sized WebPs.
+    // next/image cannot load capacitor:// and rejects local query strings.
     // eslint-disable-next-line @next/next/no-img-element
-    return <img src={src} alt={alt} className={className} />
+    return <img src={src} alt={alt} className={className} decoding="async" />
   }
 
   return <Image src={src} alt={alt} width={1200} height={900} priority={priority} className={className} />

@@ -1,20 +1,5 @@
+import { HIGH_PROTEIN_G } from "@/lib/constants"
 import type { CatalogItem } from "@/lib/filter"
-
-const FEATURE = "garlic-pork-basil"
-
-const TONIGHT = [
-  "beef-cottage-pie",
-  "aubergine-chickpea-tagine",
-  "lentil-beetroot-bowl",
-  "pork-mangetout-noodles",
-  "five-spice-beef-noodles",
-  "gochujang-pork-noodles",
-  "beef-brussels-tray",
-  "harissa-prawn-greens",
-  "basil-prawn-noodles",
-  "prawn-noodle-stir-fry",
-  "beef-cabbage-noodles",
-]
 
 export type HomeSections = {
   feature: CatalogItem | undefined
@@ -23,23 +8,62 @@ export type HomeSections = {
   protein: CatalogItem[]
 }
 
-export function homeSections(items: CatalogItem[]): HomeSections {
+const TONIGHT_COUNT = 8
+const ROW_COUNT = 10
+
+/** Fisher-Yates. Pass a fresh `Math.random` each load — not a date seed. */
+export function shuffle<T>(items: readonly T[], random: () => number = Math.random): T[] {
+  const next = [...items]
+  for (let index = next.length - 1; index > 0; index -= 1) {
+    const swap = Math.floor(random() * (index + 1))
+    const current = next[index]
+    next[index] = next[swap] as T
+    next[swap] = current as T
+  }
+  return next
+}
+
+function takeDistinct(pool: readonly CatalogItem[], count: number, used: Set<string>, random: () => number): CatalogItem[] {
+  const fresh = shuffle(
+    pool.filter((item) => !used.has(item.slug)),
+    random,
+  ).slice(0, count)
+  const chosen = fresh.length > 0 ? fresh : shuffle(pool, random).slice(0, count)
+  for (const item of chosen) used.add(item.slug)
+  return chosen
+}
+
+export function homeSections(items: readonly CatalogItem[], random: () => number = Math.random): HomeSections {
+  const used = new Set<string>()
+  const feature = takeDistinct(items, 1, used, random)[0]
+  const tonight = takeDistinct(items, TONIGHT_COUNT, used, random)
+  const quick = takeDistinct(
+    items.filter((item) => item.totalMinutes <= 20),
+    ROW_COUNT,
+    used,
+    random,
+  )
+  const protein = takeDistinct(
+    items.filter((item) => item.proteinG >= HIGH_PROTEIN_G || item.dietary.includes("high-protein")),
+    ROW_COUNT,
+    used,
+    random,
+  )
+  return { feature, tonight, quick, protein }
+}
+
+/** Keep the same dinners when catalogue data refreshes, but pick up new image URLs. */
+export function refreshHomeSections(previous: HomeSections, items: readonly CatalogItem[]): HomeSections {
   const bySlug = new Map(items.map((item) => [item.slug, item]))
-  const feature = bySlug.get(FEATURE) ?? items[0]
-  const used = new Set<string>(feature ? [feature.slug] : [])
-  const tonight = TONIGHT.flatMap((slug) => {
-    const item = bySlug.get(slug)
-    return item && !used.has(item.slug) ? [item] : []
-  }).slice(0, 8)
-  for (const item of tonight) used.add(item.slug)
-  const quick = items
-    .filter((item) => item.totalMinutes <= 20 && !used.has(item.slug))
-    .sort((a, b) => a.totalMinutes - b.totalMinutes || a.title.localeCompare(b.title))
-    .slice(0, 10)
-  for (const item of quick) used.add(item.slug)
-  const protein = [...items]
-    .filter((item) => !used.has(item.slug))
-    .sort((a, b) => b.proteinG - a.proteinG || a.title.localeCompare(b.title))
-    .slice(0, 10)
+  const mapList = (list: CatalogItem[]) =>
+    list.flatMap((item) => {
+      const next = bySlug.get(item.slug)
+      return next ? [next] : []
+    })
+  const feature = previous.feature ? bySlug.get(previous.feature.slug) : undefined
+  const tonight = mapList(previous.tonight)
+  const quick = mapList(previous.quick)
+  const protein = mapList(previous.protein)
+  if (!feature || tonight.length === 0) return homeSections(items)
   return { feature, tonight, quick, protein }
 }

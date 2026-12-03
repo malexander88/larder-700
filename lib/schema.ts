@@ -107,7 +107,10 @@ export const recipeSchema = z
     { message: "prepMinutes + cookMinutes must equal the sum of step minutes" },
   )
 
-export type Recipe = z.infer<typeof recipeSchema>
+type ParsedRecipe = z.infer<typeof recipeSchema>
+export type Recipe = Omit<ParsedRecipe, "image"> & {
+  image: ParsedRecipe["image"] & { rev?: string }
+}
 export type Ingredient = z.infer<typeof ingredientSchema>
 export type Food = z.infer<typeof foodSchema>
 export type Nutrients = z.infer<typeof nutrientSchema>

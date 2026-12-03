@@ -164,6 +164,28 @@ html.light {
   animation: skeleton-shimmer 1.15s ease-in-out infinite;
 }
 
+.surprise-frame {
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 1px transparent;
+  transition: box-shadow 0.35s ease;
+}
+
+.surprise-frame.landed {
+  box-shadow:
+    0 0 0 1.5px var(--foreground),
+    0 0 32px rgba(255, 255, 255, 0.35);
+}
+
+@keyframes surprise-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.surprise-fade {
+  animation: surprise-fade 0.28s ease;
+}
+
 .no-scrollbar {
   scrollbar-width: none;
 }

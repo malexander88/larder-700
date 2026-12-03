@@ -1,5 +1,6 @@
 import fs from "node:fs"
 import path from "node:path"
+import { imageContentRevision } from "./image-revision.server"
 import { foodIsNut } from "./smart-search"
 import { foods } from "./foods"
 import type { CatalogItem } from "./filter"
@@ -24,7 +25,11 @@ export function loadRecipes(): Recipe[] {
     .sort()
     .map((file) => {
       const raw = JSON.parse(fs.readFileSync(path.join(RECIPES_DIR, file), "utf8")) as unknown
-      return recipeSchema.parse(raw)
+      const recipe = recipeSchema.parse(raw)
+      return {
+        ...recipe,
+        image: { ...recipe.image, rev: imageContentRevision(recipe.image.file) },
+      }
     })
 
   if (process.env.NODE_ENV === "production") productionCache = recipes
@@ -66,7 +71,7 @@ export function loadCatalog(): CatalogItem[] {
       carbsG: per.carbs,
       fatG: per.fat,
       fibreG: per.fibre,
-      image: recipe.image.hotlink ?? `/images/recipes/${recipe.image.file}`,
+      image: recipe.image.hotlink ?? `/images/recipes/${recipe.image.file}?v=${recipe.image.rev ?? imageContentRevision(recipe.image.file)}`,
       imageAlt: recipe.image.alt,
       search: [recipe.title, recipe.summary, recipe.cuisine, recipe.protein, ...ingredientNames]
         .join(" ")

@@ -1,6 +1,6 @@
 {
   "name": "larder-700",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack -H 0.0.0.0 -p 3847",
@@ -11,7 +11,7 @@
     "start": "next start -H 0.0.0.0 -p 3847",
     "lint": "eslint",
     "validate": "tsx scripts/validate.ts",
-    "test": "tsx --test lib/shopping-list.test.ts lib/smart-search.test.ts lib/favourites.test.ts lib/navigation.test.ts",
+    "test": "tsx --test lib/shopping-list.test.ts lib/smart-search.test.ts lib/favourites.test.ts lib/navigation.test.ts lib/image-revision.test.ts lib/home-feed.test.ts lib/surprise.test.ts",
     "schema": "tsx scripts/generate-schema.ts",
     "image": "tsx scripts/optimize-image.ts"
   },

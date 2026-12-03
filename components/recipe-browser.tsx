@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from "react"
 import Link from "next/link"
-import { ArrowUp, Search, SlidersHorizontal } from "lucide-react"
+import { App } from "@capacitor/app"
+import { ArrowUp, Search, SlidersHorizontal, Sparkles } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -17,12 +18,14 @@ import {
   TIME_BUCKETS,
 } from "@/lib/constants"
 import { DishImage } from "@/components/dish-image"
+import { SurpriseReel } from "@/components/surprise-reel"
 import { useLibrary } from "@/components/library-provider"
 import { applyFilters, DEFAULT_FILTERS, type CatalogItem, type Filters, type SortKey } from "@/lib/filter"
 import { useShoppingList } from "@/components/use-basket"
 import { foods } from "@/lib/foods"
 import { addToShoppingList } from "@/lib/shopping-list"
-import { homeSections } from "@/lib/home-feed"
+import { homeSections, refreshHomeSections, type HomeSections } from "@/lib/home-feed"
+import { catalogImageFile } from "@/lib/image-revision"
 import { constraintChips, pantryCoverage, parseSmartQuery, removePantryMode, removePhrase, SEARCH_SUGGESTIONS, searchRecipes, unrecognizedKeywords, type PantryScore } from "@/lib/smart-search"
 import { FavouriteButton } from "@/components/favourite-button"
 import { ForkGauge } from "@/components/fork-gauge"
@@ -68,6 +71,10 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
   const [filtersOpen, setFiltersOpen] = useState(false)
   const [glow, setGlow] = useState(false)
   const [searching, setSearching] = useState(false)
+  const [shuffleKey, setShuffleKey] = useState(0)
+  const [sections, setSections] = useState<HomeSections | null>(null)
+  const [surpriseOpen, setSurpriseOpen] = useState(false)
+  const appliedShuffle = useRef(-1)
   const sentinelRef = useRef<HTMLDivElement>(null)
   const searchRef = useRef<HTMLInputElement>(null)
 
@@ -140,6 +147,27 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
   )
 
   useEffect(() => {
+    if (!hydrated) return
+    setSections((current) => {
+      if (appliedShuffle.current !== shuffleKey || !current) {
+        appliedShuffle.current = shuffleKey
+        return homeSections(catalog)
+      }
+      return refreshHomeSections(current, catalog)
+    })
+  }, [hydrated, catalog, shuffleKey])
+
+  useEffect(() => {
+    if (!library.native) return
+    const pending = App.addListener("appStateChange", ({ isActive }) => {
+      if (isActive) setShuffleKey((key) => key + 1)
+    })
+    return () => {
+      void pending.then((handle) => handle.remove())
+    }
+  }, [library.native])
+
+  useEffect(() => {
     if (!hydrated || !filters.query) {
       setSearching(false)
       return
@@ -155,7 +183,6 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
   }, [filters.query, filters.sort, hydrated])
 
   const grid = shown
-  const sections = useMemo(() => homeSections(catalog), [catalog])
   const browsing = !filters.query && activeCount === 0
 
   return (
@@ -171,7 +198,10 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
         setPull(Math.max(0, (event.touches[0]?.clientY ?? 0) - start))
       }}
       onTouchEnd={() => {
-        if (library.native && pull > 70) void library.refresh()
+        if (library.native && pull > 70) {
+          setShuffleKey((key) => key + 1)
+          void library.refresh()
+        }
         setPull(0)
       }}
     >
@@ -226,6 +256,18 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
             </button>
           </div>
         </form>
+        {!filters.query && catalog.length > 0 ? (
+          <div className="mt-3 flex justify-center">
+            <button
+              type="button"
+              className="inline-flex h-10 items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-black"
+              onClick={() => setSurpriseOpen(true)}
+            >
+              <Sparkles className="size-4" strokeWidth={1.75} />
+              Surprise me
+            </button>
+          </div>
+        ) : null}
         {library.native && library.status && (
           <p className="mt-3 text-center text-xs tracking-wide text-foreground/50" aria-live="polite">
             {library.refreshing ? "Checking for new dinners" : library.status}
@@ -301,7 +343,7 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
           <div className="sticky top-24 rounded-[24px] border border-white/10 bg-[#111] p-4">{fields}</div>
         </aside>
         <div>
-          {!hydrated || (filters.query && searching) ? (
+          {!hydrated || (browsing && !sections) || (filters.query && searching) ? (
             <SearchSkeleton />
           ) : results.length === 0 ? (
             <div className="mx-4 rounded-[24px] border border-white/10 px-6 py-16 text-center">
@@ -318,7 +360,7 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
                 Clear search
               </Button>
             </div>
-          ) : browsing ? (
+          ) : browsing && sections ? (
             <HomeFeed sections={sections} native={library.native} />
           ) : (
             <ul className="grid gap-4 px-4 sm:grid-cols-2 xl:grid-cols-3">
@@ -353,6 +395,7 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
           </div>
         </SheetContent>
       </Sheet>
+      {surpriseOpen ? <SurpriseReel catalog={catalog} native={library.native} onClose={() => setSurpriseOpen(false)} /> : null}
     </div>
   )
 }
@@ -542,7 +585,7 @@ function RecipeCard({
     <div className="relative">
       <Link href={href} className="group relative block overflow-hidden rounded-[24px] bg-[#111]">
         <DishImage
-          file={recipe.image.startsWith("http") ? recipe.image : recipe.image.replace(/^.*\//, "")}
+          file={catalogImageFile(recipe.image)}
           alt={recipe.imageAlt}
           priority={size === "feature"}
           className={cn(aspect, "w-full object-cover")}
