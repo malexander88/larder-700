@@ -1,0 +1,138 @@
+{
+  "slug": "hot-sour-tofu-soup",
+  "title": "Hot and sour tofu soup",
+  "summary": "A sharp Chinese soup of tofu, mushroom and egg ribbons, soured with rice vinegar and finished with black pepper.",
+  "cuisine": "Chinese",
+  "protein": "tofu",
+  "difficulty": "easy",
+  "servings": 2,
+  "equipment": [
+    {
+      "name": "Large saucepan"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Small bowl",
+      "notes": "for the cornflour"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "tofu-firm",
+      "grams": 440,
+      "prepNote": "cut into small cubes"
+    },
+    {
+      "nutritionId": "mushrooms",
+      "grams": 160,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 60,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "carrot",
+      "grams": 70,
+      "prepNote": "cut into matchsticks"
+    },
+    {
+      "nutritionId": "spinach",
+      "grams": 60
+    },
+    {
+      "nutritionId": "rice-vinegar",
+      "grams": 24
+    },
+    {
+      "nutritionId": "tamari",
+      "grams": 16
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "ginger",
+      "grams": 10,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "spring-onion",
+      "grams": 30,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "cornflour",
+      "grams": 8
+    },
+    {
+      "nutritionId": "sesame-oil",
+      "grams": 6
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 1
+    },
+    {
+      "nutritionId": "water",
+      "grams": 700
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 6,
+      "instruction": "Slice the mushrooms, ginger and spring onion, and cut the carrot into thin matchsticks. Cube the tofu and pat it dry."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Simmer the water, stock cube, mushrooms, carrot, ginger and chilli until the carrot is just tender.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Stir the cornflour with a spoon of cold water, then stir it into the soup with the vinegar, tamari and tofu. Simmer until the broth turns lightly glossy.",
+      "tip": "The vinegar is what makes the soup sour. Let it simmer for a minute so the raw edge softens.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Turn the heat down. Pour in the beaten egg in a thin stream, wait a few seconds, then stir once so it sets in ribbons. Add the spinach, spring onion, sesame oil and plenty of black pepper.",
+      "heat": "low hob"
+    }
+  ],
+  "prepMinutes": 6,
+  "cookMinutes": 16,
+  "statedPerServing": {
+    "calories": 418,
+    "protein": 35.8,
+    "carbs": 18.3,
+    "fat": 22.4,
+    "fibre": 4.4
+  },
+  "dietary": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "high-protein",
+    "low-carb"
+  ],
+  "image": {
+    "file": "hot-sour-tofu-soup.webp",
+    "alt": "Hot and sour soup with tofu, egg and mushrooms",
+    "credit": "Evan-Amos via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot-and-Sour-Soup-Bowl.jpg",
+    "license": "Public domain"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "salmon-dill-fishcakes",
+  "title": "Salmon and dill fishcakes",
+  "summary": "Potato fishcakes bound with egg and dill, with flakes of salmon left in big pieces and peas on the side.",
+  "cuisine": "British",
+  "protein": "fish",
+  "difficulty": "moderate",
+  "servings": 2,
+  "equipment": [
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Frying pan"
+    },
+    {
+      "name": "Mixing bowl"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "salmon-raw",
+      "grams": 320,
+      "prepNote": "skinned"
+    },
+    {
+      "nutritionId": "new-potatoes",
+      "grams": 400,
+      "prepNote": "cut into chunks"
+    },
+    {
+      "nutritionId": "egg-whole",
+      "grams": 50,
+      "prepNote": "beaten"
+    },
+    {
+      "nutritionId": "dill",
+      "grams": 8,
+      "prepNote": "chopped"
+    },
+    {
+      "nutritionId": "lemon-juice",
+      "grams": 20
+    },
+    {
+      "nutritionId": "peas-frozen",
+      "grams": 100
+    },
+    {
+      "nutritionId": "rapeseed-oil",
+      "grams": 14
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "black-pepper",
+      "grams": 1
+    },
+    {
+      "nutritionId": "cucumber",
+      "grams": 80,
+      "prepNote": "sliced"
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 12,
+      "instruction": "Boil the potatoes in salted water until a knife slips through them. Drain and crush them with a fork, leaving a few lumps.",
+      "tip": "A dry crush holds a cake together. Watery mash falls apart in the pan.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Season the salmon and cook it in a teaspoon of the oil until it just flakes. Break it into large pieces and fold it through the potato with the egg, dill, lemon juice, pepper and a pinch of salt.",
+      "tip": "Leave some flakes of salmon visible so the cakes taste of fish, not of mash.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Shape the mixture into four thick cakes with wet hands. If the mix feels soft, press it firmly rather than adding flour."
+    },
+    {
+      "minutes": 8,
+      "instruction": "Fry the cakes in the rest of the oil until both sides are deep gold and hot in the middle.",
+      "tip": "Leave them alone until a crust has formed, or they break when you turn them.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Cook the peas in boiling water until hot, then serve the cakes with the peas and the sliced cucumber.",
+      "heat": "medium hob"
+    }
+  ],
+  "prepMinutes": 12,
+  "cookMinutes": 24,
+  "statedPerServing": {
+    "calories": 587,
+    "protein": 42.4,
+    "carbs": 38.6,
+    "fat": 29.2,
+    "fibre": 5.9
+  },
+  "dietary": [
+    "gluten-free",
+    "dairy-free",
+    "high-protein"
+  ],
+  "image": {
+    "file": "salmon-dill-fishcakes.webp",
+    "alt": "Salmon and dill fishcakes with peas and lemon",
+    "credit": "Andy / Andrew Fogg from near Cambridge, UK via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salmon_&_dill_fishcakes_(91930919).jpg",
+    "license": "CC BY 2.0"
+  }
+}

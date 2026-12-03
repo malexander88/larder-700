@@ -1,0 +1,122 @@
+{
+  "slug": "pasta-e-fagioli",
+  "title": "Pasta e fagioli",
+  "summary": "A thick Italian bean soup of cannellini, broken wholewheat spaghetti and rosemary, finished with kale. No cheese, so it stays vegan.",
+  "cuisine": "Italian",
+  "protein": "legumes",
+  "difficulty": "easy",
+  "servings": 2,
+  "equipment": [
+    {
+      "name": "Large saucepan",
+      "notes": "with a lid"
+    },
+    {
+      "name": "Chopping board and sharp knife"
+    },
+    {
+      "name": "Wooden spoon"
+    }
+  ],
+  "ingredients": [
+    {
+      "nutritionId": "cannellini-canned",
+      "grams": 320,
+      "prepNote": "drained and rinsed"
+    },
+    {
+      "nutritionId": "spaghetti-wholewheat",
+      "grams": 110,
+      "prepNote": "broken into short pieces"
+    },
+    {
+      "nutritionId": "passata",
+      "grams": 240
+    },
+    {
+      "nutritionId": "onion",
+      "grams": 80,
+      "prepNote": "finely chopped"
+    },
+    {
+      "nutritionId": "garlic",
+      "grams": 8,
+      "prepNote": "sliced"
+    },
+    {
+      "nutritionId": "rosemary",
+      "grams": 3,
+      "prepNote": "leaves chopped"
+    },
+    {
+      "nutritionId": "kale",
+      "grams": 80,
+      "prepNote": "shredded"
+    },
+    {
+      "nutritionId": "olive-oil",
+      "grams": 12
+    },
+    {
+      "nutritionId": "chilli-flakes",
+      "grams": 1
+    },
+    {
+      "nutritionId": "stock-vegetable-gf",
+      "grams": 8
+    },
+    {
+      "nutritionId": "salt",
+      "grams": 2
+    },
+    {
+      "nutritionId": "water",
+      "grams": 550
+    }
+  ],
+  "steps": [
+    {
+      "minutes": 8,
+      "instruction": "Chop the onion, slice the garlic and strip the rosemary leaves. Warm the oil and cook the onion with a pinch of salt until it turns soft, then add the garlic, rosemary and chilli.",
+      "tip": "The rosemary should smell fragrant before the passata goes in, or it stays raw and piney.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 6,
+      "instruction": "Pour in the passata, crumble in the stock cube and add the water. Bring the pot to a steady simmer.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 12,
+      "instruction": "Add the broken spaghetti and the cannellini beans. Cook, stirring now and then, until the pasta is tender and the broth has thickened around the beans.",
+      "tip": "Stir so the pasta does not sit on the base and stick.",
+      "heat": "medium hob"
+    },
+    {
+      "minutes": 4,
+      "instruction": "Fold in the kale and cook until it wilts. Taste for salt and ladle into warm bowls with plenty of the broth.",
+      "heat": "low hob"
+    }
+  ],
+  "prepMinutes": 8,
+  "cookMinutes": 22,
+  "statedPerServing": {
+    "calories": 478,
+    "protein": 23.4,
+    "carbs": 75.3,
+    "fat": 9.3,
+    "fibre": 18.1
+  },
+  "dietary": [
+    "vegetarian",
+    "vegan",
+    "dairy-free"
+  ],
+  "image": {
+    "file": "pasta-e-fagioli.webp",
+    "alt": "Cannellini beans and pasta in a tomato sauce",
+    "credit": "Spinoziano via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pasta_e_fagioli_cannellini.jpg",
+    "license": "CC BY-SA 4.0"
+  }
+}
