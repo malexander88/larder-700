@@ -102,10 +102,12 @@
   ],
   "image": {
     "file": "chicken-cacciatore-peppers.webp",
-    "alt": "Chicken cacciatore with peppers",
-    "credit": "Evan Joshua Swigart (TheCulinaryGeek) from Chicago via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg",
-    "license": "CC BY 2.0"
+    "alt": "Chicken cacciatore with peppers, olives and tomato",
+    "credit": "Photo by PRATEEK JAISWAL on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1680359873636-41d743a683e8?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8NHx8Y2hpY2tlbiUyMGNhY2NpYXRvcmV8ZW58MXwwfHx8MTc5NjMzNzI0MHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@prateekjaiswal?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 438,

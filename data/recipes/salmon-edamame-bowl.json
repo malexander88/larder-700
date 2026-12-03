@@ -86,9 +86,11 @@
   "image": {
     "file": "salmon-edamame-bowl.webp",
     "alt": "Salmon and edamame rice bowl",
-    "credit": "Tokumeigakarinoaoshima via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nakau_salmon_bowl_and_udon.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by You Le on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1670816978291-a5cf23d87968?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8c2FsbW9uJTIwcmljZSUyMGJvd2x8ZW58MXwwfHx8MTc5NjMzNzMyOHww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@le_y0u?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 498,
