@@ -108,9 +108,11 @@
   "image": {
     "file": "thai-basil-turkey.webp",
     "alt": "Thai basil mince with green beans and rice",
-    "credit": "Luca Nebuloni via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thai_basil_chicken_(20976874546).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by Jacques Bopp on Unsplash",
+    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1573409157829-fc549dc70bc3?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBiZWFucyUyMG1pbmNlZCUyMHBvcmt8ZW58MXwwfHx8MTc5NjM1Mjk1MXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@jacquesbopp?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 473,
