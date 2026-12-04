@@ -89,12 +89,10 @@
   ],
   "image": {
     "file": "chicken-cabbage-stir.webp",
-    "alt": "Chicken and cabbage stir-fry, plated for dinner",
-    "credit": "Photo by Ritupon Baishya on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1788576999432-91ec9367d0b1?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MTB8fGNoaWNrZW4lMjBjYWJiYWdlJTIwc3RpciUyMGZyeXxlbnwxfDB8fHwxNzk2MTIwMTUzfDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@clynt?utm_source=low_cal_dinners&utm_medium=referral"
+    "alt": "Chicken stir-fry with peppers, carrots and rice",
+    "credit": "Andy Li via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stir_fried_chicken_with_satay_sauce_-_Stir_Fry_by_CK_2025-04-06.jpg",
+    "license": "CC0"
   },
   "statedPerServing": {
     "calories": 405,
