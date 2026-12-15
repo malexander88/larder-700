@@ -95,12 +95,10 @@
   ],
   "image": {
     "file": "mussel-chilli-tomatoes.webp",
-    "alt": "Chilli mussels with tomatoes, plated for dinner",
-    "credit": "Photo by Christopher Carson on Unsplash",
-    "sourceUrl": "https://unsplash.com/?utm_source=low_cal_dinners&utm_medium=referral",
-    "license": "Unsplash License",
-    "hotlink": "https://images.unsplash.com/photo-1516687773447-14c58c40816e?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8M3x8bXVzc2VscyUyMHRvbWF0byUyMGNoaWxsaXxlbnwwfDB8fHwxNzk2MTI5Mjk3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
-    "photographerUrl": "https://unsplash.com/@bhris1017?utm_source=low_cal_dinners&utm_medium=referral"
+    "alt": "Mussels with roasted cherry tomatoes on a white plate",
+    "credit": "Charles Haynes via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mussel_dish.jpg",
+    "license": "CC BY-SA 2.0"
   },
   "statedPerServing": {
     "calories": 451,
