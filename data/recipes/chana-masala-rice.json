@@ -110,9 +110,11 @@
   "image": {
     "file": "chana-masala-rice.webp",
     "alt": "Chana masala with basmati",
-    "credit": "Johan Bichel Lindegaard from Copenhagen via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg",
-    "license": "CC BY 2.0"
+    "credit": "Photo by PRATEEK JAISWAL on Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/93RhzdPTCyU?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1680359873815-f5300586dd8d?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8Y2hhbmElMjBtYXNhbGElMjBiYXNtYXRpfGVufDF8MHx8fDE3OTczNjAzNzB8MA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@prateekjaiswal?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 454,
