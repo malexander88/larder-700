@@ -108,9 +108,11 @@
   "image": {
     "file": "masala-scrambled-eggs.webp",
     "alt": "Masala scrambled eggs in a pan",
-    "credit": "Vmalvjay via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mutta_Thoran(Scrambled_Egg_with_Spicy_Coconut_Masala)_01.JPG",
-    "license": "CC BY-SA 4.0"
+    "credit": "Photo by David Marquez on Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/vAnifeu2vW4?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1787761460248-672823a370dc?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8Mnx8bWFzYWxhJTIwc2NyYW1ibGVkJTIwZWdnc3xlbnwxfDB8fHwxNzk3MzYwNzQ3fDA&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@mark_ez_estudio?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 453,
