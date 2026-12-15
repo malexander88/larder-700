@@ -86,9 +86,11 @@
   "image": {
     "file": "egg-tomato-stir.webp",
     "alt": "Tomato and egg stir-fry",
-    "credit": "Banej via Wikimedia Commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_Noodle_With_Tomato_and_Egg_Sauce.jpg",
-    "license": "CC BY-SA 3.0"
+    "credit": "Photo by Katasis Asta on Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/ZVLU3UKhWyY?utm_source=low_cal_dinners&utm_medium=referral",
+    "license": "Unsplash License",
+    "hotlink": "https://images.unsplash.com/photo-1660883495709-125336a5462f?ixid=M3wxMTQ5ODU1fDB8MXxzZWFyY2h8MXx8dG9tYXRvJTIwZWdnJTIwc3Rpci1mcnl8ZW58MXwwfHx8MTc5NzM2MDYyNXww&ixlib=rb-4.1.0&w=1200&q=80&fm=webp&fit=crop",
+    "photographerUrl": "https://unsplash.com/@katasis?utm_source=low_cal_dinners&utm_medium=referral"
   },
   "statedPerServing": {
     "calories": 435,
