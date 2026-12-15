@@ -25,6 +25,117 @@ export function reelDurationMs(order: number, openCount: number): number {
   return Math.round(first + (span * order) / (openCount - 1))
 }
 
+const MATCH_AISLES = new Set(["fruit-veg", "meat-fish", "plant-based", "grains", "frozen"])
+const SKIP_MATCH_AISLES = new Set(["spices", "oils-sauces"])
+/** Aromatics and garnishes turn up in almost every dinner, so they are not a match. */
+const AROMATIC_IDS = new Set([
+  "garlic",
+  "ginger",
+  "chilli-fresh",
+  "coriander-leaf",
+  "parsley",
+  "mint",
+  "basil",
+  "dill",
+  "rosemary",
+  "sage",
+  "curry-leaves",
+  "lemon",
+  "lime",
+  "lemon-juice",
+  "lime-juice",
+  "orange",
+  "orange-juice",
+])
+const MIN_MATCH_GRAMS = 40
+const PROTEIN_FLAGS = ["chicken", "beef", "pork", "turkey", "fish", "seafood", "tofu", "egg", "legume"] as const
+const PROTEIN_LABEL: Record<(typeof PROTEIN_FLAGS)[number], string> = {
+  chicken: "chicken",
+  beef: "beef",
+  pork: "pork",
+  turkey: "turkey",
+  fish: "fish",
+  seafood: "seafood",
+  tofu: "tofu",
+  egg: "egg",
+  legume: "beans or lentils",
+}
+
+export type MatchIngredient = { id: string; name?: string; flags?: string[]; grams?: number }
+export type MatchDish = { slug: string; ingredients?: MatchIngredient[] }
+export type MatchFood = { aisle?: string; shopName?: string; flags?: string[] }
+
+export type SharedIngredient = { key: string; label: string }
+
+function isMatchIngredient(ingredient: MatchIngredient, foods: Record<string, MatchFood>): boolean {
+  const food = foods[ingredient.id]
+  const name = ingredient.name || food?.shopName || ""
+  if (isPantryStaple(ingredient.id, name)) return false
+  if (AROMATIC_IDS.has(ingredient.id)) return false
+  if (ingredient.grams != null && ingredient.grams < MIN_MATCH_GRAMS) return false
+  if (food?.aisle && SKIP_MATCH_AISLES.has(food.aisle)) return false
+  const flags = [...(ingredient.flags ?? []), ...(food?.flags ?? [])]
+  if (PROTEIN_FLAGS.some((flag) => flags.includes(flag))) return true
+  if (!food?.aisle) return false
+  return MATCH_AISLES.has(food.aisle)
+}
+
+/** Proteins group by animal or plant (chicken, beef, tofu). Vegetables and sides stay as the actual food. */
+export function matchKeys(dish: MatchDish, foods: Record<string, MatchFood> = {}): SharedIngredient[] {
+  const found = new Map<string, string>()
+  for (const ingredient of dish.ingredients ?? []) {
+    if (!ingredient.id || !isMatchIngredient(ingredient, foods)) continue
+    const flags = [...(ingredient.flags ?? []), ...(foods[ingredient.id]?.flags ?? [])]
+    const protein = PROTEIN_FLAGS.find((flag) => flags.includes(flag))
+    if (protein) {
+      found.set(`protein:${protein}`, PROTEIN_LABEL[protein])
+      continue
+    }
+    found.set(`id:${ingredient.id}`, foods[ingredient.id]?.shopName || ingredient.name || ingredient.id)
+  }
+  return [...found].map(([key, label]) => ({ key, label }))
+}
+
+/**
+ * One protein or side that enough dinners share.
+ * With nothing held, the dinners only have to share it with each other.
+ * With holds, it has to be on a held dinner, and enough other dinners must have it too.
+ */
+export function chooseSharedIngredient(
+  catalog: readonly MatchDish[],
+  held: readonly MatchDish[],
+  needed: number,
+  foods: Record<string, MatchFood> = {},
+  random: () => number = Math.random,
+): SharedIngredient | null {
+  if (needed < 1) return null
+  const heldSlugs = new Set(held.map((dish) => dish.slug))
+  const allowed = held.length > 0 ? new Set(held.flatMap((dish) => matchKeys(dish, foods).map((item) => item.key))) : null
+  if (allowed && allowed.size === 0) return null
+  const groups = new Map<string, { label: string; count: number }>()
+  for (const dish of catalog) {
+    if (heldSlugs.has(dish.slug)) continue
+    for (const item of matchKeys(dish, foods)) {
+      if (allowed && !allowed.has(item.key)) continue
+      const group = groups.get(item.key) ?? { label: item.label, count: 0 }
+      group.count += 1
+      groups.set(item.key, group)
+    }
+  }
+  const viable = [...groups.entries()].filter(([, group]) => group.count >= needed)
+  if (viable.length === 0) return null
+  const rich = viable.filter(([, group]) => group.count >= needed * 4)
+  const pool = rich.length > 0 ? rich : viable
+  const index = Math.min(pool.length - 1, Math.floor(random() * pool.length))
+  const chosen = pool[index]
+  if (!chosen) return null
+  return { key: chosen[0], label: chosen[1].label }
+}
+
+export function dishesWithIngredient<T extends MatchDish>(catalog: readonly T[], key: string, foods: Record<string, MatchFood> = {}): T[] {
+  return catalog.filter((dish) => matchKeys(dish, foods).some((item) => item.key === key))
+}
+
 type SpinOptions = {
   random?: () => number
   /** Slugs already on screen. Replacements, including mid-spin frames, stay outside this set except for held dishes. */
