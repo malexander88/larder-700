@@ -71,7 +71,7 @@ export function DishImage({
   alt: string
   className?: string
   priority?: boolean
-  /** Skip the on-device file cache. The surprise reel uses this so the spin stays on the compositor. */
+  /** Skip the on-device file cache. Lucky dip uses this so the reels stay on the compositor. */
   nativeCache?: boolean
 }) {
   const remote = /^https?:\/\//.test(file)

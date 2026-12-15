@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react"
 import Link from "next/link"
 import { App } from "@capacitor/app"
-import { ArrowUp, Dices, Search, SlidersHorizontal, Sparkles } from "lucide-react"
+import { ArrowUp, Dices, Search, SlidersHorizontal } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -19,7 +19,6 @@ import {
 } from "@/lib/constants"
 import { DishImage } from "@/components/dish-image"
 import { LuckyDip } from "@/components/lucky-dip"
-import { SurpriseReel } from "@/components/surprise-reel"
 import { useLibrary } from "@/components/library-provider"
 import { applyFilters, DEFAULT_FILTERS, type CatalogItem, type Filters, type SortKey } from "@/lib/filter"
 import { useShoppingList } from "@/components/use-basket"
@@ -74,7 +73,6 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
   const [searching, setSearching] = useState(false)
   const [shuffleKey, setShuffleKey] = useState(0)
   const [sections, setSections] = useState<HomeSections | null>(null)
-  const [surpriseOpen, setSurpriseOpen] = useState(false)
   const [luckyOpen, setLuckyOpen] = useState(false)
   const appliedShuffle = useRef(-1)
   const sentinelRef = useRef<HTMLDivElement>(null)
@@ -259,15 +257,7 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
           </div>
         </form>
         {!filters.query && catalog.length > 0 ? (
-          <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
-            <button
-              type="button"
-              className="inline-flex h-10 items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-black"
-              onClick={() => setSurpriseOpen(true)}
-            >
-              <Sparkles className="size-4" strokeWidth={1.75} />
-              Surprise me
-            </button>
+          <div className="mt-3 flex justify-center">
             <button
               type="button"
               className="inline-flex h-10 items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-black"
@@ -405,7 +395,6 @@ export function RecipeBrowser({ catalog: seed, focusSearch = false }: { catalog:
           </div>
         </SheetContent>
       </Sheet>
-      {surpriseOpen ? <SurpriseReel catalog={catalog} native={library.native} onClose={() => setSurpriseOpen(false)} /> : null}
       {luckyOpen ? <LuckyDip catalog={catalog} native={library.native} onClose={() => setLuckyOpen(false)} /> : null}
     </div>
   )
