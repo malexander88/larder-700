@@ -3,9 +3,26 @@ import type { ShoppingAddition } from "./shopping-list"
 /** A week of dinners is the most that still reads as separate reels on a phone. */
 export const LUCKY_DIP_DAYS = [1, 2, 3, 4, 5, 6, 7] as const
 
+/** Photos on each spinning wheel. Enough to see them pass, not so many they blur. */
+export const WHEEL_CELLS = 8
+
+/** Wall-clock time from the start of a spin until the last reel stops. */
+export const LUCKY_SPIN_MS = 3000
+
 export type LuckySpin<T extends { slug: string }> = {
   reels: T[][]
   landed: T[]
+}
+
+/**
+ * How long one open reel scrolls. Reels stop from left to right.
+ * The last open reel finishes at LUCKY_SPIN_MS.
+ */
+export function reelDurationMs(order: number, openCount: number): number {
+  if (openCount <= 1) return LUCKY_SPIN_MS
+  const first = 2200
+  const span = LUCKY_SPIN_MS - first
+  return Math.round(first + (span * order) / (openCount - 1))
 }
 
 type SpinOptions = {
@@ -126,29 +143,11 @@ function shuffle<T>(items: readonly T[], random: () => number): T[] {
   return copy
 }
 
-function pickFrom<T extends { slug: string }>(items: readonly T[], blocked: ReadonlySet<string>, random: () => number): T | null {
-  const pool = uniquePool(items, blocked)
-  if (pool.length === 0) return null
-  const index = Math.min(pool.length - 1, Math.floor(random() * pool.length))
-  return pool[index] ?? null
-}
-
-function stopFrames(openIndexes: number[], frames: number): Map<number, number> {
-  const last = frames - 1
-  const openCount = openIndexes.length
-  const gap = openCount <= 1 ? 0 : Math.max(1, Math.floor(last / openCount))
-  const first = Math.max(gap, last - (openCount - 1) * gap)
-  const stops = new Map<number, number>()
-  openIndexes.forEach((index, order) => {
-    stops.set(index, Math.min(last, first + order * gap))
-  })
-  return stops
-}
-
 /**
- * Build a fruit-machine spin. Held slots never move. Every other slot lands on a
- * dish that is not already on screen, and no frame shows the same dish twice.
- * Open reels stop one after another.
+ * Build a fruit-machine spin. Each open reel is its own strip of different
+ * dinners, and no dinner is used on more than one reel, so two windows cannot
+ * show the same dish no matter where they are on the wheel. Held dinners stay
+ * put. The last cell of each open reel is the one it stops on.
  */
 export function spinLuckyDip<T extends { slug: string }>(
   catalog: readonly T[],
@@ -164,51 +163,41 @@ export function spinLuckyDip<T extends { slug: string }>(
 
   const openIndexes = heldSlots.flatMap((dish, index) => (dish ? [] : [index]))
   const blocked = new Set<string>([...(options.avoid ?? []), ...heldSlugs])
-  const winners = shuffle(uniquePool(catalog, blocked), random)
-  if (winners.length < openIndexes.length) return null
+  const pool = shuffle(uniquePool(catalog, blocked), random)
+  if (pool.length < openIndexes.length) return null
+  if (openIndexes.length === 0) {
+    return { reels: heldSlots.map((dish) => [dish!]), landed: heldSlots.map((dish) => dish!) }
+  }
 
+  const requested = Math.max(1, options.frames ?? WHEEL_CELLS)
+  const cells = Math.max(1, Math.min(requested, Math.floor(pool.length / openIndexes.length)))
+  const winners = pool.slice(0, openIndexes.length)
+  const rest = pool.slice(openIndexes.length)
   const winnerAt = new Map<number, T>()
   openIndexes.forEach((index, order) => {
     const winner = winners[order]
     if (winner) winnerAt.set(index, winner)
   })
-
   const landed = heldSlots.map((dish, index) => dish ?? winnerAt.get(index)!)
-  if (openIndexes.length === 0) {
-    return { reels: landed.map((dish) => [dish]), landed }
-  }
+  const reels: T[][] = []
 
-  const frames = Math.max(8, options.frames ?? 12)
-  const stops = stopFrames(openIndexes, frames)
-  const reels: T[][] = Array.from({ length: days }, () => [])
-
-  for (let frame = 0; frame < frames; frame += 1) {
-    const row: (T | undefined)[] = Array.from({ length: days })
-    const visible = new Set<string>()
-    for (let index = 0; index < days; index += 1) {
-      const heldDish = heldSlots[index]
-      const stop = stops.get(index)
-      if (!heldDish && (stop === undefined || frame < stop)) continue
-      const dish = heldDish ?? winnerAt.get(index)
-      if (!dish || visible.has(dish.slug)) return null
-      row[index] = dish
-      visible.add(dish.slug)
+  for (let index = 0; index < days; index += 1) {
+    const heldDish = heldSlots[index]
+    if (heldDish) {
+      reels.push(Array.from({ length: cells }, () => heldDish))
+      continue
     }
-    for (let index = 0; index < days; index += 1) {
-      if (row[index]) continue
-      // Keep the reel moving, and save the winner for the frame it stops.
-      const spinning = new Set([...blocked, ...visible])
-      const winner = winnerAt.get(index)
-      if (winner) spinning.add(winner.slug)
-      const previous = reels[index]?.[frame - 1]
-      if (previous) spinning.add(previous.slug)
-      const dish = pickFrom(catalog, spinning, random) ?? pickFrom(catalog, new Set([...blocked, ...visible]), random)
+    const order = openIndexes.indexOf(index)
+    const strip: T[] = []
+    for (let cell = 0; cell < cells - 1; cell += 1) {
+      const dish = rest[cell * openIndexes.length + order]
       if (!dish) return null
-      row[index] = dish
-      visible.add(dish.slug)
+      strip.push(dish)
     }
-    if (visible.size !== days) return null
-    for (let index = 0; index < days; index += 1) reels[index]!.push(row[index]!)
+    const winner = winnerAt.get(index)
+    if (!winner) return null
+    strip.push(winner)
+    reels.push(strip)
   }
 
   return { reels, landed }

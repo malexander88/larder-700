@@ -184,30 +184,8 @@ html.light {
     0 0 28px rgba(255, 255, 255, 0.28);
 }
 
-@keyframes reel-tick {
-  0% { transform: translate3d(0, -32%, 0); filter: blur(1.4px); }
-  100% { transform: translate3d(0, 0, 0); filter: blur(0); }
-}
-
-.reel-tick {
-  animation: reel-tick 0.16s cubic-bezier(0.15, 0.85, 0.2, 1);
-}
-
-@keyframes reel-settle {
-  0% { transform: translate3d(0, -48%, 0); }
-  58% { transform: translate3d(0, 7%, 0); }
-  100% { transform: translate3d(0, 0, 0); }
-}
-
-.reel-settle {
-  animation: reel-settle 0.48s cubic-bezier(0.16, 0.84, 0.28, 1);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .reel-tick,
-  .reel-settle {
-    animation: none;
-  }
+.lucky-strip {
+  will-change: transform;
 }
 
 .no-scrollbar {

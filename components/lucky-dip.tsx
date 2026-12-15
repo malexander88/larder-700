@@ -8,7 +8,7 @@ import { useShoppingList } from "@/components/use-basket"
 import { foods } from "@/lib/foods"
 import type { CatalogItem } from "@/lib/filter"
 import { catalogImageFile } from "@/lib/image-revision"
-import { LUCKY_DIP_DAYS, luckyDipAdditions, spinLuckyDip, type LuckySpin } from "@/lib/lucky-dip"
+import { LUCKY_DIP_DAYS, luckyDipAdditions, reelDurationMs, spinLuckyDip, type LuckySpin } from "@/lib/lucky-dip"
 import { OVERLAY_BACK_EVENT } from "@/lib/navigation"
 import { addToShoppingList } from "@/lib/shopping-list"
 import { cn } from "cn"
@@ -27,9 +27,146 @@ function useReducedMotion() {
   return useSyncExternalStore(subscribeReduced, reducedNow, () => false)
 }
 
+function SlotReel({
+  reel,
+  held,
+  lock,
+  native,
+  days,
+  duration,
+  spinId,
+  spinning,
+  ready,
+  onToggle,
+  onSettled,
+}: {
+  reel: CatalogItem[]
+  held: boolean
+  lock: boolean
+  native: boolean
+  days: number
+  duration: number
+  spinId: number
+  spinning: boolean
+  ready: boolean
+  onToggle: () => void
+  onSettled: () => void
+}) {
+  const windowRef = useRef<HTMLDivElement>(null)
+  const stripRef = useRef<HTMLDivElement>(null)
+  const onSettledRef = useRef(onSettled)
+  const [shown, setShown] = useState(lock ? Math.max(0, reel.length - 1) : 0)
+  onSettledRef.current = onSettled
+  const dish = reel[Math.min(shown, reel.length - 1)] ?? reel[0]
+
+  useEffect(() => {
+    const win = windowRef.current
+    const strip = stripRef.current
+    if (!win || !strip) return
+    let cancelled = false
+    let raf = 0
+    let anim: Animation | undefined
+    let settled = false
+    const finish = () => {
+      if (cancelled || settled) return
+      settled = true
+      setShown(Math.max(0, reel.length - 1))
+      onSettledRef.current()
+    }
+    const place = (height: number) => {
+      const end = -((reel.length - 1) * height)
+      for (const cell of strip.querySelectorAll<HTMLElement>("[data-reel-cell]")) {
+        cell.style.height = `${height}px`
+      }
+      if (lock || reel.length < 2 || duration <= 0) {
+        strip.style.transform = `translate3d(0, ${end}px, 0)`
+        finish()
+        return
+      }
+      strip.style.transform = "translate3d(0, 0, 0)"
+      anim = strip.animate([{ transform: "translate3d(0, 0, 0)" }, { transform: `translate3d(0, ${end}px, 0)` }], {
+        duration,
+        easing: REEL_EASE,
+        fill: "forwards",
+      })
+      const tick = () => {
+        if (cancelled) return
+        const matrix = new DOMMatrixReadOnly(getComputedStyle(strip).transform)
+        const index = Math.min(reel.length - 1, Math.max(0, Math.round(-matrix.m42 / height)))
+        setShown((current) => (current === index ? current : index))
+        if (anim?.playState === "finished") {
+          strip.style.transform = `translate3d(0, ${end}px, 0)`
+          finish()
+          return
+        }
+        raf = requestAnimationFrame(tick)
+      }
+      raf = requestAnimationFrame(tick)
+    }
+    const start = () => {
+      if (cancelled) return
+      const height = win.clientHeight
+      if (height < 8) {
+        raf = requestAnimationFrame(start)
+        return
+      }
+      place(height)
+    }
+    raf = requestAnimationFrame(start)
+    return () => {
+      cancelled = true
+      cancelAnimationFrame(raf)
+      anim?.cancel()
+    }
+  }, [spinId, lock, duration, reel])
+
+  if (!dish) return null
+  return (
+    <li data-lucky-slug={dish.slug} data-lucky-held={held ? "true" : "false"} data-reel-settled={spinning ? "false" : "true"}>
+      <div ref={windowRef} data-reel-window className={cn("lucky-window relative aspect-square bg-[#111]", !spinning && "landed", held && "held")}>
+        <div ref={stripRef} data-reel-strip className="lucky-strip absolute inset-x-0 top-0">
+          {reel.map((item, cell) => (
+            <div key={`${spinId}-${cell}-${item.slug}`} data-reel-cell className="aspect-square w-full">
+              <DishImage file={catalogImageFile(item.image)} alt="" nativeCache={false} className="h-full w-full object-cover" />
+            </div>
+          ))}
+        </div>
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-5 bg-gradient-to-b from-black/70 to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-6 bg-gradient-to-t from-black/55 to-transparent" />
+        <button
+          type="button"
+          aria-pressed={held}
+          aria-label={held ? `Held ${dish.title}` : `Hold ${dish.title}`}
+          disabled={spinning || !ready}
+          onClick={onToggle}
+          className={cn(
+            "absolute top-1.5 right-1.5 z-10 grid size-9 place-items-center rounded-full border",
+            held ? "border-white bg-white text-black" : "border-white/45 bg-black/55 text-white",
+            spinning && "opacity-40",
+          )}
+        >
+          <Check className="size-5" strokeWidth={2.5} />
+        </button>
+      </div>
+      <Link
+        href={recipeHref(dish.slug, native)}
+        className={cn(
+          "mt-1.5 line-clamp-2 min-h-8 text-center leading-4 tracking-tight text-white",
+          days >= 3 && days !== 4 ? "text-[11px]" : "text-xs",
+          spinning && "pointer-events-none",
+        )}
+      >
+        {dish.title}
+      </Link>
+    </li>
+  )
+}
+
 function recipeHref(slug: string, native: boolean) {
   return native ? `/recipe/view/?slug=${encodeURIComponent(slug)}` : `/recipe/${slug}/`
 }
+
+const REEL_EASE = "cubic-bezier(0.22, 0.08, 0.18, 1)"
 
 function gridClass(days: number) {
   if (days === 1) return "mx-auto grid max-w-[280px] grid-cols-1 gap-3"
@@ -52,12 +189,13 @@ export function LuckyDip({
   const [days, setDays] = useState<number | null>(null)
   const [board, setBoard] = useState<LuckySpin<CatalogItem> | null>(null)
   const [held, setHeld] = useState<boolean[]>([])
-  const [frame, setFrame] = useState(0)
   const [spinning, setSpinning] = useState(false)
   const [notice, setNotice] = useState("")
   const [shortfall, setShortfall] = useState("")
   const committed = useRef(new Set<string>())
   const token = useRef(0)
+  const [spinId, setSpinId] = useState(0)
+  const pending = useRef(0)
   const onCloseRef = useRef(onClose)
   const dialogRef = useRef<HTMLDivElement>(null)
   onCloseRef.current = onClose
@@ -85,29 +223,17 @@ export function LuckyDip({
 
   function show(next: LuckySpin<CatalogItem>) {
     const id = ++token.current
+    setSpinId(id)
     setBoard(next)
-    setFrame(0)
     setShortfall("")
-    const length = next.reels[0]?.length ?? 1
-    if (reduced || length < 2) {
-      setFrame(Math.max(0, length - 1))
-      setSpinning(false)
-      return
-    }
-    setSpinning(true)
-    let current = 0
-    const step = () => {
-      if (token.current !== id) return
-      current += 1
-      setFrame(current)
-      if (current >= length - 1) {
-        setSpinning(false)
-        return
-      }
-      const progress = current / (length - 1)
-      window.setTimeout(step, 36 + Math.round(progress * progress * progress * 480))
-    }
-    window.setTimeout(step, 36)
+    const moving = !reduced && next.reels.some((reel) => new Set(reel.map((dish) => dish.slug)).size > 1)
+    pending.current = moving ? next.reels.length : 0
+    setSpinning(moving)
+  }
+
+  function reelSettled() {
+    pending.current -= 1
+    if (pending.current <= 0) setSpinning(false)
   }
 
   function start(nextDays: number) {
@@ -115,7 +241,6 @@ export function LuckyDip({
       catalog,
       nextDays,
       Array.from({ length: nextDays }, () => null),
-      { frames: 14 },
     )
     if (!next) {
       setShortfall("Not enough different dinners for that many days.")
@@ -132,7 +257,6 @@ export function LuckyDip({
     const heldSlots = board.landed.map((dish, index) => (held[index] ? dish : null))
     const next = spinLuckyDip(catalog, days, heldSlots, {
       avoid: board.landed.map((dish) => dish.slug),
-      frames: 14,
     })
     if (!next) {
       setShortfall("Not enough different dinners to replace the open squares.")
@@ -242,49 +366,24 @@ export function LuckyDip({
             </div>
             <ul className={gridClass(days)}>
               {board.reels.map((reel, index) => {
-                const dish = reel[Math.min(frame, reel.length - 1)] ?? reel[0]
-                if (!dish) return null
-                const isHeld = held[index] === true
-                const landedSlug = reel[reel.length - 1]?.slug
-                const motion = isHeld || reduced ? "" : dish.slug === landedSlug ? "reel-settle" : "reel-tick"
+                const moving = new Set(reel.map((dish) => dish.slug)).size > 1
+                const openOrder = board.reels.slice(0, index).filter((item) => new Set(item.map((dish) => dish.slug)).size > 1).length
+                const openCount = board.reels.filter((item) => new Set(item.map((dish) => dish.slug)).size > 1).length
                 return (
-                  <li key={index} data-lucky-slug={dish.slug} data-lucky-held={isHeld ? "true" : "false"}>
-                    <div className={cn("lucky-window relative aspect-square bg-[#111]", !spinning && "landed", isHeld && "held")}>
-                      <DishImage
-                        key={dish.slug}
-                        file={catalogImageFile(dish.image)}
-                        alt=""
-                        nativeCache={false}
-                        className={cn("h-full w-full object-cover", motion)}
-                      />
-                      <div className="pointer-events-none absolute inset-x-0 top-0 h-5 bg-gradient-to-b from-black/70 to-transparent" />
-                      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-6 bg-gradient-to-t from-black/55 to-transparent" />
-                      <button
-                        type="button"
-                        aria-pressed={isHeld}
-                        aria-label={isHeld ? `Held ${dish.title}` : `Hold ${dish.title}`}
-                        disabled={spinning || !ready}
-                        onClick={() => toggle(index)}
-                        className={cn(
-                          "absolute top-1.5 right-1.5 z-10 grid size-9 place-items-center rounded-full border",
-                          isHeld ? "border-white bg-white text-black" : "border-white/45 bg-black/55 text-white",
-                          spinning && "opacity-40",
-                        )}
-                      >
-                        <Check className="size-5" strokeWidth={2.5} />
-                      </button>
-                    </div>
-                    <Link
-                      href={recipeHref(dish.slug, native)}
-                      className={cn(
-                        "mt-1.5 line-clamp-2 min-h-8 text-center leading-4 tracking-tight text-white",
-                        days >= 3 && days !== 4 ? "text-[11px]" : "text-xs",
-                        spinning && "pointer-events-none",
-                      )}
-                    >
-                      {dish.title}
-                    </Link>
-                  </li>
+                  <SlotReel
+                    key={`${spinId}-${index}`}
+                    reel={reel}
+                    held={held[index] === true}
+                    lock={!moving || reduced}
+                    native={native}
+                    days={days}
+                    duration={moving && !reduced ? reelDurationMs(openOrder, Math.max(1, openCount)) : 0}
+                    spinId={spinId}
+                    spinning={spinning}
+                    ready={ready}
+                    onToggle={() => toggle(index)}
+                    onSettled={reelSettled}
+                  />
                 )
               })}
             </ul>

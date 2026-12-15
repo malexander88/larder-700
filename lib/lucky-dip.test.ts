@@ -1,7 +1,7 @@
 import assert from "node:assert/strict"
 import test from "node:test"
 import { foods } from "./foods"
-import { isPantryStaple, luckyDipAdditions, spinLuckyDip, type LuckyDish } from "./lucky-dip"
+import { isPantryStaple, LUCKY_SPIN_MS, luckyDipAdditions, reelDurationMs, spinLuckyDip, WHEEL_CELLS, type LuckyDish } from "./lucky-dip"
 import { addToShoppingList, formatQuantityList } from "./shopping-list"
 import type { Food } from "./schema"
 
@@ -17,7 +17,7 @@ function slugs<T extends { slug: string }>(items: readonly T[]) {
 }
 
 test("a spin lands on different dinners and never repeats one in a frame", () => {
-  const catalog = dinners(24)
+  const catalog = dinners(48)
   const spin = spinLuckyDip(catalog, 4, [null, null, null, null], { random: () => 0.3, frames: 12 })
   assert.ok(spin)
   assert.equal(spin.landed.length, 4)
@@ -28,33 +28,45 @@ test("a spin lands on different dinners and never repeats one in a frame", () =>
     const shown: string[] = spin.reels.map((reel) => reel[frame]!.slug)
     assert.equal(new Set(shown).size, shown.length)
   }
-  spin.reels.forEach((reel, index) => {
-    assert.equal(reel.at(-1)?.slug, spin.landed[index]?.slug)
-  })
+  const used = new Set<string>()
+  for (const reel of spin.reels) {
+    for (const dish of reel) {
+      assert.equal(used.has(dish.slug), false)
+      used.add(dish.slug)
+    }
+    assert.equal(reel.at(-1)?.slug, spin.landed[spin.reels.indexOf(reel)]?.slug)
+  }
 })
 
-test("open reels stop one after another and a held dinner never moves", () => {
-  const catalog = dinners(24)
+test("a held dinner stays on its reel and is not on any spinning wheel", () => {
+  const catalog = dinners(40)
   const held = catalog[3]!
-  const spin = spinLuckyDip(catalog, 3, [held, null, null], { random: () => 0.15, frames: 12 })
+  const spin = spinLuckyDip(catalog, 3, [held, null, null], { random: () => 0.15 })
   assert.ok(spin)
   assert.equal(spin.landed[0]?.slug, held.slug)
   assert.ok(spin.reels[0]!.every((dish) => dish.slug === held.slug))
-  assert.ok(spin.reels[1]!.some((dish) => dish.slug !== spin.landed[1]?.slug))
-  assert.ok(spin.reels[2]!.some((dish) => dish.slug !== spin.landed[2]?.slug))
-
-  function lastChange(reel: { slug: string }[]) {
-    let frame = 0
-    for (let index = 1; index < reel.length; index += 1) {
-      if (reel[index]!.slug !== reel[index - 1]!.slug) frame = index
-    }
-    return frame
+  assert.equal(spin.reels[1]!.length, WHEEL_CELLS)
+  for (const reel of spin.reels.slice(1)) {
+    assert.equal(new Set(slugs(reel)).size, reel.length)
+    assert.equal(reel.some((dish) => dish.slug === held.slug), false)
+    assert.equal(reel.at(-1)?.slug === spin.reels[1]!.at(-1)?.slug && reel !== spin.reels[1], false)
   }
+  const spinning = new Set<string>()
+  for (const reel of spin.reels.slice(1)) {
+    for (const dish of reel) {
+      assert.equal(spinning.has(dish.slug), false)
+      spinning.add(dish.slug)
+    }
+  }
+})
 
-  const firstOpen = lastChange(spin.reels[1]!)
-  const secondOpen = lastChange(spin.reels[2]!)
-  assert.ok(firstOpen < secondOpen)
-  assert.ok(firstOpen < spin.reels[1]!.length - 1)
+test("the last reel is timed to stop at 3 seconds and earlier reels stop sooner", () => {
+  assert.equal(reelDurationMs(0, 1), LUCKY_SPIN_MS)
+  assert.equal(reelDurationMs(2, 3), LUCKY_SPIN_MS)
+  assert.ok(reelDurationMs(0, 3) < reelDurationMs(1, 3))
+  assert.ok(reelDurationMs(1, 3) < reelDurationMs(2, 3))
+  assert.ok(reelDurationMs(0, 7) >= 2000)
+  assert.equal(reelDurationMs(6, 7), LUCKY_SPIN_MS)
 })
 
 test("spin again keeps holds and will not bring back anything still on screen", () => {
