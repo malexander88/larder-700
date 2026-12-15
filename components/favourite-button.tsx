@@ -16,7 +16,7 @@ export function FavouriteButton({ slug, className }: { slug: string; className?:
       aria-pressed={saved}
       aria-label={saved ? "Remove from favourites" : "Save to favourites"}
       className={cn(
-        "grid size-10 place-items-center rounded-full border border-white/15 bg-black/35 text-white backdrop-blur-md transition hover:bg-black/55",
+        "look-heart grid size-10 place-items-center rounded-full border border-white/15 bg-black/35 text-white backdrop-blur-md transition hover:bg-black/55",
         pop && "animate-heart",
         className,
       )}
@@ -28,7 +28,7 @@ export function FavouriteButton({ slug, className }: { slug: string; className?:
       }}
       onAnimationEnd={() => setPop(false)}
     >
-      <Heart className={cn("size-5", saved && "fill-white text-white")} strokeWidth={1.5} />
+      <Heart className={cn("size-5", saved && "fill-current")} strokeWidth={1.5} />
     </button>
   )
 }

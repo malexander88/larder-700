@@ -42,9 +42,9 @@ export function FavouritesView({ catalog: seed }: { catalog: CatalogItem[] }) {
           const href = library.native ? `/recipe/view/?slug=${encodeURIComponent(recipe.slug)}` : `/recipe/${recipe.slug}/`
           return (
             <li key={recipe.slug} className="relative">
-              <Link href={href} className="relative block overflow-hidden rounded-[22px]">
+              <Link href={href} className="look-plate look-rivet relative block overflow-hidden rounded-[22px]">
                 <DishImage file={catalogImageFile(recipe.image)} alt={recipe.imageAlt} className="aspect-[4/5] w-full object-cover" />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
+                <div className="look-shade pointer-events-none absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-4 text-white">
                   <h2 className="text-2xl tracking-tight">{recipe.title}</h2>
                   <p className="mt-2 font-mono text-[11px] tracking-[0.14em] text-white/70 uppercase">

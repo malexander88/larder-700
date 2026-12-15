@@ -30,6 +30,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             __html: `try{var t=localStorage.getItem("larder700:theme");var light=t==="light";document.documentElement.classList.toggle("dark",!light);document.documentElement.classList.toggle("light",light);document.documentElement.style.colorScheme=light?"light":"dark"}catch(e){}`,
           }}
         />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var a=["workshop","parchment","boiler"];var l=new URLSearchParams(location.search).get("look");if(a.indexOf(l)<0)l=sessionStorage.getItem("larder700:look");if(a.indexOf(l)>=0){sessionStorage.setItem("larder700:look",l);document.documentElement.dataset.look=l;if(l==="parchment")document.documentElement.style.colorScheme="light"}}catch(e){}`,
+          }}
+        />
         <a
           href="#content"
           className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground"

@@ -62,7 +62,7 @@ export function ShoppingListView() {
         {remaining.length} still to buy · {lines.length - remaining.length} ticked off. The same ingredient from two recipes is one line.
       </p>
       <div className="mt-3 flex flex-wrap gap-2">
-        <Button type="button" className="h-11 rounded-full bg-white px-5 text-black" onClick={() => void shareList()}>
+        <Button type="button" className="look-primary h-11 rounded-full bg-white px-5 text-black" onClick={() => void shareList()}>
           Share
         </Button>
         <Button type="button" variant="outline" className="h-11 rounded-full px-5" onClick={copyList}>

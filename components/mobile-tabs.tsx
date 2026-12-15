@@ -23,7 +23,7 @@ export function MobileTabs() {
       aria-label="Primary"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >
-      <ul className="flex items-center gap-1 rounded-full border border-white/10 bg-black/70 px-2 py-1.5 shadow-none backdrop-blur-xl">
+      <ul className="look-dock flex items-center gap-1 rounded-full border border-white/10 bg-black/70 px-2 py-1.5 shadow-none backdrop-blur-xl">
         {tabs.map((tab) => {
           const active = tab.href === "/" ? pathname === "/" : pathname.startsWith(tab.href.replace(/\/$/, ""))
           const Icon = tab.icon

@@ -217,7 +217,7 @@ function SlotReel({
           disabled={spinning || !ready}
           onClick={onToggle}
           className={cn(
-            "absolute top-1.5 right-1.5 z-10 grid size-9 place-items-center rounded-full border",
+            "look-hold absolute top-1.5 right-1.5 z-10 grid size-9 place-items-center rounded-full border",
             held ? "border-white bg-white text-black" : "border-white/45 bg-black/55 text-white",
             spinning && "opacity-40",
           )}
@@ -228,7 +228,7 @@ function SlotReel({
       <Link
         href={recipeHref(dish.slug, native)}
         className={cn(
-          "mt-1.5 line-clamp-2 min-h-8 text-center leading-4 tracking-tight text-white",
+          "look-reel-title mt-1.5 line-clamp-2 min-h-8 text-center leading-4 tracking-tight text-white",
           days >= 3 && days !== 4 ? "text-[11px]" : "text-xs",
           spinning && "pointer-events-none",
         )}
@@ -386,7 +386,7 @@ export function LuckyDip({
       role="dialog"
       aria-modal="true"
       aria-labelledby="lucky-title"
-      className="fixed inset-0 z-[80] flex flex-col bg-[#050505] text-white outline-none"
+      className="look-screen fixed inset-0 z-[80] flex flex-col bg-[#050505] text-white outline-none"
       onTouchStart={(event) => event.stopPropagation()}
       onTouchMove={(event) => event.stopPropagation()}
       onTouchEnd={(event) => event.stopPropagation()}
@@ -396,11 +396,11 @@ export function LuckyDip({
           <h2 id="lucky-title" className="text-lg tracking-tight">
             Lucky dip
           </h2>
-          <p className="font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">
+          <p className="look-muted font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">
             {board && days ? (spinning ? "Spinning" : allHeld ? "Ready" : "Hold to keep") : "How many days"}
           </p>
         </div>
-        <button type="button" onClick={onClose} aria-label="Close" className="grid size-10 place-items-center rounded-full border border-white/10">
+        <button type="button" onClick={onClose} aria-label="Close" className="look-icon-btn grid size-10 place-items-center rounded-full border border-white/10">
           <X className="size-4" strokeWidth={1.5} />
         </button>
       </div>
@@ -408,36 +408,36 @@ export function LuckyDip({
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4">
         {!board || !days ? (
           <div className="mx-auto max-w-sm pt-6">
-            <p className="text-center text-sm text-white/60">Pick how many days. That many dinners drop in.</p>
-            <div className="mt-6 grid grid-cols-4 gap-2">
+            <p className="look-muted text-center text-sm text-white/60">Pick how many days. That many dinners drop in.</p>
+            <div className="look-day-board mt-6 grid grid-cols-4 gap-2">
               {LUCKY_DIP_DAYS.map((day) => (
                 <button
                   key={day}
                   type="button"
-                  className="flex h-20 flex-col items-center justify-center rounded-[20px] border border-white/15 bg-[#111] text-white"
+                  className="look-day look-rivet relative flex h-20 flex-col items-center justify-center rounded-[20px] border border-white/15 bg-[#111] text-white"
                   onClick={() => start(day)}
                   aria-label={day === 1 ? "1 day" : `${day} days`}
                 >
                   <span className="text-2xl tracking-tight">{day}</span>
-                  <span className="font-mono text-[10px] tracking-[0.14em] text-white/50 uppercase">{day === 1 ? "day" : "days"}</span>
+                  <span className="look-muted font-mono text-[10px] tracking-[0.14em] text-white/50 uppercase">{day === 1 ? "day" : "days"}</span>
                 </button>
               ))}
             </div>
             {shortfall ? (
-              <p className="mt-4 text-center text-sm text-white/70" role="status">
+              <p className="look-muted mt-4 text-center text-sm text-white/70" role="status">
                 {shortfall}
               </p>
             ) : null}
           </div>
         ) : (
-          <div className={cn("mx-auto max-w-md rounded-[28px] border border-white/10 bg-[#0c0c0c] p-3", play !== spinId && "opacity-0")}>
+          <div className={cn("look-panel mx-auto max-w-md rounded-[28px] border border-white/10 bg-[#0c0c0c] p-3", play !== spinId && "opacity-0")}>
             <div className="mb-3 flex items-center justify-between px-1">
-              <p className="font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">
+              <p className="look-muted font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">
                 {days} {days === 1 ? "day" : "days"}
               </p>
               <button
                 type="button"
-                className="text-sm text-white/60 disabled:opacity-40"
+                className="look-muted text-sm text-white/60 disabled:opacity-40"
                 onClick={() => {
                   token.current += 1
                   setSpinning(false)
@@ -480,7 +480,7 @@ export function LuckyDip({
         )}
         {board && days ? (
           <div className="mx-auto mt-4 max-w-md pb-[max(1rem,env(safe-area-inset-bottom))]">
-            <p className="mb-3 text-center text-sm text-white/70" aria-live="polite">
+            <p className="look-muted mb-3 text-center text-sm text-white/70" aria-live="polite">
               {notice || shortfall || (spinning ? "The reels are settling." : "Tick a dinner to hold it, then spin again.")}
             </p>
             <div className="flex gap-2">
@@ -488,12 +488,12 @@ export function LuckyDip({
                 type="button"
                 onClick={respin}
                 disabled={spinning || allHeld}
-                className="h-12 flex-1 rounded-full border border-white/15 text-sm text-white disabled:opacity-40"
+                className="look-secondary h-12 flex-1 rounded-full border border-white/15 text-sm text-white disabled:opacity-40"
               >
                 {spinning ? "Spinning" : "Spin again"}
               </button>
               {listed ? (
-                <Link href="/basket/" className="inline-flex h-12 flex-1 items-center justify-center rounded-full bg-white text-sm font-medium text-black">
+                <Link href="/basket/" className="look-primary inline-flex h-12 flex-1 items-center justify-center rounded-full bg-white text-sm font-medium text-black">
                   Shopping list
                 </Link>
               ) : null}

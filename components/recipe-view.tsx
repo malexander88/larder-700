@@ -98,11 +98,11 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
       {cooking ? <CookMode recipe={recipe} onClose={stopCooking} /> : null}
       <div
         className={cn(
-          "fixed inset-x-0 top-14 z-30 flex h-12 items-center gap-2 border-b border-white/10 bg-black/80 px-4 backdrop-blur-xl transition-opacity",
+          "fixed inset-x-0 top-14 z-30 flex h-12 items-center gap-2 border-b border-border bg-background/85 px-4 backdrop-blur-xl transition-opacity",
           mini ? "opacity-100" : "pointer-events-none opacity-0",
         )}
       >
-        <button type="button" onClick={goBack} aria-label="Back" className="grid size-8 place-items-center text-white">
+        <button type="button" onClick={goBack} aria-label="Back" className="grid size-8 place-items-center text-foreground">
           <ArrowLeft className="size-4" strokeWidth={1.5} />
         </button>
         <p className="min-w-0 flex-1 truncate text-sm tracking-tight">{recipe.title}</p>
@@ -130,15 +130,15 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
           <p className="mt-4 font-mono text-[11px] tracking-[0.14em] text-white/70 uppercase">
             {Math.round(per.calories)} kcal · {per.protein}g protein · {formatMinutes(recipe.prepMinutes + recipe.cookMinutes)}
           </p>
-          <button type="button" className="mt-6 h-10 rounded-full bg-white px-4 text-sm font-medium text-black" onClick={startCooking}>
+          <button type="button" className="look-primary mt-6 h-10 rounded-full bg-white px-4 text-sm font-medium text-black" onClick={startCooking}>
             Start cooking
           </button>
         </div>
         <FavouriteButton slug={recipe.slug} className="absolute top-4 right-4" />
       </header>
       <div className="mx-auto max-w-3xl px-4 py-6">
-        <p className="max-w-2xl text-base leading-7 text-white/70">{recipe.summary}</p>
-        <p className="mt-2 text-xs text-white/40">
+        <p className="max-w-2xl text-base leading-7 text-foreground/70">{recipe.summary}</p>
+        <p className="mt-2 text-xs text-foreground/40">
           {recipe.image.hotlink && recipe.image.photographerUrl ? (
             <>
               Photo by{" "}
@@ -160,20 +160,20 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
           )}
         </p>
         <ul className="mt-4 flex flex-wrap gap-2">
-          <li className="rounded-full border border-white/10 px-3 py-1 text-xs text-white/70">{PROTEIN_LABELS[recipe.protein]}</li>
-          <li className="rounded-full border border-white/10 px-3 py-1 text-xs capitalize text-white/70">{recipe.difficulty}</li>
+          <li className="look-chip rounded-full border border-border px-3 py-1 text-xs text-foreground/70">{PROTEIN_LABELS[recipe.protein]}</li>
+          <li className="look-chip rounded-full border border-border px-3 py-1 text-xs capitalize text-foreground/70">{recipe.difficulty}</li>
           {recipe.dietary.map((tag) => (
-            <li key={tag} className="rounded-full border border-white/10 px-3 py-1 text-xs text-white/70">
+            <li key={tag} className="look-chip rounded-full border border-border px-3 py-1 text-xs text-foreground/70">
               {DIETARY_LABELS[tag as DietaryTag] ?? tag}
             </li>
           ))}
         </ul>
 
         <div className="mt-6 flex items-center justify-between gap-4">
-          <span className="font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase" id="servings-label">
+          <span className="font-mono text-[11px] tracking-[0.16em] text-foreground/50 uppercase" id="servings-label">
             Servings
           </span>
-          <div className="flex items-center rounded-full border border-white/10">
+          <div className="flex items-center rounded-full border border-border">
             <button
               type="button"
               className="grid size-8 place-items-center"
@@ -195,10 +195,10 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             </button>
           </div>
         </div>
-        <p className="mt-2 text-right text-xs text-white/40">Written for {base}</p>
+        <p className="mt-2 text-right text-xs text-foreground/40">Written for {base}</p>
 
-        <div className="sticky top-[6.5rem] z-20 -mx-4 mt-6 bg-black/90 px-4 py-2 backdrop-blur-xl" data-recipe-tabs>
-          <div className="grid grid-cols-3 rounded-full border border-white/10 p-1" role="tablist" aria-label="Recipe">
+        <div className="sticky top-[6.5rem] z-20 -mx-4 mt-6 bg-background/90 px-4 py-2 backdrop-blur-xl" data-recipe-tabs>
+          <div className="grid grid-cols-3 rounded-full border border-border p-1" role="tablist" aria-label="Recipe">
           {tabs.map((item) => (
             <button
               key={item.id}
@@ -207,7 +207,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
               aria-selected={tab === item.id}
               className={cn(
                 "h-8 rounded-full text-sm",
-                tab === item.id ? "bg-white text-black" : "text-white/60",
+                tab === item.id ? "look-primary bg-white text-black" : "text-foreground/60",
               )}
               onClick={() => setTab(item.id)}
             >
@@ -219,7 +219,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
 
         {tab === "ingredients" && (
           <section className="mt-6" role="tabpanel">
-            <ul className="divide-y divide-white/10">
+            <ul className="divide-y divide-border">
               {recipe.ingredients.map((ingredient, index) => {
                 const food = foods[ingredient.nutritionId]
                 const grams = ingredient.grams * scale
@@ -233,7 +233,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
                     />
                     <div className="min-w-0 flex-1">
                       <p className="font-medium">{food.shopName}</p>
-                      <p className="text-sm text-white/50">
+                      <p className="text-sm text-foreground/50">
                         {formatQuantity(grams, food)}
                         {ingredient.prepNote ? ` · ${ingredient.prepNote}` : ""}
                         {ingredient.optional ? " · optional" : ""}
@@ -244,7 +244,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
               })}
             </ul>
             <div className="mt-4 flex flex-wrap gap-2">
-              <Button type="button" className="h-10 rounded-full bg-white px-4 text-black" onClick={() => add("selected")}>
+              <Button type="button" className="look-primary h-10 rounded-full bg-white px-4 text-black" onClick={() => add("selected")}>
                 Add to shopping list
               </Button>
               <Button variant="ghost" className="h-10 rounded-full" nativeButton={false} render={<Link href="/basket/" />}>
@@ -252,7 +252,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
               </Button>
             </div>
             {notice && (
-              <p className="mt-3 text-sm text-white/70" role="status">
+              <p className="mt-3 text-sm text-foreground/70" role="status">
                 <Check className="mr-1 inline size-4" strokeWidth={1.5} />
                 {notice}
               </p>
@@ -262,29 +262,29 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
 
         {tab === "method" && (
           <section className="mt-6" role="tabpanel">
-            <p className="text-sm text-white/50">
+            <p className="text-sm text-foreground/50">
               Timeline total {formatMinutes(recipe.prepMinutes + recipe.cookMinutes)}. Oven temperatures are fan.
             </p>
             <ol className="mt-4">
               {recipe.steps.map((step, index) => (
-                <li key={index} className="grid grid-cols-[2.5rem_1fr] gap-2 border-t border-white/10 py-4">
-                  <span className="text-3xl font-light tracking-tight text-white/35">{index + 1}</span>
+                <li key={index} className="grid grid-cols-[2.5rem_1fr] gap-2 border-t border-border py-4">
+                  <span className="text-3xl font-light tracking-tight text-foreground/35">{index + 1}</span>
                   <div>
-                    <p className="font-mono text-[11px] tracking-[0.14em] text-white/45 uppercase">
+                    <p className="font-mono text-[11px] tracking-[0.14em] text-foreground/45 uppercase">
                       {[`${step.minutes} min`, step.temperatureC ? `Fan ${step.temperatureC}°C` : "", step.heat ?? ""].filter(Boolean).join(" · ")}
                     </p>
                     <p className="mt-2 text-[15px] leading-7">{step.instruction}</p>
-                    {step.tip && <p className="mt-2 text-sm leading-6 text-white/50">{step.tip}</p>}
+                    {step.tip && <p className="mt-2 text-sm leading-6 text-foreground/50">{step.tip}</p>}
                   </div>
                 </li>
               ))}
             </ol>
             <h2 className="mt-8 text-sm font-medium tracking-tight">Equipment</h2>
-            <ul className="mt-2 divide-y divide-white/10">
+            <ul className="mt-2 divide-y divide-border">
               {recipe.equipment.map((item) => (
                 <li key={item.name} className="py-3 text-sm">
                   <span>{item.name}</span>
-                  {item.notes && <span className="text-white/50"> · {item.notes}</span>}
+                  {item.notes && <span className="text-foreground/50"> · {item.notes}</span>}
                 </li>
               ))}
             </ul>
@@ -293,28 +293,28 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
 
         {tab === "nutrition" && (
           <section className="mt-6" role="tabpanel">
-            <p className="font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">Per serving</p>
+            <p className="font-mono text-[11px] tracking-[0.16em] text-foreground/50 uppercase">Per serving</p>
             <p className="mt-2 text-4xl font-semibold tracking-[-0.04em]">{Math.round(per.calories)}</p>
-            <p className="mt-1 text-sm text-white/50">{kcalShare}% of the 700 kcal ceiling.</p>
+            <p className="mt-1 text-sm text-foreground/50">{kcalShare}% of the 700 kcal ceiling.</p>
             <dl className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
               <Stat label="Protein" value={`${per.protein} g`} />
               <Stat label="Carbs" value={`${per.carbs} g`} />
               <Stat label="Fat" value={`${per.fat} g`} />
               <Stat label="Fibre" value={`${per.fibre} g`} />
             </dl>
-            <p className="mt-4 text-sm text-white/70">
+            <p className="mt-4 text-sm text-foreground/70">
               This batch, {servings} {servings === 1 ? "serving" : "servings"}: {formatKcal(total.calories)}, {total.protein} g protein.
             </p>
-            <h3 className="mt-6 font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">Where the calories come from</h3>
+            <h3 className="mt-6 font-mono text-[11px] tracking-[0.16em] text-foreground/50 uppercase">Where the calories come from</h3>
             <ul className="mt-4 space-y-4">
               {breakdown.map((line) => (
                 <li key={line.nutritionId}>
                   <div className="mb-2 flex justify-between text-sm">
                     <span>{line.name}</span>
-                    <span className="text-white/50">{Math.round(line.calories)} kcal</span>
+                    <span className="text-foreground/50">{Math.round(line.calories)} kcal</span>
                   </div>
-                  <div className="h-1 overflow-hidden rounded-full bg-white/10">
-                    <div className="h-full rounded-full bg-white" style={{ width: `${Math.max(4, line.share * 100)}%` }} />
+                  <div className="h-1 overflow-hidden rounded-full bg-foreground/10">
+                    <div className="h-full rounded-full bg-foreground" style={{ width: `${Math.max(4, line.share * 100)}%` }} />
                   </div>
                 </li>
               ))}

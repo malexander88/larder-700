@@ -17,10 +17,10 @@ export function SiteHeader() {
   const pathname = usePathname()
 
   return (
-    <header className="sticky top-0 z-50 h-14 bg-background">
+    <header className="look-header sticky top-0 z-50 h-14 bg-background">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4">
         <Link href="/" aria-label="Low Cal Dinners" className="text-foreground">
-          <ForkGauge className="size-8" />
+          <ForkGauge className="look-mark size-8" />
         </Link>
         <nav className="ml-auto hidden items-center gap-1 md:flex" aria-label="Primary">
           {links.map((link) => {
