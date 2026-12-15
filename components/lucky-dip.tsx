@@ -1,0 +1,318 @@
+"use client"
+
+import { useEffect, useRef, useState, useSyncExternalStore } from "react"
+import Link from "next/link"
+import { Check, X } from "lucide-react"
+import { DishImage } from "@/components/dish-image"
+import { useShoppingList } from "@/components/use-basket"
+import { foods } from "@/lib/foods"
+import type { CatalogItem } from "@/lib/filter"
+import { catalogImageFile } from "@/lib/image-revision"
+import { LUCKY_DIP_DAYS, luckyDipAdditions, spinLuckyDip, type LuckySpin } from "@/lib/lucky-dip"
+import { OVERLAY_BACK_EVENT } from "@/lib/navigation"
+import { addToShoppingList } from "@/lib/shopping-list"
+import { cn } from "cn"
+
+function subscribeReduced(onChange: () => void) {
+  const media = window.matchMedia("(prefers-reduced-motion: reduce)")
+  media.addEventListener("change", onChange)
+  return () => media.removeEventListener("change", onChange)
+}
+
+function reducedNow() {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches
+}
+
+function useReducedMotion() {
+  return useSyncExternalStore(subscribeReduced, reducedNow, () => false)
+}
+
+function recipeHref(slug: string, native: boolean) {
+  return native ? `/recipe/view/?slug=${encodeURIComponent(slug)}` : `/recipe/${slug}/`
+}
+
+function gridClass(days: number) {
+  if (days === 1) return "mx-auto grid max-w-[280px] grid-cols-1 gap-3"
+  if (days === 2) return "mx-auto grid max-w-md grid-cols-2 gap-3"
+  if (days === 4) return "grid grid-cols-2 gap-3"
+  return "grid grid-cols-3 gap-2"
+}
+
+export function LuckyDip({
+  catalog,
+  native,
+  onClose,
+}: {
+  catalog: CatalogItem[]
+  native: boolean
+  onClose: () => void
+}) {
+  const reduced = useReducedMotion()
+  const { lines, ready, replace } = useShoppingList()
+  const [days, setDays] = useState<number | null>(null)
+  const [board, setBoard] = useState<LuckySpin<CatalogItem> | null>(null)
+  const [held, setHeld] = useState<boolean[]>([])
+  const [frame, setFrame] = useState(0)
+  const [spinning, setSpinning] = useState(false)
+  const [notice, setNotice] = useState("")
+  const [shortfall, setShortfall] = useState("")
+  const committed = useRef(new Set<string>())
+  const token = useRef(0)
+  const onCloseRef = useRef(onClose)
+  const dialogRef = useRef<HTMLDivElement>(null)
+  onCloseRef.current = onClose
+
+  useEffect(() => {
+    const previous = document.body.style.overflow
+    document.body.style.overflow = "hidden"
+    dialogRef.current?.focus()
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") onCloseRef.current()
+    }
+    const onBack = (event: Event) => {
+      event.preventDefault()
+      onCloseRef.current()
+    }
+    window.addEventListener("keydown", onKey)
+    window.addEventListener(OVERLAY_BACK_EVENT, onBack)
+    return () => {
+      document.body.style.overflow = previous
+      window.removeEventListener("keydown", onKey)
+      window.removeEventListener(OVERLAY_BACK_EVENT, onBack)
+      token.current += 1
+    }
+  }, [])
+
+  function show(next: LuckySpin<CatalogItem>) {
+    const id = ++token.current
+    setBoard(next)
+    setFrame(0)
+    setShortfall("")
+    const length = next.reels[0]?.length ?? 1
+    if (reduced || length < 2) {
+      setFrame(Math.max(0, length - 1))
+      setSpinning(false)
+      return
+    }
+    setSpinning(true)
+    let current = 0
+    const step = () => {
+      if (token.current !== id) return
+      current += 1
+      setFrame(current)
+      if (current >= length - 1) {
+        setSpinning(false)
+        return
+      }
+      const progress = current / (length - 1)
+      window.setTimeout(step, 36 + Math.round(progress * progress * progress * 480))
+    }
+    window.setTimeout(step, 36)
+  }
+
+  function start(nextDays: number) {
+    const next = spinLuckyDip(
+      catalog,
+      nextDays,
+      Array.from({ length: nextDays }, () => null),
+      { frames: 14 },
+    )
+    if (!next) {
+      setShortfall("Not enough different dinners for that many days.")
+      return
+    }
+    setDays(nextDays)
+    setHeld(Array.from({ length: nextDays }, () => false))
+    setNotice("")
+    show(next)
+  }
+
+  function respin() {
+    if (!board || !days || spinning || held.every(Boolean)) return
+    const heldSlots = board.landed.map((dish, index) => (held[index] ? dish : null))
+    const next = spinLuckyDip(catalog, days, heldSlots, {
+      avoid: board.landed.map((dish) => dish.slug),
+      frames: 14,
+    })
+    if (!next) {
+      setShortfall("Not enough different dinners to replace the open squares.")
+      return
+    }
+    setNotice("")
+    show(next)
+  }
+
+  function toggle(index: number) {
+    if (spinning || !ready || !board) return
+    const nextHeld = held.map((value, item) => (item === index ? !value : value))
+    setHeld(nextHeld)
+    if (!nextHeld.every(Boolean)) return
+    const fresh = board.landed.filter((dish) => !committed.current.has(dish.slug))
+    if (fresh.length === 0) {
+      setNotice("Those dinners are already on your shopping list.")
+      return
+    }
+    const additions = luckyDipAdditions(fresh)
+    for (const dish of fresh) committed.current.add(dish.slug)
+    if (additions.length === 0) {
+      setNotice("Nothing to add beyond oil, butter, salt and pepper.")
+      return
+    }
+    replace(addToShoppingList(lines, additions, foods))
+    const count = fresh.length
+    setNotice(
+      `Added ${count} ${count === 1 ? "dinner" : "dinners"} to your shopping list. Oil, butter, salt and pepper were left off.`,
+    )
+  }
+
+  const allHeld = held.length > 0 && held.every(Boolean)
+  const listed = notice.startsWith("Added") || notice.startsWith("Those")
+
+  return (
+    <div
+      ref={dialogRef}
+      tabIndex={-1}
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lucky-title"
+      className="fixed inset-0 z-[80] flex flex-col bg-[#050505] text-white outline-none"
+      onTouchStart={(event) => event.stopPropagation()}
+      onTouchMove={(event) => event.stopPropagation()}
+      onTouchEnd={(event) => event.stopPropagation()}
+    >
+      <div className="flex shrink-0 items-center justify-between px-4 pt-[max(1rem,env(safe-area-inset-top))]">
+        <div>
+          <h2 id="lucky-title" className="text-lg tracking-tight">
+            Lucky dip
+          </h2>
+          <p className="font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">
+            {board && days ? (spinning ? "Spinning" : allHeld ? "Ready" : "Hold to keep") : "How many days"}
+          </p>
+        </div>
+        <button type="button" onClick={onClose} aria-label="Close" className="grid size-10 place-items-center rounded-full border border-white/10">
+          <X className="size-4" strokeWidth={1.5} />
+        </button>
+      </div>
+
+      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4">
+        {!board || !days ? (
+          <div className="mx-auto max-w-sm pt-6">
+            <p className="text-center text-sm text-white/60">Pick how many days. That many dinners drop in.</p>
+            <div className="mt-6 grid grid-cols-4 gap-2">
+              {LUCKY_DIP_DAYS.map((day) => (
+                <button
+                  key={day}
+                  type="button"
+                  className="flex h-20 flex-col items-center justify-center rounded-[20px] border border-white/15 bg-[#111] text-white"
+                  onClick={() => start(day)}
+                  aria-label={day === 1 ? "1 day" : `${day} days`}
+                >
+                  <span className="text-2xl tracking-tight">{day}</span>
+                  <span className="font-mono text-[10px] tracking-[0.14em] text-white/50 uppercase">{day === 1 ? "day" : "days"}</span>
+                </button>
+              ))}
+            </div>
+            {shortfall ? (
+              <p className="mt-4 text-center text-sm text-white/70" role="status">
+                {shortfall}
+              </p>
+            ) : null}
+          </div>
+        ) : (
+          <div className="mx-auto max-w-md rounded-[28px] border border-white/10 bg-[#0c0c0c] p-3">
+            <div className="mb-3 flex items-center justify-between px-1">
+              <p className="font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">
+                {days} {days === 1 ? "day" : "days"}
+              </p>
+              <button
+                type="button"
+                className="text-sm text-white/60 disabled:opacity-40"
+                onClick={() => {
+                  token.current += 1
+                  setSpinning(false)
+                  setBoard(null)
+                  setDays(null)
+                  setNotice("")
+                  setShortfall("")
+                }}
+                disabled={spinning}
+              >
+                Change days
+              </button>
+            </div>
+            <ul className={gridClass(days)}>
+              {board.reels.map((reel, index) => {
+                const dish = reel[Math.min(frame, reel.length - 1)] ?? reel[0]
+                if (!dish) return null
+                const isHeld = held[index] === true
+                const landedSlug = reel[reel.length - 1]?.slug
+                const motion = isHeld || reduced ? "" : dish.slug === landedSlug ? "reel-settle" : "reel-tick"
+                return (
+                  <li key={index} data-lucky-slug={dish.slug} data-lucky-held={isHeld ? "true" : "false"}>
+                    <div className={cn("lucky-window relative aspect-square bg-[#111]", !spinning && "landed", isHeld && "held")}>
+                      <DishImage
+                        key={dish.slug}
+                        file={catalogImageFile(dish.image)}
+                        alt=""
+                        nativeCache={false}
+                        className={cn("h-full w-full object-cover", motion)}
+                      />
+                      <div className="pointer-events-none absolute inset-x-0 top-0 h-5 bg-gradient-to-b from-black/70 to-transparent" />
+                      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-6 bg-gradient-to-t from-black/55 to-transparent" />
+                      <button
+                        type="button"
+                        aria-pressed={isHeld}
+                        aria-label={isHeld ? `Held ${dish.title}` : `Hold ${dish.title}`}
+                        disabled={spinning || !ready}
+                        onClick={() => toggle(index)}
+                        className={cn(
+                          "absolute top-1.5 right-1.5 z-10 grid size-9 place-items-center rounded-full border",
+                          isHeld ? "border-white bg-white text-black" : "border-white/45 bg-black/55 text-white",
+                          spinning && "opacity-40",
+                        )}
+                      >
+                        <Check className="size-5" strokeWidth={2.5} />
+                      </button>
+                    </div>
+                    <Link
+                      href={recipeHref(dish.slug, native)}
+                      className={cn(
+                        "mt-1.5 line-clamp-2 min-h-8 text-center leading-4 tracking-tight text-white",
+                        days >= 3 && days !== 4 ? "text-[11px]" : "text-xs",
+                        spinning && "pointer-events-none",
+                      )}
+                    >
+                      {dish.title}
+                    </Link>
+                  </li>
+                )
+              })}
+            </ul>
+          </div>
+        )}
+        {board && days ? (
+          <div className="mx-auto mt-4 max-w-md pb-[max(1rem,env(safe-area-inset-bottom))]">
+            <p className="mb-3 text-center text-sm text-white/70" aria-live="polite">
+              {notice || shortfall || (spinning ? "The reels are settling." : "Tick a dinner to hold it, then spin again.")}
+            </p>
+            <div className="flex gap-2">
+              <button
+                type="button"
+                onClick={respin}
+                disabled={spinning || allHeld}
+                className="h-12 flex-1 rounded-full border border-white/15 text-sm text-white disabled:opacity-40"
+              >
+                {spinning ? "Spinning" : "Spin again"}
+              </button>
+              {listed ? (
+                <Link href="/basket/" className="inline-flex h-12 flex-1 items-center justify-center rounded-full bg-white text-sm font-medium text-black">
+                  Shopping list
+                </Link>
+              ) : null}
+            </div>
+          </div>
+        ) : null}
+      </div>
+    </div>
+  )
+}

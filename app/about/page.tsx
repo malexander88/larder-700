@@ -20,7 +20,7 @@ export default function AboutPage() {
       </p>
       <h2 className="font-serif text-2xl">Shopping list</h2>
       <p>
-        Add a dinner and the ingredients land on one list, scaled to the servings you chose. The same food from two recipes becomes one line, with the amounts added together. Tick items off, remove them, or copy and share the list. It stays on this phone.
+        Add a dinner and the ingredients land on one list, scaled to the servings you chose. The same food from two recipes becomes one line, with the amounts added together. Lucky dip adds the dinners you hold onto that same list, and leaves cooking oil, butter, salt and pepper off. Tick items off, remove them, or copy and share the list. It stays on this phone.
       </p>
       <p>Quantities use the weight you would buy. A teaspoon of oil is shown as a spoon measure, and the grams behind it are what the calories use.</p>
     </article>

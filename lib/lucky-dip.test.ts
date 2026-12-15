@@ -1,0 +1,188 @@
+import assert from "node:assert/strict"
+import test from "node:test"
+import { foods } from "./foods"
+import { isPantryStaple, luckyDipAdditions, spinLuckyDip, type LuckyDish } from "./lucky-dip"
+import { addToShoppingList, formatQuantityList } from "./shopping-list"
+import type { Food } from "./schema"
+
+function dinners(count: number): LuckyDish[] {
+  return Array.from({ length: count }, (_, index) => ({
+    slug: `dish-${index}`,
+    title: `Dish ${index}`,
+  }))
+}
+
+function slugs<T extends { slug: string }>(items: readonly T[]) {
+  return items.map((item) => item.slug)
+}
+
+test("a spin lands on different dinners and never repeats one in a frame", () => {
+  const catalog = dinners(24)
+  const spin = spinLuckyDip(catalog, 4, [null, null, null, null], { random: () => 0.3, frames: 12 })
+  assert.ok(spin)
+  assert.equal(spin.landed.length, 4)
+  assert.equal(new Set(slugs(spin.landed)).size, 4)
+  assert.equal(spin.reels.length, 4)
+  for (const reel of spin.reels) assert.equal(reel.length, 12)
+  for (let frame = 0; frame < 12; frame += 1) {
+    const shown: string[] = spin.reels.map((reel) => reel[frame]!.slug)
+    assert.equal(new Set(shown).size, shown.length)
+  }
+  spin.reels.forEach((reel, index) => {
+    assert.equal(reel.at(-1)?.slug, spin.landed[index]?.slug)
+  })
+})
+
+test("open reels stop one after another and a held dinner never moves", () => {
+  const catalog = dinners(24)
+  const held = catalog[3]!
+  const spin = spinLuckyDip(catalog, 3, [held, null, null], { random: () => 0.15, frames: 12 })
+  assert.ok(spin)
+  assert.equal(spin.landed[0]?.slug, held.slug)
+  assert.ok(spin.reels[0]!.every((dish) => dish.slug === held.slug))
+  assert.ok(spin.reels[1]!.some((dish) => dish.slug !== spin.landed[1]?.slug))
+  assert.ok(spin.reels[2]!.some((dish) => dish.slug !== spin.landed[2]?.slug))
+
+  function lastChange(reel: { slug: string }[]) {
+    let frame = 0
+    for (let index = 1; index < reel.length; index += 1) {
+      if (reel[index]!.slug !== reel[index - 1]!.slug) frame = index
+    }
+    return frame
+  }
+
+  const firstOpen = lastChange(spin.reels[1]!)
+  const secondOpen = lastChange(spin.reels[2]!)
+  assert.ok(firstOpen < secondOpen)
+  assert.ok(firstOpen < spin.reels[1]!.length - 1)
+})
+
+test("spin again keeps holds and will not bring back anything still on screen", () => {
+  const catalog = dinners(12)
+  const first = spinLuckyDip(catalog, 3, [null, null, null], { random: () => 0.2 })
+  assert.ok(first)
+  const held = [first.landed[0]!, null, null]
+  const avoid = slugs(first.landed)
+  const second = spinLuckyDip(catalog, 3, held, { random: () => 0.8, avoid })
+  assert.ok(second)
+  assert.equal(second.landed[0]?.slug, first.landed[0]?.slug)
+  assert.equal(second.landed.filter((dish) => dish.slug === first.landed[0]?.slug).length, 1)
+  for (const dish of second.landed.slice(1)) assert.equal(avoid.includes(dish.slug), false)
+  for (const reel of second.reels.slice(1)) {
+    for (const dish of reel) assert.equal(avoid.includes(dish.slug), false)
+  }
+  for (let frame = 0; frame < second.reels[0]!.length; frame += 1) {
+    const shown: string[] = second.reels.map((reel) => reel[frame]!.slug)
+    assert.equal(new Set(shown).size, shown.length)
+  }
+})
+
+test("the same dinner cannot be held twice and a short catalogue refuses the spin", () => {
+  const catalog = dinners(3)
+  const dish = catalog[0]!
+  assert.equal(spinLuckyDip(catalog, 2, [dish, dish]), null)
+  assert.equal(spinLuckyDip(catalog, 4, [null, null, null, null]), null)
+  const first = spinLuckyDip(catalog, 3, [null, null, null], { random: () => 0 })
+  assert.ok(first)
+  assert.equal(
+    spinLuckyDip(catalog, 3, [null, null, null], { random: () => 0, avoid: slugs(first.landed) }),
+    null,
+  )
+  assert.equal(spinLuckyDip(catalog, 0, []), null)
+})
+
+test("oils, butter, salt and pepper are staples, and the main ingredients are not", () => {
+  assert.equal(isPantryStaple("olive-oil", "olive oil"), true)
+  assert.equal(isPantryStaple("rapeseed-oil", "rapeseed oil"), true)
+  assert.equal(isPantryStaple("sesame-oil", "toasted sesame oil"), true)
+  assert.equal(isPantryStaple("sunflower-oil", "sunflower oil"), true)
+  assert.equal(isPantryStaple("salt", "fine sea salt"), true)
+  assert.equal(isPantryStaple("black-pepper", "black peppercorns"), true)
+  assert.equal(isPantryStaple("seasoning", "ground black pepper"), true)
+  assert.equal(isPantryStaple("cultured-butter", "unsalted butter"), true)
+  assert.equal(isPantryStaple("water", "cold tap water"), true)
+  assert.equal(isPantryStaple("peanut-butter", "peanut butter"), false)
+  assert.equal(isPantryStaple("butter-beans", "canned butter beans"), false)
+  assert.equal(isPantryStaple("butternut", "butternut squash"), false)
+  assert.equal(isPantryStaple("red-pepper", "red peppers"), false)
+  assert.equal(isPantryStaple("cayenne", "cayenne pepper"), false)
+  assert.equal(isPantryStaple("chicken-breast-raw", "skinless chicken breast fillets"), false)
+  assert.equal(isPantryStaple("tuna-water", "tuna in spring water"), false)
+  assert.equal(isPantryStaple("watercress", "watercress"), false)
+
+  const staples = Object.entries(foods)
+    .filter(([id, food]) => isPantryStaple(id, food.shopName))
+    .map(([id]) => id)
+    .sort()
+  assert.deepEqual(staples, ["black-pepper", "olive-oil", "rapeseed-oil", "salt", "sesame-oil", "water"])
+})
+
+function food(shopName: string, aisle: Food["aisle"]): Food {
+  return {
+    shopName,
+    label: shopName,
+    aisle,
+    per100g: { calories: 100, protein: 10, carbs: 0, fat: 2, fibre: 0 },
+    displayAs: "g",
+    flags: [],
+    shopping: true,
+  }
+}
+
+test("held dinners add merged ingredients and leave the staples off the list", () => {
+  const dishes: LuckyDish[] = [
+    {
+      slug: "ginger-chicken",
+      title: "Ginger chicken and broccoli",
+      ingredients: [
+        { id: "chicken-breast-raw", name: "skinless chicken breast fillets", grams: 200 },
+        { id: "broccoli", name: "broccoli", grams: 150 },
+        { id: "olive-oil", name: "olive oil", grams: 10 },
+        { id: "salt", name: "fine sea salt", grams: 1 },
+        { id: "black-pepper", name: "black peppercorns", grams: 1 },
+        { id: "butter", name: "unsalted butter", grams: 15 },
+        { id: "water", name: "cold tap water", grams: 100 },
+      ],
+    },
+    {
+      slug: "chicken-tray",
+      title: "Chicken tray roast",
+      ingredients: [
+        { id: "chicken-breast-raw", name: "chicken", grams: 150 },
+        { id: "rapeseed-oil", name: "rapeseed oil", grams: 8 },
+        { id: "sesame-oil", name: "toasted sesame oil", grams: 3 },
+        { id: "butter-beans", name: "canned butter beans", grams: 200 },
+        { id: "peanut-butter", name: "peanut butter", grams: 20 },
+        { id: "red-pepper", name: "red peppers", grams: 80 },
+      ],
+    },
+  ]
+  const lines = addToShoppingList([], luckyDipAdditions(dishes), {
+    "chicken-breast-raw": food("skinless chicken breast fillets", "meat-fish"),
+    broccoli: food("broccoli", "fruit-veg"),
+    "butter-beans": food("canned butter beans", "tins-jars"),
+    "peanut-butter": food("peanut butter", "tins-jars"),
+    "red-pepper": food("red peppers", "fruit-veg"),
+    "olive-oil": food("olive oil", "oils-sauces"),
+    salt: food("fine sea salt", "spices"),
+    "black-pepper": food("black peppercorns", "spices"),
+  })
+  const byId = new Map(lines.map((line) => [line.nutritionId, line]))
+  assert.equal(formatQuantityList(byId.get("chicken-breast-raw")!.quantities), "350g")
+  assert.deepEqual(
+    byId.get("chicken-breast-raw")!.sources.map((source) => source.title),
+    ["Ginger chicken and broccoli", "Chicken tray roast"],
+  )
+  assert.equal(formatQuantityList(byId.get("broccoli")!.quantities), "150g")
+  assert.equal(formatQuantityList(byId.get("butter-beans")!.quantities), "200g")
+  assert.equal(formatQuantityList(byId.get("peanut-butter")!.quantities), "20g")
+  assert.equal(formatQuantityList(byId.get("red-pepper")!.quantities), "80g")
+  assert.equal(byId.has("olive-oil"), false)
+  assert.equal(byId.has("rapeseed-oil"), false)
+  assert.equal(byId.has("sesame-oil"), false)
+  assert.equal(byId.has("salt"), false)
+  assert.equal(byId.has("black-pepper"), false)
+  assert.equal(byId.has("butter"), false)
+  assert.equal(byId.has("water"), false)
+  assert.equal(lines.length, 5)
+})

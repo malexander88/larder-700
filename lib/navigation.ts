@@ -1,5 +1,8 @@
 export const SCROLL_KEY = "larder700:scroll"
 
+/** Android back asks an open overlay to close before the app leaves the screen. */
+export const OVERLAY_BACK_EVENT = "larder700-back"
+
 export type BackAction = "close-cook" | "history" | "home" | "exit"
 
 export function isHomeRoot(pathname: string) {

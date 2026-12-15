@@ -3,7 +3,7 @@
 import { useEffect } from "react"
 import { usePathname } from "next/navigation"
 import { Capacitor } from "@capacitor/core"
-import { decideBackAction } from "@/lib/navigation"
+import { OVERLAY_BACK_EVENT, decideBackAction } from "@/lib/navigation"
 
 export function AndroidBack() {
   const pathname = usePathname()
@@ -15,6 +15,9 @@ export function AndroidBack() {
     void import("@capacitor/app").then(({ App }) => {
       if (cancel) return
       void App.addListener("backButton", ({ canGoBack }) => {
+        const overlay = new CustomEvent(OVERLAY_BACK_EVENT, { cancelable: true })
+        window.dispatchEvent(overlay)
+        if (overlay.defaultPrevented) return
         const cookOpen = window.history.state?.cook === true
         const action = decideBackAction({ pathname: window.location.pathname, canGoBack: canGoBack || window.history.length > 1, cookOpen })
         if (action === "close-cook" || action === "history") {
