@@ -200,9 +200,9 @@ html.light {
   body { background: white; }
 }
 
-/* Steampunk comparison looks. Absent unless html[data-look] is set, so the
-   current dark theme stays the default. Preview with ?look=workshop|parchment|boiler. */
-html[data-look="workshop"] {
+/* Brass Workshop is the default look (data-look="workshop").
+   Parchment and boiler stay available as ?look= previews. */
+html[data-look="workshop"]:not(.light) {
   color-scheme: dark;
   --background: #12100e;
   --foreground: #f6efe4;
@@ -265,7 +265,7 @@ html[data-look="boiler"] {
   --ring: rgba(143, 217, 200, 0.5);
 }
 
-html[data-look="workshop"] body {
+html[data-look="workshop"]:not(.light) body {
   background-color: #12100e;
   background-image:
     url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.45'/></svg>"),
@@ -296,7 +296,7 @@ html[data-look="boiler"] body {
   display: none;
 }
 
-html[data-look="workshop"] .look-ornament {
+html[data-look="workshop"]:not(.light) .look-ornament {
   display: grid;
   place-items: center;
   position: absolute;
@@ -309,7 +309,7 @@ html[data-look="workshop"] .look-ornament {
   pointer-events: none;
 }
 
-html[data-look="workshop"] .look-gear {
+html[data-look="workshop"]:not(.light) .look-gear {
   display: block;
   width: 4.7rem;
   height: 4.7rem;
@@ -352,11 +352,11 @@ html[data-look="boiler"] .look-ornament {
   pointer-events: none;
 }
 
-html[data-look="workshop"] .look-mark { color: #e6c98a; }
+html[data-look="workshop"]:not(.light) .look-mark { color: #e6c98a; }
 html[data-look="parchment"] .look-mark { color: #3c291c; }
 html[data-look="boiler"] .look-mark { color: #8fd9c8; }
 
-html[data-look="workshop"] .look-header {
+html[data-look="workshop"]:not(.light) .look-header {
   background: rgba(18, 16, 14, 0.88);
   border-bottom: 1px solid rgba(230, 201, 138, 0.4);
   backdrop-filter: blur(16px);
@@ -375,7 +375,7 @@ html[data-look="boiler"] .look-header {
   backdrop-filter: blur(16px);
 }
 
-html[data-look="workshop"] .look-glow {
+html[data-look="workshop"]:not(.light) .look-glow {
   background: radial-gradient(ellipse at center, rgba(197, 106, 58, 0.32), transparent 68%);
 }
 
@@ -387,7 +387,7 @@ html[data-look="boiler"] .look-glow {
   background: radial-gradient(ellipse at center, rgba(47, 158, 150, 0.24), transparent 68%);
 }
 
-html[data-look="workshop"] .look-kicker { color: #e6c98a; }
+html[data-look="workshop"]:not(.light) .look-kicker { color: #e6c98a; }
 html[data-look="parchment"] .look-kicker { color: #6b5030; }
 html[data-look="boiler"] .look-kicker {
   color: #8fd9c8;
@@ -408,7 +408,7 @@ html[data-look="parchment"] .look-kicker::after {
   background: #8a6840;
 }
 
-html[data-look="workshop"] .look-prompt {
+html[data-look="workshop"]:not(.light) .look-prompt {
   background-color: #1a1612;
   color: #f6efe4;
   border-color: rgba(197, 106, 58, 0.7);
@@ -438,16 +438,16 @@ html[data-look="boiler"] .look-prompt {
     0 12px 28px rgba(0, 0, 0, 0.4);
 }
 
-html[data-look] .look-prompt::placeholder { color: var(--muted-foreground); }
+html[data-look]:not(.light) .look-prompt::placeholder { color: var(--muted-foreground); }
 
-html[data-look="workshop"] .look-prompt:focus,
+html[data-look="workshop"]:not(.light) .look-prompt:focus,
 html[data-look="boiler"] .look-prompt:focus,
 html[data-look="parchment"] .look-prompt:focus {
   border-color: var(--ring);
   outline: none;
 }
 
-html[data-look="workshop"] .look-primary {
+html[data-look="workshop"]:not(.light) .look-primary {
   background: linear-gradient(180deg, #f3d9a0, #c4964a);
   color: #24180c;
   border-color: transparent;
@@ -468,7 +468,7 @@ html[data-look="boiler"] .look-primary {
   box-shadow: inset 0 1px 0 rgba(190, 245, 236, 0.28), 0 0 0 1px rgba(143, 217, 200, 0.28);
 }
 
-html[data-look="workshop"] .look-secondary {
+html[data-look="workshop"]:not(.light) .look-secondary {
   border-color: rgba(230, 201, 138, 0.45);
   color: #f6efe4;
   background: transparent;
@@ -488,14 +488,14 @@ html[data-look="boiler"] .look-secondary {
   border-radius: 10px;
 }
 
-html[data-look="workshop"] .look-icon-btn { color: #e6c98a; }
+html[data-look="workshop"]:not(.light) .look-icon-btn { color: #e6c98a; }
 html[data-look="parchment"] .look-icon-btn {
   color: #3c291c;
   border-color: rgba(138, 104, 64, 0.45);
 }
 html[data-look="boiler"] .look-icon-btn { color: #8fd9c8; }
 
-html[data-look="workshop"] .look-chip {
+html[data-look="workshop"]:not(.light) .look-chip {
   border-color: rgba(230, 201, 138, 0.38);
   color: #f6efe4;
   background: transparent;
@@ -515,7 +515,7 @@ html[data-look="boiler"] .look-chip {
   border-radius: 10px;
 }
 
-html[data-look="workshop"] .look-chip-on {
+html[data-look="workshop"]:not(.light) .look-chip-on {
   background: linear-gradient(180deg, #f3d9a0, #c4964a);
   color: #24180c;
   border-color: transparent;
@@ -533,7 +533,7 @@ html[data-look="boiler"] .look-chip-on {
   border-color: transparent;
 }
 
-html[data-look="workshop"] .look-eyebrow {
+html[data-look="workshop"]:not(.light) .look-eyebrow {
   color: #e6c98a;
   font-family: var(--font-mono), ui-monospace, monospace;
   font-size: 11px;
@@ -558,13 +558,13 @@ html[data-look="boiler"] .look-eyebrow {
   text-transform: uppercase;
 }
 
-html[data-look] .look-eyebrow {
+html[data-look]:not(.light) .look-eyebrow {
   display: flex;
   align-items: center;
   gap: 0.75rem;
 }
 
-html[data-look] .look-eyebrow::after {
+html[data-look]:not(.light) .look-eyebrow::after {
   content: "";
   height: 1px;
   flex: 1;
@@ -572,7 +572,7 @@ html[data-look] .look-eyebrow::after {
   opacity: 0.4;
 }
 
-html[data-look="workshop"] .look-plate {
+html[data-look="workshop"]:not(.light) .look-plate {
   border: 1px solid rgba(230, 201, 138, 0.72);
   border-radius: 22px;
   box-shadow:
@@ -595,7 +595,7 @@ html[data-look="boiler"] .look-plate {
     0 16px 32px rgba(0, 0, 0, 0.48);
 }
 
-html[data-look="workshop"] .look-shade {
+html[data-look="workshop"]:not(.light) .look-shade {
   background: linear-gradient(to top, rgba(18, 16, 14, 0.94), rgba(18, 16, 14, 0.18) 58%, transparent);
 }
 
@@ -607,11 +607,11 @@ html[data-look="boiler"] .look-shade {
   background: linear-gradient(to top, rgba(6, 10, 12, 0.94), rgba(6, 10, 12, 0.22) 56%, transparent);
 }
 
-html[data-look="workshop"] .look-rivet {
+html[data-look="workshop"]:not(.light) .look-rivet {
   position: relative;
 }
 
-html[data-look="workshop"] .look-rivet::after {
+html[data-look="workshop"]:not(.light) .look-rivet::after {
   content: "";
   position: absolute;
   inset: 8px;
@@ -624,7 +624,7 @@ html[data-look="workshop"] .look-rivet::after {
     radial-gradient(circle at 100% 100%, #f8edd0 0 2px, #7a5624 2.1px 3.4px, transparent 3.6px);
 }
 
-html[data-look="workshop"] .look-dock {
+html[data-look="workshop"]:not(.light) .look-dock {
   background: rgba(18, 16, 14, 0.9);
   border-color: rgba(230, 201, 138, 0.42);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(230, 201, 138, 0.28);
@@ -643,7 +643,7 @@ html[data-look="boiler"] .look-dock {
   box-shadow: inset 0 1px 0 rgba(143, 217, 200, 0.2), 0 12px 30px rgba(0, 0, 0, 0.5);
 }
 
-html[data-look="workshop"] .look-dock a[aria-current="page"] {
+html[data-look="workshop"]:not(.light) .look-dock a[aria-current="page"] {
   background: rgba(230, 201, 138, 0.16);
   color: #e6c98a;
 }
@@ -659,18 +659,18 @@ html[data-look="boiler"] .look-dock a[aria-current="page"] {
   color: #8fd9c8;
 }
 
-html[data-look="workshop"] .look-footer { border-color: rgba(230, 201, 138, 0.28); }
+html[data-look="workshop"]:not(.light) .look-footer { border-color: rgba(230, 201, 138, 0.28); }
 html[data-look="parchment"] .look-footer { border-color: rgba(138, 104, 64, 0.35); }
 html[data-look="boiler"] .look-footer { border-color: rgba(47, 158, 150, 0.3); }
 
-html[data-look="workshop"] .look-heart { border-color: rgba(230, 201, 138, 0.55); }
+html[data-look="workshop"]:not(.light) .look-heart { border-color: rgba(230, 201, 138, 0.55); }
 html[data-look="parchment"] .look-heart { border-color: rgba(243, 230, 207, 0.7); }
 html[data-look="boiler"] .look-heart { border-color: rgba(143, 217, 200, 0.5); }
-html[data-look="workshop"] .look-heart[aria-pressed="true"] { color: #e6c98a; }
+html[data-look="workshop"]:not(.light) .look-heart[aria-pressed="true"] { color: #e6c98a; }
 html[data-look="parchment"] .look-heart[aria-pressed="true"] { color: #f0d7a4; }
 html[data-look="boiler"] .look-heart[aria-pressed="true"] { color: #8fd9c8; }
 
-html[data-look="workshop"] .look-screen {
+html[data-look="workshop"]:not(.light) .look-screen {
   background:
     radial-gradient(ellipse 90% 40% at 50% -10%, rgba(197, 106, 58, 0.3), transparent 52%),
     #12100e;
@@ -691,11 +691,11 @@ html[data-look="boiler"] .look-screen {
   color: #e6eeee;
 }
 
-html[data-look="workshop"] .look-muted { color: rgba(246, 239, 228, 0.62); }
+html[data-look="workshop"]:not(.light) .look-muted { color: rgba(246, 239, 228, 0.62); }
 html[data-look="parchment"] .look-muted { color: rgba(42, 33, 24, 0.64); }
 html[data-look="boiler"] .look-muted { color: rgba(230, 238, 238, 0.64); }
 
-html[data-look="workshop"] .look-panel {
+html[data-look="workshop"]:not(.light) .look-panel {
   background: #16130f;
   border-color: rgba(230, 201, 138, 0.32);
   box-shadow: inset 0 0 0 1px rgba(197, 106, 58, 0.28);
@@ -732,7 +732,7 @@ html[data-look="boiler"] .look-day-board {
   box-shadow: inset 0 1px 0 rgba(143, 217, 200, 0.28), inset 0 0 0 1px rgba(0, 0, 0, 0.45);
 }
 
-html[data-look="workshop"] .look-day {
+html[data-look="workshop"]:not(.light) .look-day {
   background: #1a1612;
   color: #f6efe4;
   border-color: rgba(197, 106, 58, 0.65);
@@ -755,24 +755,24 @@ html[data-look="boiler"] .look-day {
   box-shadow: inset 0 1px 0 rgba(143, 217, 200, 0.28), inset 0 0 0 1px rgba(0, 0, 0, 0.4);
 }
 
-html[data-look="workshop"] .look-day span:first-child { color: #e6c98a; }
+html[data-look="workshop"]:not(.light) .look-day span:first-child { color: #e6c98a; }
 html[data-look="boiler"] .look-day span:first-child { color: #8fd9c8; }
 
-html[data-look="workshop"] .look-reel-title { color: #f6efe4; }
+html[data-look="workshop"]:not(.light) .look-reel-title { color: #f6efe4; }
 html[data-look="parchment"] .look-reel-title { color: #2a2118; }
 html[data-look="boiler"] .look-reel-title { color: #e6eeee; }
 
-html[data-look="workshop"] .lucky-window {
+html[data-look="workshop"]:not(.light) .lucky-window {
   border-color: rgba(197, 106, 58, 0.75);
   box-shadow: inset 0 0 0 1px rgba(230, 201, 138, 0.4);
 }
 
-html[data-look="workshop"] .lucky-window.landed {
+html[data-look="workshop"]:not(.light) .lucky-window.landed {
   border-color: #e6c98a;
   box-shadow: inset 0 0 0 1px rgba(230, 201, 138, 0.45), 0 0 18px rgba(197, 106, 58, 0.35);
 }
 
-html[data-look="workshop"] .lucky-window.held {
+html[data-look="workshop"]:not(.light) .lucky-window.held {
   border-color: #f3d9a0;
   box-shadow: 0 0 0 1.5px #e6c98a, 0 0 22px rgba(230, 201, 138, 0.35);
 }
@@ -803,10 +803,35 @@ html[data-look="boiler"] .lucky-window.held {
   box-shadow: 0 0 0 1.5px #2f9e96, 0 0 22px rgba(47, 158, 150, 0.45);
 }
 
-html[data-look="workshop"] .look-hold[aria-pressed="true"] {
+html[data-look="workshop"]:not(.light) .look-hold[aria-pressed="true"] {
   background: #e6c98a;
   color: #24180c;
   border-color: #e6c98a;
+}
+
+html[data-look="workshop"]:not(.light) .look-match {
+  border-color: rgba(230, 201, 138, 0.5);
+  color: #f6efe4;
+  background: #1a1612;
+  box-shadow: inset 0 0 0 1px rgba(197, 106, 58, 0.35);
+}
+
+html[data-look="workshop"]:not(.light) .look-match-track {
+  background: #2a231c;
+  box-shadow: inset 0 0 0 1px rgba(230, 201, 138, 0.4);
+}
+
+html[data-look="workshop"]:not(.light) .look-match[aria-pressed="true"] .look-match-track {
+  background: linear-gradient(180deg, #f3d9a0, #c4964a);
+  box-shadow: inset 0 1px 0 rgba(255, 248, 226, 0.7);
+}
+
+html[data-look="workshop"]:not(.light) .look-match-knob {
+  background: #e6c98a;
+}
+
+html[data-look="workshop"]:not(.light) .look-match[aria-pressed="true"] .look-match-knob {
+  background: #24180c;
 }
 
 html[data-look="parchment"] .look-hold[aria-pressed="true"] {
@@ -821,7 +846,7 @@ html[data-look="boiler"] .look-hold[aria-pressed="true"] {
   border-color: #8fd9c8;
 }
 
-html[data-look="workshop"] .look-select,
+html[data-look="workshop"]:not(.light) .look-select,
 html[data-look="boiler"] .look-select {
   border-color: var(--border);
   color: var(--foreground);

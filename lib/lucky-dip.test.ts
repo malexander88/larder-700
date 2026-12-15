@@ -1,7 +1,20 @@
 import assert from "node:assert/strict"
 import test from "node:test"
 import { foods } from "./foods"
-import { isPantryStaple, LUCKY_SPIN_MS, luckyDipAdditions, reelDurationMs, spinLuckyDip, WHEEL_CELLS, type LuckyDish } from "./lucky-dip"
+import {
+  chooseSharedIngredient,
+  dishesWithIngredient,
+  isPantryStaple,
+  LUCKY_SPIN_MS,
+  luckyDipAdditions,
+  matchKeys,
+  reelDurationMs,
+  spinLuckyDip,
+  WHEEL_CELLS,
+  type LuckyDish,
+  type MatchDish,
+  type MatchFood,
+} from "./lucky-dip"
 import { addToShoppingList, formatQuantityList } from "./shopping-list"
 import type { Food } from "./schema"
 
@@ -197,4 +210,86 @@ test("held dinners add merged ingredients and leave the staples off the list", (
   assert.equal(byId.has("butter"), false)
   assert.equal(byId.has("water"), false)
   assert.equal(lines.length, 5)
+})
+
+const matchFoods: Record<string, MatchFood> = {
+  "chicken-breast-raw": { aisle: "meat-fish", shopName: "skinless chicken breast fillets", flags: ["meat", "chicken"] },
+  "chicken-thigh-raw": { aisle: "meat-fish", shopName: "skinless chicken thigh fillets", flags: ["meat", "chicken"] },
+  broccoli: { aisle: "fruit-veg", shopName: "broccoli" },
+  garlic: { aisle: "fruit-veg", shopName: "garlic" },
+  "olive-oil": { aisle: "oils-sauces", shopName: "olive oil" },
+  salt: { aisle: "spices", shopName: "fine sea salt" },
+  "basmati-dry": { aisle: "grains", shopName: "basmati rice" },
+  "beef-mince-5": { aisle: "meat-fish", shopName: "lean beef mince 5% fat", flags: ["meat", "beef"] },
+}
+
+function plate(slug: string, ingredients: MatchDish["ingredients"]): MatchDish {
+  return { slug, ingredients }
+}
+
+test("match keys are proteins and substantial sides, not oil, salt or garlic", () => {
+  const keys = matchKeys(
+    plate("stir", [
+      { id: "chicken-breast-raw", name: "chicken", flags: ["chicken"], grams: 200 },
+      { id: "broccoli", name: "broccoli", grams: 150 },
+      { id: "basmati-dry", name: "basmati rice", grams: 90 },
+      { id: "garlic", name: "garlic", grams: 10 },
+      { id: "olive-oil", name: "olive oil", grams: 8 },
+      { id: "salt", name: "fine sea salt", grams: 1 },
+    ]),
+    matchFoods,
+  ).map((item) => item.key)
+  assert.deepEqual(keys.sort(), ["id:basmati-dry", "id:broccoli", "protein:chicken"])
+})
+
+test("with nothing held, matched dinners share one protein or side", () => {
+  const catalog = [
+    plate("a", [{ id: "chicken-breast-raw", flags: ["chicken"], grams: 200 }, { id: "broccoli", grams: 100 }]),
+    plate("b", [{ id: "chicken-thigh-raw", flags: ["chicken"], grams: 180 }]),
+    plate("c", [{ id: "chicken-breast-raw", flags: ["chicken"], grams: 160 }, { id: "basmati-dry", grams: 80 }]),
+    plate("d", [{ id: "beef-mince-5", flags: ["beef"], grams: 200 }]),
+    plate("e", [{ id: "broccoli", grams: 200 }]),
+  ]
+  const shared = chooseSharedIngredient(catalog, [], 3, matchFoods, () => 0)
+  assert.ok(shared)
+  assert.equal(shared.key, "protein:chicken")
+  const pool = dishesWithIngredient(catalog, shared.key, matchFoods)
+  const spin = spinLuckyDip(pool, 3, [null, null, null], { random: () => 0.2 })
+  assert.ok(spin)
+  for (const dish of spin.landed) {
+    assert.equal(matchKeys(dish, matchFoods).some((item) => item.key === "protein:chicken"), true)
+  }
+  assert.equal(new Set(spin.landed.map((dish) => dish.slug)).size, 3)
+})
+
+test("after a hold, new dinners share a main ingredient with what is held", () => {
+  const held = plate("held", [{ id: "broccoli", grams: 200 }, { id: "chicken-breast-raw", flags: ["chicken"], grams: 180 }])
+  const catalog = [
+    held,
+    plate("broc-1", [{ id: "broccoli", grams: 180 }]),
+    plate("broc-2", [{ id: "broccoli", grams: 160 }, { id: "beef-mince-5", flags: ["beef"], grams: 150 }]),
+    plate("beef-only", [{ id: "beef-mince-5", flags: ["beef"], grams: 200 }]),
+  ]
+  const shared = chooseSharedIngredient(catalog, [held], 2, matchFoods, () => 0.99)
+  assert.ok(shared)
+  assert.equal(["protein:chicken", "id:broccoli"].includes(shared.key), true)
+  const pool = dishesWithIngredient(catalog, shared.key, matchFoods)
+  const spin = spinLuckyDip(pool, 3, [held, null, null], { avoid: [held.slug], random: () => 0.1 })
+  assert.ok(spin)
+  assert.equal(spin.landed[0]?.slug, "held")
+  for (const dish of spin.landed.slice(1)) {
+    assert.equal(matchKeys(dish, matchFoods).some((item) => item.key === shared.key), true)
+    assert.equal(dish.slug === "held", false)
+  }
+})
+
+test("match ingredients refuses a spin when too few dinners share anything substantial", () => {
+  const catalog = [
+    plate("a", [{ id: "chicken-breast-raw", flags: ["chicken"], grams: 200 }]),
+    plate("b", [{ id: "beef-mince-5", flags: ["beef"], grams: 200 }]),
+    plate("c", [{ id: "broccoli", grams: 100 }]),
+  ]
+  assert.equal(chooseSharedIngredient(catalog, [], 2, matchFoods, () => 0), null)
+  const held = plate("held", [{ id: "garlic", grams: 10 }, { id: "salt", grams: 1 }])
+  assert.equal(chooseSharedIngredient([held, ...catalog], [held], 1, matchFoods, () => 0), null)
 })

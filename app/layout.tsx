@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-GB" className={`${GeistSans.variable} ${GeistMono.variable} dark`} suppressHydrationWarning>
+    <html lang="en-GB" data-look="workshop" className={`${GeistSans.variable} ${GeistMono.variable} dark`} suppressHydrationWarning>
       <body className="min-h-screen bg-background text-foreground antialiased">
         <script
           dangerouslySetInnerHTML={{
@@ -32,7 +32,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var a=["workshop","parchment","boiler"];var l=new URLSearchParams(location.search).get("look");if(a.indexOf(l)<0)l=sessionStorage.getItem("larder700:look");if(a.indexOf(l)>=0){sessionStorage.setItem("larder700:look",l);document.documentElement.dataset.look=l;if(l==="parchment")document.documentElement.style.colorScheme="light"}}catch(e){}`,
+            __html: `try{var l=new URLSearchParams(location.search).get("look");if(l==="parchment"||l==="boiler"){document.documentElement.dataset.look=l;if(l==="parchment")document.documentElement.style.colorScheme="light"}}catch(e){}`,
           }}
         />
         <a
