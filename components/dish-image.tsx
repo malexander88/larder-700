@@ -66,6 +66,7 @@ export function DishImage({
   className,
   priority = false,
   nativeCache = true,
+  eager = false,
 }: {
   file: string
   alt: string
@@ -73,6 +74,8 @@ export function DishImage({
   priority?: boolean
   /** Skip the on-device file cache. Lucky dip uses this so the reels stay on the compositor. */
   nativeCache?: boolean
+  /** Load and decode immediately, including photos that start outside a clipped reel. */
+  eager?: boolean
 }) {
   const remote = /^https?:\/\//.test(file)
   const local = remote ? file : bundledUrl(`/images/recipes/${resolveImageFile(file).requestFile}`)
@@ -97,8 +100,17 @@ export function DishImage({
   if (src.startsWith("http") || src.startsWith("capacitor") || src.startsWith("https://localhost") || src.includes("?")) {
     // Remote, capacitor:// and versioned (?v=) URLs are already sized WebPs.
     // next/image cannot load capacitor:// and rejects local query strings.
-    // eslint-disable-next-line @next/next/no-img-element
-    return <img src={src} alt={alt} className={className} decoding="async" />
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        src={src}
+        alt={alt}
+        className={className}
+        decoding="async"
+        loading={eager ? "eager" : undefined}
+        fetchPriority={eager ? "high" : undefined}
+      />
+    )
   }
 
   return <Image src={src} alt={alt} width={1200} height={900} priority={priority} className={className} />

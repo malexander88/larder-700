@@ -37,8 +37,10 @@ function SlotReel({
   spinId,
   spinning,
   ready,
+  play,
   onToggle,
   onSettled,
+  onReady,
 }: {
   reel: CatalogItem[]
   held: boolean
@@ -49,17 +51,84 @@ function SlotReel({
   spinId: number
   spinning: boolean
   ready: boolean
+  play: number
   onToggle: () => void
   onSettled: () => void
+  onReady: () => void
 }) {
   const windowRef = useRef<HTMLDivElement>(null)
   const stripRef = useRef<HTMLDivElement>(null)
   const onSettledRef = useRef(onSettled)
-  const [shown, setShown] = useState(lock ? Math.max(0, reel.length - 1) : 0)
+  const onReadyRef = useRef(onReady)
+  const [shown, setShown] = useState(0)
+  const [lit, setLit] = useState(false)
   onSettledRef.current = onSettled
+  onReadyRef.current = onReady
   const dish = reel[Math.min(shown, reel.length - 1)] ?? reel[0]
 
   useEffect(() => {
+    const strip = stripRef.current
+    if (!strip) return
+    let cancelled = false
+    let reported = false
+    const report = () => {
+      if (cancelled || reported) return
+      reported = true
+      window.clearTimeout(timeout)
+      onReadyRef.current()
+    }
+    const timeout = window.setTimeout(report, 4000)
+    const warm = async (img: HTMLImageElement) => {
+      if (!img.complete || img.naturalWidth === 0) {
+        await new Promise<void>((resolve) => {
+          img.addEventListener("load", () => resolve(), { once: true })
+          img.addEventListener("error", () => resolve(), { once: true })
+        })
+      }
+      try {
+        await img.decode()
+      } catch {
+        // A broken photo should not hold the rest of the wheel.
+      }
+      try {
+        const canvas = document.createElement("canvas")
+        canvas.width = 4
+        canvas.height = 4
+        canvas.getContext("2d", { willReadFrequently: true })?.drawImage(img, 0, 0, 4, 4)
+      } catch {
+        // A cross-origin photo can still be decoded for display.
+      }
+    }
+    void (async () => {
+      let imgs = [...strip.querySelectorAll("img")]
+      for (let attempt = 0; imgs.length === 0 && attempt < 12 && !cancelled; attempt += 1) {
+        await new Promise((resolve) => requestAnimationFrame(() => resolve(undefined)))
+        imgs = [...strip.querySelectorAll("img")]
+      }
+      await Promise.all(
+        imgs.map((img) => {
+          const src = img.currentSrc || img.src
+          if (!src) return warm(img)
+          const preload = new Image()
+          preload.decoding = "async"
+          const loaded = new Promise<void>((resolve) => {
+            preload.onload = () => resolve()
+            preload.onerror = () => resolve()
+          })
+          preload.src = src
+          return loaded.then(() => warm(img))
+        }),
+      )
+      if (!cancelled) report()
+    })()
+    return () => {
+      cancelled = true
+      window.clearTimeout(timeout)
+    }
+  }, [spinId, reel])
+
+  useEffect(() => {
+    if (!play || play !== spinId) return
     const win = windowRef.current
     const strip = stripRef.current
     if (!win || !strip) return
@@ -78,6 +147,9 @@ function SlotReel({
       for (const cell of strip.querySelectorAll<HTMLElement>("[data-reel-cell]")) {
         cell.style.height = `${height}px`
       }
+      setLit(true)
+      win.style.opacity = "1"
+      win.dataset.reelPlaying = "true"
       if (lock || reel.length < 2 || duration <= 0) {
         strip.style.transform = `translate3d(0, ${end}px, 0)`
         finish()
@@ -118,16 +190,21 @@ function SlotReel({
       cancelAnimationFrame(raf)
       anim?.cancel()
     }
-  }, [spinId, lock, duration, reel])
+  }, [play, spinId, lock, duration, reel])
 
   if (!dish) return null
   return (
     <li data-lucky-slug={dish.slug} data-lucky-held={held ? "true" : "false"} data-reel-settled={spinning ? "false" : "true"}>
-      <div ref={windowRef} data-reel-window className={cn("lucky-window relative aspect-square bg-[#111]", !spinning && "landed", held && "held")}>
+      <div
+        ref={windowRef}
+        data-reel-window
+        data-reel-playing={lit ? "true" : "false"}
+        className={cn("lucky-window relative aspect-square bg-[#111]", lit && !spinning && "landed", held && "held")}
+      >
         <div ref={stripRef} data-reel-strip className="lucky-strip absolute inset-x-0 top-0">
           {reel.map((item, cell) => (
-            <div key={`${spinId}-${cell}-${item.slug}`} data-reel-cell className="aspect-square w-full">
-              <DishImage file={catalogImageFile(item.image)} alt="" nativeCache={false} className="h-full w-full object-cover" />
+            <div key={`${spinId}-${cell}-${item.slug}`} data-reel-cell className="aspect-square w-full overflow-hidden">
+              <DishImage file={catalogImageFile(item.image)} alt="" nativeCache={false} eager className="h-full w-full object-cover" />
             </div>
           ))}
         </div>
@@ -195,7 +272,9 @@ export function LuckyDip({
   const committed = useRef(new Set<string>())
   const token = useRef(0)
   const [spinId, setSpinId] = useState(0)
+  const [play, setPlay] = useState(0)
   const pending = useRef(0)
+  const imageWaits = useRef(0)
   const onCloseRef = useRef(onClose)
   const dialogRef = useRef<HTMLDivElement>(null)
   onCloseRef.current = onClose
@@ -223,12 +302,20 @@ export function LuckyDip({
 
   function show(next: LuckySpin<CatalogItem>) {
     const id = ++token.current
+    setPlay(0)
     setSpinId(id)
     setBoard(next)
     setShortfall("")
     const moving = !reduced && next.reels.some((reel) => new Set(reel.map((dish) => dish.slug)).size > 1)
-    pending.current = moving ? next.reels.length : 0
+    pending.current = next.reels.length
+    imageWaits.current = next.reels.length
     setSpinning(moving)
+  }
+
+  function reelImagesReady() {
+    if (imageWaits.current <= 0) return
+    imageWaits.current -= 1
+    if (imageWaits.current === 0) setPlay(token.current)
   }
 
   function reelSettled() {
@@ -343,7 +430,7 @@ export function LuckyDip({
             ) : null}
           </div>
         ) : (
-          <div className="mx-auto max-w-md rounded-[28px] border border-white/10 bg-[#0c0c0c] p-3">
+          <div className={cn("mx-auto max-w-md rounded-[28px] border border-white/10 bg-[#0c0c0c] p-3", play !== spinId && "opacity-0")}>
             <div className="mb-3 flex items-center justify-between px-1">
               <p className="font-mono text-[11px] tracking-[0.16em] text-white/50 uppercase">
                 {days} {days === 1 ? "day" : "days"}
@@ -381,8 +468,10 @@ export function LuckyDip({
                     spinId={spinId}
                     spinning={spinning}
                     ready={ready}
+                    play={play}
                     onToggle={() => toggle(index)}
                     onSettled={reelSettled}
+                    onReady={reelImagesReady}
                   />
                 )
               })}
