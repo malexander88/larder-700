@@ -8,7 +8,7 @@ import { useShoppingList } from "@/components/use-basket"
 import { foods } from "@/lib/foods"
 import type { CatalogItem } from "@/lib/filter"
 import { catalogImageFile } from "@/lib/image-revision"
-import { LUCKY_DIP_DAYS, luckyDipAdditions, reelDurationMs, spinLuckyDip, type LuckySpin } from "@/lib/lucky-dip"
+import { chooseSharedIngredient, dishesWithIngredient, LUCKY_DIP_DAYS, luckyDipAdditions, reelDurationMs, spinLuckyDip, type LuckySpin } from "@/lib/lucky-dip"
 import { OVERLAY_BACK_EVENT } from "@/lib/navigation"
 import { addToShoppingList } from "@/lib/shopping-list"
 import { cn } from "cn"
@@ -243,6 +243,24 @@ function recipeHref(slug: string, native: boolean) {
   return native ? `/recipe/view/?slug=${encodeURIComponent(slug)}` : `/recipe/${slug}/`
 }
 
+function MatchToggle({ on, disabled, onChange }: { on: boolean; disabled: boolean; onChange: (next: boolean) => void }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={on}
+      data-match-toggle={on ? "on" : "off"}
+      disabled={disabled}
+      onClick={() => onChange(!on)}
+      className="inline-flex h-11 items-center gap-3 rounded-full border border-white/15 px-3 text-sm text-white disabled:opacity-40"
+    >
+      <span className={cn("relative h-6 w-11 shrink-0 rounded-full", on ? "bg-white" : "bg-white/20")} aria-hidden>
+        <span className={cn("absolute top-0.5 size-5 rounded-full", on ? "left-5 bg-black" : "left-0.5 bg-white")} />
+      </span>
+      Match ingredients
+    </button>
+  )
+}
+
 const REEL_EASE = "cubic-bezier(0.22, 0.08, 0.18, 1)"
 
 function gridClass(days: number) {
@@ -269,6 +287,8 @@ export function LuckyDip({
   const [spinning, setSpinning] = useState(false)
   const [notice, setNotice] = useState("")
   const [shortfall, setShortfall] = useState("")
+  const [matchOn, setMatchOn] = useState(false)
+  const [matchLabel, setMatchLabel] = useState("")
   const committed = useRef(new Set<string>())
   const token = useRef(0)
   const [spinId, setSpinId] = useState(0)
@@ -323,34 +343,56 @@ export function LuckyDip({
     if (pending.current <= 0) setSpinning(false)
   }
 
-  function start(nextDays: number) {
-    const next = spinLuckyDip(
+  function spinBoard(nextDays: number, heldSlots: (CatalogItem | null)[], avoid: string[]) {
+    const openCount = heldSlots.filter((dish) => !dish).length
+    if (!matchOn) {
+      const next = spinLuckyDip(catalog, nextDays, heldSlots, { avoid })
+      return next ? { spin: next, label: "" } : null
+    }
+    const shared = chooseSharedIngredient(
       catalog,
-      nextDays,
-      Array.from({ length: nextDays }, () => null),
+      heldSlots.filter((dish): dish is CatalogItem => Boolean(dish)),
+      openCount,
+      foods,
     )
-    if (!next) {
-      setShortfall("Not enough different dinners for that many days.")
+    if (!shared) return null
+    const pool = dishesWithIngredient(catalog, shared.key, foods)
+    const next = spinLuckyDip(pool, nextDays, heldSlots, { avoid })
+    return next ? { spin: next, label: shared.label } : null
+  }
+
+  function start(nextDays: number) {
+    const result = spinBoard(nextDays, Array.from({ length: nextDays }, () => null), [])
+    if (!result) {
+      setShortfall(
+        matchOn
+          ? "Not enough dinners share a protein or a vegetable for that many days."
+          : "Not enough different dinners for that many days.",
+      )
       return
     }
     setDays(nextDays)
     setHeld(Array.from({ length: nextDays }, () => false))
     setNotice("")
-    show(next)
+    setMatchLabel(result.label)
+    show(result.spin)
   }
 
   function respin() {
     if (!board || !days || spinning || held.every(Boolean)) return
     const heldSlots = board.landed.map((dish, index) => (held[index] ? dish : null))
-    const next = spinLuckyDip(catalog, days, heldSlots, {
-      avoid: board.landed.map((dish) => dish.slug),
-    })
-    if (!next) {
-      setShortfall("Not enough different dinners to replace the open squares.")
+    const result = spinBoard(days, heldSlots, board.landed.map((dish) => dish.slug))
+    if (!result) {
+      setShortfall(
+        matchOn
+          ? "Not enough dinners share a protein or a vegetable with the ones you're holding."
+          : "Not enough different dinners to replace the open squares.",
+      )
       return
     }
     setNotice("")
-    show(next)
+    setMatchLabel(result.label)
+    show(result.spin)
   }
 
   function toggle(index: number) {
@@ -423,6 +465,10 @@ export function LuckyDip({
                 </button>
               ))}
             </div>
+            <div className="mt-6 flex justify-center">
+              <MatchToggle on={matchOn} disabled={false} onChange={setMatchOn} />
+            </div>
+            <p className="mt-3 text-center text-sm text-white/50">{matchOn ? "Dinners will share a protein or a vegetable." : "Dinners are picked freely."}</p>
             {shortfall ? (
               <p className="mt-4 text-center text-sm text-white/70" role="status">
                 {shortfall}
@@ -480,8 +526,17 @@ export function LuckyDip({
         )}
         {board && days ? (
           <div className="mx-auto mt-4 max-w-md pb-[max(1rem,env(safe-area-inset-bottom))]">
+            <div className="mb-3 flex justify-center">
+              <MatchToggle on={matchOn} disabled={spinning} onChange={setMatchOn} />
+            </div>
             <p className="mb-3 text-center text-sm text-white/70" aria-live="polite">
-              {notice || shortfall || (spinning ? "The reels are settling." : "Tick a dinner to hold it, then spin again.")}
+              {notice ||
+                shortfall ||
+                (spinning
+                  ? "The reels are settling."
+                  : matchOn && matchLabel
+                    ? `Matched on ${matchLabel}. Tick a dinner to hold it, then spin again.`
+                    : "Tick a dinner to hold it, then spin again.")}
             </p>
             <div className="flex gap-2">
               <button
